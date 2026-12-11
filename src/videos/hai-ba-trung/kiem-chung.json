@@ -1,0 +1,317 @@
+{
+  "nguoiViet": "worker_hbt_bien_kich",
+  "nguoiKiem": "worker_hbt_kiem_chung",
+  "cau": [
+    {
+      "canh": "c0-mo-dau",
+      "cue": 0,
+      "text": "Xin chào quý vị và các bạn! Suốt một nghìn năm Bắc thuộc tăm tối, ai là những người đầu tiên dám đứng lên vung gươm quật khởi giành lại độc lập cho non sông?",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c0-mo-dau",
+      "cue": 1,
+      "text": "Đó chính là Hai Bà Trưng, cuộc khởi nghĩa lẫy lừng của hai vị nữ anh hùng dân tộc làm rung chuyển cả đế chế nhà Hán!",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-dat-giao-chi-va-nha-han",
+      "cue": 0,
+      "text": "Đầu Công nguyên, sau khi nhà Hán thôn tính Nam Việt, đất Giao Chỉ phải chịu sự thống trị hà khắc của các quan lại đô hộ phương Bắc.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-dat-giao-chi-va-nha-han",
+      "cue": 1,
+      "text": "Tại huyện Mê Linh, hai chị em Trưng Trắc và Trưng Nhị lớn lên trong gia đình Lạc tướng, sớm hấp thu truyền thống yêu nước thương dân của dòng dõi Hùng Vương.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-dat-giao-chi-va-nha-han",
+      "cue": 2,
+      "text": "Trưng Trắc kết duyên cùng Thi Sách, con trai Lạc tướng huyện Chu Diên, tạo nên sự liên minh vững chắc giữa hai hào tộc lớn của người Lạc Việt.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-dat-giao-chi-va-nha-han",
+      "cue": 3,
+      "text": "Hai gia đình cùng nhau bí mật tập hợp lực lượng, mưu tính việc dấy binh lật đổ ách đô hộ của phương Bắc.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-bao-chua-to-dinh-ha-khac",
+      "cue": 0,
+      "text": "Năm ba mươi tư sau Công nguyên, triều đình Đông Hán cử Tô Định sang thay Tích Quang làm Thái thú quận Giao Chỉ.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Thi_S%C3%A1ch",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-bao-chua-to-dinh-ha-khac",
+      "cue": 1,
+      "text": "Tô Định là viên quan khét tiếng tham lam, hung hãn và tàn bạo, ra sức vơ vét của cải và chiếm đoạt ruộng đất của người dân.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/T%C3%B4_%C4%90%E1%BB%8Bnh",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-bao-chua-to-dinh-ha-khac",
+      "cue": 2,
+      "text": "Hắn dùng luật pháp nhà Hán làm công cụ xiềng xích, thẳng tay đàn áp các hào trưởng và phong tục cổ truyền của người Lạc Việt.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/T%C3%B4_%C4%90%E1%BB%8Bnh",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-bao-chua-to-dinh-ha-khac",
+      "cue": 3,
+      "text": "Mâu thuẫn sắc tộc ngày càng bùng cháy dữ dội, ngọn lửa căm hờn sục sôi trong lòng mỗi người dân đất Việt.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-thi-sach-bi-hai",
+      "cue": 0,
+      "text": "Trước sự tàn bạo của Tô Định, thủ lĩnh Thi Sách đã dũng cảm đứng lên công khai chống lại chính quyền đô hộ.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-thi-sach-bi-hai",
+      "cue": 1,
+      "text": "Nhằm răn đe các thế lực bản địa, Tô Định đã hèn hạ cho người sát hại Thi Sách hòng dập tắt mầm mống phản kháng.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/T%C3%B4_%C4%90%E1%BB%8Bnh",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-thi-sach-bi-hai",
+      "cue": 2,
+      "text": "Nợ nước thù nhà chồng chất, Trưng Trắc không mặc tang phục mà khoác lên mình chiến bào rực rỡ, biến đau thương vô hạn thành ý chí quật khởi ngút trời.",
+      "loai": "truyen-thuyet",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-thi-sach-bi-hai",
+      "cue": 3,
+      "text": "Bà cùng em gái Trưng Nhị hiệu triệu các Lạc tướng và hào kiệt khắp nơi, quyết tâm dựng cờ khởi nghĩa.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c4-loi-the-hat-mon",
+      "cue": 0,
+      "text": "Mùa xuân năm bốn mươi, tại cửa sông Hát, Hai Bà Trưng long trọng lập đàn thề tế cờ dấy nghĩa trước hàng vạn binh sĩ.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c4-loi-the-hat-mon",
+      "cue": 1,
+      "text": "Bốn câu thơ thề truyền đời của Trưng Trắc vang vọng khắp non sông: Một xin rửa sạch nước thù, Hai xin dựng lại nghiệp xưa họ Hùng, Ba kẻo oan ức lòng chồng, Bốn xin vẹn vẹn sở công lênh này.",
+      "loai": "truyen-thuyet",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c4-loi-the-hat-mon",
+      "cue": 2,
+      "text": "Hai Bà Trưng cưỡi voi trắng xuất trận uy nghiêm, tiếng trống đồng vang dậy đất trời, dẫn đầu đoàn quân nghĩa khí tiến thẳng về sào huyệt giặc.",
+      "loai": "truyen-thuyet",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c4-loi-the-hat-mon",
+      "cue": 3,
+      "text": "Khí thế hừng hực của đoàn quân tựa như thác lũ cuốn trôi mọi rào cản ngăn bước tiến.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c5-nghia-quan-quet-sach-65-thanh",
+      "cue": 0,
+      "text": "Nghĩa quân tiến đánh như sấm sét, nhanh chóng hạ thành Mê Linh rồi thừa thắng vượt sông giải phóng Cổ Loa.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c5-nghia-quan-quet-sach-65-thanh",
+      "cue": 1,
+      "text": "Từ Mê Linh, tiếng gọi độc lập nhanh chóng lan rộng ra khắp các quận Cửu Chân, Nhật Nam và Hợp Phố.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c5-nghia-quan-quet-sach-65-thanh",
+      "cue": 2,
+      "text": "Các nữ tướng anh hào như Lê Chân, Bát Nàn, Thánh Thiên cùng nhân dân bốn phương nhất tề vùng lên khởi nghĩa.",
+      "loai": "truyen-thuyet",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c5-nghia-quan-quet-sach-65-thanh",
+      "cue": 3,
+      "text": "Chỉ trong một thời gian ngắn, toàn bộ sáu mươi lăm thành trì ở Lĩnh Nam đã được giải phóng hoàn toàn, giang sơn thu về một mối.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c6-to-dinh-thao-chay-ve-bac",
+      "cue": 0,
+      "text": "Đại quân Hai Bà Trưng tiến công đánh thẳng vào trị sở Luy Lâu, sào huyệt kiên cố nhất của chính quyền đô hộ.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c6-to-dinh-thao-chay-ve-bac",
+      "cue": 1,
+      "text": "Trước sức tấn công vũ bão của nghĩa quân, hệ thống phòng thủ của quân Hán hoàn toàn vỡ vụn trong kinh hoàng.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c6-to-dinh-thao-chay-ve-bac",
+      "cue": 2,
+      "text": "Thái thú Tô Định hồn xiêu phách lạc, hoảng sợ phải cắt tóc, cạo râu, cải trang thành dân thường lẩn trốn.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/T%C3%B4_%C4%90%E1%BB%8Bnh",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c6-to-dinh-thao-chay-ve-bac",
+      "cue": 3,
+      "text": "Hắn tháo chạy thục mạng suốt ngày đêm về phương Bắc, chính quyền đô hộ nhà Hán sụp đổ hoàn toàn sau hơn một thế kỷ áp bức.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/T%C3%B4_%C4%90%E1%BB%8Bnh",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c7-trung-nu-vuong-dinh-do-me-linh",
+      "cue": 0,
+      "text": "Sau ngày đại thắng, Trưng Trắc được tướng sĩ và muôn dân tôn lên làm vua, xưng hiệu Trưng Nữ Vương.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c7-trung-nu-vuong-dinh-do-me-linh",
+      "cue": 1,
+      "text": "Bà quyết định đóng đô tại Mê Linh, phong thưởng tước vị cho những hào kiệt đã cùng đồng cam cộng khổ dấy nghĩa.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Vi%E1%BB%87t_(42%E2%80%9343)",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c7-trung-nu-vuong-dinh-do-me-linh",
+      "cue": 2,
+      "text": "Trưng Vương ban lệnh xá thuế trong hai năm cho nhân dân hai quận Giao Chỉ và Cửu Chân, giúp dân phục hồi sản xuất.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Vi%E1%BB%87t_(42%E2%80%9343)",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c7-trung-nu-vuong-dinh-do-me-linh",
+      "cue": 3,
+      "text": "Nền độc lập tự chủ sơ khai nhưng thiêng liêng đã được xác lập, khẳng định chủ quyền vững chắc của dân tộc Việt.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c8-ma-vien-nam-chinh-lang-bac",
+      "cue": 0,
+      "text": "Tin thất trận truyền về Lạc Dương khiến Hán Quang Vũ Đế bàng hoàng giận dữ, quyết tâm dập tắt ngọn cờ độc lập của nước Việt.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Vi%E1%BB%87t_(42%E2%80%9343)",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c8-ma-vien-nam-chinh-lang-bac",
+      "cue": 1,
+      "text": "Năm bốn mươi hai, vua Hán phong viên tướng lão luyện Mã Viện làm Phục Ba tướng quân, Lưu Long làm phó tướng cùng tiến đánh Giao Chỉ.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Vi%E1%BB%87t_(42%E2%80%9343)",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c8-ma-vien-nam-chinh-lang-bac",
+      "cue": 2,
+      "text": "Quân Hán huy động hai vạn tinh binh phương Nam cùng hai nghìn thuyền xe, chia làm hai cánh thủy bộ ồ ạt tràn xuống.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Vi%E1%BB%87t_(42%E2%80%9343)",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c8-ma-vien-nam-chinh-lang-bac",
+      "cue": 3,
+      "text": "Hai cánh quân giằng co ác liệt trong trận kịch chiến tại Lãng Bạc, nơi đầm lầy hiểm trở khói lửa mịt mù trời đất.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Vi%E1%BB%87t_(42%E2%80%9343)",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c9-cam-khe-va-khi-tiet",
+      "cue": 0,
+      "text": "Trước ưu thế về quân số và vũ khí áp đảo của quân giặc, Hai Bà Trưng chủ động lui quân về căn cứ Cấm Khê hiểm trở.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c9-cam-khe-va-khi-tiet",
+      "cue": 1,
+      "text": "Tại Cấm Khê, những trận huyết chiến đẫm máu diễn ra vô cùng bi tráng giữa nghĩa quân kiên cường và quân thù đông gấp bội.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c9-cam-khe-va-khi-tiet",
+      "cue": 2,
+      "text": "Giữa vòng vây quân thù, Hai Bà Trưng kiêu hãnh gieo mình xuống dòng Hát Giang tuẫn tiết, giữ trọn khí tiết ngàn thu quyết không để sa vào tay giặc.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c9-cam-khe-va-khi-tiet",
+      "cue": 3,
+      "text": "Sự hy sinh oanh liệt của Hai Bà đã tạc vào lịch sử dân tộc tượng đài bất tử về lòng quả cảm và khí phách kiên trung.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c10-ket-thuc-tri-an-va-keu-goi",
+      "cue": 0,
+      "text": "Dù chỉ tồn tại trong hơn ba năm, cuộc khởi nghĩa Hai Bà Trưng đã chứng minh sức sống mãnh liệt và tinh thần bất khuất của dân tộc Việt Nam.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c10-ket-thuc-tri-an-va-keu-goi",
+      "cue": 1,
+      "text": "Xin đời đời ghi nhớ công ơn của Hai Bà Trưng! Cảm ơn quý vị đã theo dõi video, hãy nhấn Like, Chia sẻ và Đăng ký kênh để cùng tìm hiểu những trang sử hào hùng tiếp theo!",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    }
+  ]
+}

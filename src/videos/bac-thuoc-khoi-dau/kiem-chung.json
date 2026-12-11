@@ -1,0 +1,298 @@
+{
+  "nguoiViet": "bien-kich-1",
+  "nguoiKiem": "kiem-chung-1",
+  "cau": [
+    {
+      "canh": "c1-khoi-dau-au-lac",
+      "cue": 0,
+      "text": "Hơn một nghìn năm chịu ách đô hộ của phong kiến phương Bắc thực sự bắt đầu từ thời khắc nào?",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-khoi-dau-au-lac",
+      "cue": 1,
+      "text": "Phải chăng khởi đầu từ truyền thuyết nỏ thần bị đánh tráo, hay một toan tính sáp nhập tàn bạo của các thế lực phương Bắc cổ đại?",
+      "loai": "truyen-thuyet",
+      "nguon": "https://vi.wikipedia.org/wiki/Th%E1%BB%9Di_k%E1%BB%B3_B%E1%BA%AFc_thu%E1%BB%99c_l%E1%BA%A7n_th%E1%BB%A9_nh%E1%BA%A5t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-khoi-dau-au-lac",
+      "cue": 2,
+      "text": "Theo sử sách ghi chép, thế kỷ thứ ba trước Công nguyên, Thục Phán An Dương Vương đã lập nên nước Âu Lạc kiên cố tại thành Cổ Loa.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Th%E1%BB%9Di_k%E1%BB%B3_B%E1%BA%AFc_thu%E1%BB%99c_l%E1%BA%A7n_th%E1%BB%A9_nh%E1%BA%A5t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-khoi-dau-au-lac",
+      "cue": 3,
+      "text": "Nhưng ở phương Bắc, Triệu Đà, viên quan úy quận Nam Hải của nhà Tần, đã nhòm ngó vùng đất phì nhiêu màu mỡ của người Việt.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Tri%E1%BB%87u_%C4%90%C3%A0",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-nam-viet-trieu-da",
+      "cue": 0,
+      "text": "Sử cũ chép rằng Triệu Đà đã dùng mưu kế ly gián, rồi xua quân thôn tính nước Âu Lạc, sáp nhập lãnh thổ vào nước Nam Việt.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Tri%E1%BB%87u_%C4%90%C3%A0",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-nam-viet-trieu-da",
+      "cue": 1,
+      "text": "Triệu Đà xưng làm Triệu Vũ Đế, xây dựng kinh đô tại Phiên Ngung, nay thuộc thành phố Quảng Châu của Trung Quốc.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Tri%E1%BB%87u_%C4%90%C3%A0",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-nam-viet-trieu-da",
+      "cue": 2,
+      "text": "Nước Nam Việt thời bấy giờ bao gồm các vùng đất Nam Hải, Quế Lâm, Tượng quận cùng dải đất Âu Lạc cổ kính của người Lạc Việt.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Tri%E1%BB%87u_%C4%90%C3%A0",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-tranh-cai-su-hoc",
+      "cue": 0,
+      "text": "Suốt nhiều thế kỷ, tính chính thống của nhà Triệu đã trở thành một đề tài tranh luận lớn trong giới sử học Việt Nam.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/V%E1%BA%A5n_%C4%91%E1%BB%81_ch%C3%ADnh_th%E1%BB%91ng_c%E1%BB%A7a_nh%C3%A0_Tri%E1%BB%87u",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-tranh-cai-su-hoc",
+      "cue": 1,
+      "text": "Các sử gia thời phong kiến như Lê Văn Hưu hay Ngô Sĩ Liên từng xem nhà Triệu là một triều đại chính thống dựng nước.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/V%E1%BA%A5n_%C4%91%E1%BB%81_ch%C3%ADnh_th%E1%BB%91ng_c%E1%BB%A7a_nh%C3%A0_Tri%E1%BB%87u",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-tranh-cai-su-hoc",
+      "cue": 2,
+      "text": "Tuy nhiên, các nhà nghiên cứu hiện đại khẳng định Triệu Đà là kẻ xâm lược gốc phương Bắc, mở đầu cho thời kỳ mất độc lập tự chủ.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/V%E1%BA%A5n_%C4%91%E1%BB%81_ch%C3%ADnh_th%E1%BB%91ng_c%E1%BB%A7a_nh%C3%A0_Tri%E1%BB%87u",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-thoa-hiep-lac-tuong",
+      "cue": 0,
+      "text": "Dưới thời nhà Triệu, chính quyền Nam Việt chưa thể can thiệp sâu vào cấu trúc xã hội truyền thống của làng bản người Việt.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Nam_Vi%E1%BB%87t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-thoa-hiep-lac-tuong",
+      "cue": 1,
+      "text": "Họ vẫn cho duy trì chế độ Lạc tướng cha truyền con nối, để các thủ lĩnh bản địa tự cai quản dân chúng và thu nộp cống vật.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Nam_Vi%E1%BB%87t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-thoa-hiep-lac-tuong",
+      "cue": 2,
+      "text": "Sử sách ghi nhận Triệu Đà ban ấn tín phong chức nhưng ngầm cài cắm quan lại giám sát, chuẩn bị cho những biến động lớn hơn.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Nam_Vi%E1%BB%87t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-de-che-han-vu-de",
+      "cue": 0,
+      "text": "Ở phương Bắc, đế chế Tây Hán bước vào thời kỳ cực thịnh dưới sự trị vì của Hán Vũ Đế Lưu Triệt đầy tham vọng bành trướng.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Nam_Vi%E1%BB%87t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-de-che-han-vu-de",
+      "cue": 1,
+      "text": "Sau khi bình định nhiều vùng đất biên cương, hoàng đế nhà Hán chuyển hướng dòm ngó xuống phương Nam, quyết tâm thôn tính Nam Việt.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Nam_Vi%E1%BB%87t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-de-che-han-vu-de",
+      "cue": 2,
+      "text": "Triều đình nhà Hán liên tục gây áp lực ngoại giao, buộc các đời vua Triệu phải xưng thần và sang kinh đô Trường An triều kiến.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Nam_Vi%E1%BB%87t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-loan-cung-dinh-nam-viet",
+      "cue": 0,
+      "text": "Nội bộ cung đình Nam Việt rơi vào khủng hoảng sâu sắc khi Triệu Minh Vương qua đời, để lại vua nhỏ Triệu Hưng mới nối ngôi.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/L%E1%BB%AF_Gia",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-loan-cung-dinh-nam-viet",
+      "cue": 1,
+      "text": "Cù Thái hậu vốn là người Hán, lại tư thông với sứ giả nhà Hán là An Quốc Thiếu Quý, nung nấu ý định dâng nước Nam Việt cho Hán triều.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/L%E1%BB%AF_Gia",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-loan-cung-dinh-nam-viet",
+      "cue": 2,
+      "text": "Hành động phản trắc này vấp phải sự chống cự quyết liệt của Thừa tướng Lữ Gia, một đại thần kiên quyết bảo vệ nền tự chủ phương Nam.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/L%E1%BB%AF_Gia",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-chien-hoa-nam-111-tcn",
+      "cue": 0,
+      "text": "Lấy cớ Lữ Gia phế truất Cù Thái hậu, mùa đông năm 111 trước Công nguyên, Hán Vũ Đế đã phát động cuộc chiến tranh xâm lược quy mô lớn.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Nam_Vi%E1%BB%87t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-chien-hoa-nam-111-tcn",
+      "cue": 1,
+      "text": "Các danh tướng nhà Hán là Lộ Bác Đức và Dương Bộc chỉ huy mười vạn đại quân thủy bộ đồng loạt tiến công thẳng vào Nam Việt.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Nam_Vi%E1%BB%87t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-chien-hoa-nam-111-tcn",
+      "cue": 2,
+      "text": "Quân Hán phóng hỏa thiêu rụi kinh thành Phiên Ngung, bắt sống Lữ Gia cùng Triệu Kiến Đức, chính thức xóa sổ triều đại nhà Triệu sau gần một thế kỷ.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_H%C3%A1n%E2%80%93Nam_Vi%E1%BB%87t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-chia-dat-chin-quan",
+      "cue": 0,
+      "text": "Sau khi đánh chiếm Nam Việt vào năm 111 trước Công nguyên, nhà Hán đã chia toàn bộ vùng đất này thành chín quận để cai trị.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Th%E1%BB%9Di_k%E1%BB%B3_B%E1%BA%AFc_thu%E1%BB%99c_l%E1%BA%A7n_th%E1%BB%A9_nh%E1%BA%A5t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-chia-dat-chin-quan",
+      "cue": 1,
+      "text": "Lãnh thổ của người Lạc Việt xưa bị sát nhập và phân thành ba quận trực thuộc gồm Giao Chỉ, Cửu Chân và quận Nhật Nam.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Th%E1%BB%9Di_k%E1%BB%B3_B%E1%BA%AFc_thu%E1%BB%99c_l%E1%BA%A7n_th%E1%BB%A9_nh%E1%BA%A5t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-chia-dat-chin-quan",
+      "cue": 2,
+      "text": "Dấu mốc năm 111 trước Công nguyên chính thức mở đầu cho thời kỳ Bắc thuộc lần thứ nhất kéo dài hơn một thế kỷ đầy gian truân.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Th%E1%BB%9Di_k%E1%BB%B3_B%E1%BA%AFc_thu%E1%BB%99c_l%E1%BA%A7n_th%E1%BB%A9_nh%E1%BA%A5t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-thiet-che-do-ho",
+      "cue": 0,
+      "text": "Để siết chặt quyền kiểm soát, năm 106 trước Công nguyên, Hán Vũ Đế đặt ra chức Thứ sử cai quản bộ Giao Chỉ, đặt trị sở tại Luy Lâu.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Th%E1%BB%9Di_k%E1%BB%B3_B%E1%BA%AFc_thu%E1%BB%99c_l%E1%BA%A7n_th%E1%BB%A9_nh%E1%BA%A5t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-thiet-che-do-ho",
+      "cue": 1,
+      "text": "Đứng đầu mỗi quận là một viên Thái thú người Hán, bên cạnh viên Đô úy nắm giữ toàn bộ quyền chỉ huy lực lượng quân sự đàn áp.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Giao_Ch%E1%BB%89",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-thiet-che-do-ho",
+      "cue": 2,
+      "text": "Theo Hán thư, riêng hai quận Giao Chỉ và Cửu Chân bấy giờ đã có tới hơn một trăm hai mươi tám nghìn hộ với hơn chín mươi vạn nhân khẩu.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Th%E1%BB%9Di_k%E1%BB%B3_B%E1%BA%AFc_thu%E1%BB%99c_l%E1%BA%A7n_th%E1%BB%A9_nh%E1%BA%A5t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-boc-lot-va-cong-nap",
+      "cue": 0,
+      "text": "Chính quyền đô hộ nhà Hán đã thi hành chính sách bóc lột kinh tế tàn nhẫn, vơ vét kiệt quệ tài nguyên của vùng đất nhiệt đới màu mỡ.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-boc-lot-va-cong-nap",
+      "cue": 1,
+      "text": "Người dân bản địa bị ép phải cống nạp những sản vật quý giá và nguy hiểm như ngọc trai, đồi mồi, sừng tê giác, ngà voi và vải cát bá.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Th%E1%BB%9Di_k%E1%BB%B3_B%E1%BA%AFc_thu%E1%BB%99c_l%E1%BA%A7n_th%E1%BB%A9_nh%E1%BA%A5t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-boc-lot-va-cong-nap",
+      "cue": 2,
+      "text": "Nhà Hán còn thẳng tay độc quyền khai thác muối và sắt, vừa thu lợi nhuận kếch xù vừa ngăn chặn người Việt đúc nông cụ và rèn vũ khí khởi nghĩa.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Th%E1%BB%9Di_k%E1%BB%B3_B%E1%BA%AFc_thu%E1%BB%99c_l%E1%BA%A7n_th%E1%BB%A9_nh%E1%BA%A5t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-am-muu-dong-hoa",
+      "cue": 0,
+      "text": "Không chỉ bóc lột về của cải, nhà Hán còn ráo riết thực thi chính sách đồng hóa văn hóa nhằm xóa bỏ bản sắc nghìn đời của dân tộc Việt.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-am-muu-dong-hoa",
+      "cue": 1,
+      "text": "Các viên Thái thú như Tích Quang ở Giao Chỉ hay Nhâm Diên ở Cửu Chân đã cưỡng ép người dân bản địa tuân theo lễ giáo và hôn nhân phong kiến phương Bắc.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Th%E1%BB%9Di_k%E1%BB%B3_B%E1%BA%AFc_thu%E1%BB%99c_l%E1%BA%A7n_th%E1%BB%A9_nh%E1%BA%A5t",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-am-muu-dong-hoa",
+      "cue": 2,
+      "text": "Thế nhưng, các cuộc khai quật khảo cổ học đã chứng minh sức sống mãnh liệt của nền văn minh Đông Sơn vẫn âm thầm cuộn chảy trong lòng dân gian.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-ngon-lua-hai-ba-trung",
+      "cue": 0,
+      "text": "Sự áp bức hà khắc lên đến đỉnh điểm dưới thời Thái thú Tô Định tham lam tàn bạo, dẫn đến cái chết oan khuất của Lạc tướng Thi Sách.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-ngon-lua-hai-ba-trung",
+      "cue": 1,
+      "text": "Năm 40 sau Công nguyên, Trưng Trắc cùng em gái là Trưng Nhị đã phất cờ khởi nghĩa tại cửa sông Hát Môn, hiệu triệu toàn thể non sông đứng lên phục thù.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-ngon-lua-hai-ba-trung",
+      "cue": 2,
+      "text": "Ngọn lửa quật khởi Hai Bà Trưng đã quét sạch quan quân đô hộ, đánh đuổi Tô Định, chấm dứt thời kỳ Bắc thuộc lần thứ nhất và khẳng định ý chí độc lập bất diệt.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/Kh%E1%BB%9Fi_ngh%C4%A9a_Hai_B%C3%A0_Tr%C6%B0ng",
+      "ketQua": "dat"
+    }
+  ]
+}

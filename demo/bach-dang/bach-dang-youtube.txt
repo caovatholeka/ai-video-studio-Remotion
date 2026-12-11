@@ -1,0 +1,51 @@
+﻿════ TIÊU ĐỀ ════
+Trận Bạch Đằng 938: Ngô Quyền dùng bãi cọc ngầm và thủy triều đánh tan quân Nam Hán
+
+(Phương án khác để thử A/B:)
+- Cái bẫy dưới lòng sông Bạch Đằng: Trận đánh chấm dứt 1000 năm Bắc thuộc
+- Ngô Quyền và trận Bạch Đằng 938 | Kể chuyện lịch sử bằng hoạt hình
+
+════ MÔ TẢ ════
+Năm 938, Ngô Quyền biến con nước thủy triều thành vũ khí: một bãi cọc gỗ đẽo nhọn, bịt sắt cắm ngầm dưới lòng sông Bạch Đằng đã nhấn chìm hạm đội Nam Hán, mở ra thời kỳ độc lập lâu dài cho dân tộc.
+
+Video kể lại bối cảnh (Dương Đình Nghệ bị Kiều Công Tiễn sát hại), kế cọc ngầm, diễn biến trận đánh và ý nghĩa lịch sử — bằng hoạt hình dễ hiểu.
+
+⏱ Nội dung:
+0:00 Lời chào
+0:16 Bối cảnh: Kiều Công Tiễn phản nghịch
+0:42 Quân Nam Hán kéo sang
+1:02 Bãi cọc dưới lòng sông
+1:13 Trận đánh trên sông Bạch Đằng
+1:33 Ý nghĩa lịch sử
+1:46 Lời kết
+
+📚 Nguồn tham khảo:
+- Đại Việt sử ký toàn thư (Ngoại kỷ, kỷ nhà Ngô)
+- Wikipedia: Trận Bạch Đằng (938) — vi.wikipedia.org/wiki/Trận_Bạch_Đằng_(938)
+- Wikipedia: Kiều Công Tiễn — vi.wikipedia.org/wiki/Kiều_Công_Tiễn
+- Sách giáo khoa Lịch sử 6
+
+🎨 Ghi công:
+- Nhân vật: Open Peeps (Pablo Stanley, CC0) qua react-peeps (MIT)
+- Bản đồ: Natural Earth (public domain)
+- Giọng đọc: VieNeu-TTS v3 Turbo, giọng Thiện Minh (Apache-2.0) — github.com/pnnbao97/VieNeu-TTS
+- Nhạc: Karst mountains — neolein (CC0 1.0)
+- Nhạc: Solemn Asian String Melody Loop (Wind, Water, Wood) — CVLTIV8R (CC0 1.0)
+- Nhạc: "Samurai Nights" by Majadroid (https://opengameart.org/content/samurai-nights), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- Nhạc: Battle Theme A — cynicmusic (CC0 1.0)
+- Nhạc: A Legend Will Rise (Orchestral) — CodeManu (CC0 1.0)
+
+🔔 Đăng ký kênh để xem thêm video mới!
+
+#BạchĐằng #NgôQuyền #lịchsửViệtNam
+
+════ THẺ (dán vào ô Thẻ) ════
+trận Bạch Đằng, Bạch Đằng 938, Ngô Quyền, lịch sử Việt Nam, Nam Hán, Lưu Hoằng Tháo, Kiều Công Tiễn, Dương Đình Nghệ, bãi cọc Bạch Đằng, kể chuyện lịch sử, hoạt hình lịch sử, Bắc thuộc, Cổ Loa, lịch sử lớp 6
+
+════ CÀI ĐẶT KHI ĐĂNG ════
+- Thumbnail: out/bach-dang/bach-dang-thumbnail.jpg
+- Phụ đề: tải lên out/bach-dang/bach-dang.srt (ngôn ngữ: Tiếng Việt)
+- Nội dung bị thay đổi/tổng hợp (Altered or synthetic content): CÓ — giọng đọc AI (không ảnh hưởng kiếm tiền)
+- Nội dung dành cho trẻ em: KHÔNG (trừ video mô típ thieu-nhi)
+- Danh mục: Giáo dục · Ngôn ngữ video: Tiếng Việt
+- Thời lượng: 1:56

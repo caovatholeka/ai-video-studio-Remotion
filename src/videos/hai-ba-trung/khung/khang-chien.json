@@ -1,0 +1,436 @@
+{
+  "chuong": "khang-chien",
+  "khung": [
+    {
+      "id": "k301",
+      "canh": "c7-trung-nu-vuong-dinh-do-me-linh",
+      "cue": 0,
+      "tu": 0,
+      "den": 7.5,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "kinhDoMeLinh",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "trungTrac", "viec": "xưng hiệu Trưng Nữ Vương" },
+        { "id": "nghiaQuan", "viec": "tướng sĩ muôn dân tôn lên làm vua" }
+      ],
+      "props": {
+        "people": ["nghiaQuan", "danChung", "nghiaQuan"],
+        "leader": {
+          "who": "trungTrac",
+          "name": "Trưng Nữ Vương",
+          "face": "Driven",
+          "raiseAt": 1.5,
+          "hold": "spear"
+        },
+        "action": "reo",
+        "actionAt": 2.0,
+        "density": "vua",
+        "title": "Trưng Nữ Vương"
+      },
+      "sfx": ["reo-ho@2.0:0.4", "vut-chuyen-canh@0.2:0.3"],
+      "lyDo": "Toàn cảnh ba quân tướng sĩ tôn Trưng Trắc lên làm vua xưng hiệu Trưng Nữ Vương tại Mê Linh"
+    },
+    {
+      "id": "k302",
+      "canh": "c7-trung-nu-vuong-dinh-do-me-linh",
+      "cue": 1,
+      "tu": 7.5,
+      "den": 14.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "kinhDoMeLinh",
+      "may": "lia-phai",
+      "nhanVat": [
+        { "id": "trungTrac", "viec": "đóng đô tại Mê Linh" },
+        { "id": "nghiaQuan", "viec": "hào kiệt nhận phong thưởng" }
+      ],
+      "props": {
+        "place": "cung-dien-me-linh",
+        "time": "ngay",
+        "name": "Kinh đô Mê Linh",
+        "sub": "Trưng Nữ Vương",
+        "nameAt": 1.0,
+        "walkers": [
+          { "who": "lacTuong", "from": "trai", "at": 0.5 },
+          { "who": "haiBaTrung", "from": "phai", "at": 2.0 }
+        ],
+        "particles": "petal"
+      },
+      "sfx": ["trong-tran-1@1.0:0.35"],
+      "lyDo": "Toàn cảnh kinh đô Mê Linh nơi Trưng Vương định đô phong thưởng tước vị cho các nghĩa sĩ dấy nghĩa"
+    },
+    {
+      "id": "k303",
+      "canh": "c7-trung-nu-vuong-dinh-do-me-linh",
+      "cue": 1,
+      "tu": 14.5,
+      "den": 22.0,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "kinhDoMeLinh",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "trungTrac", "viec": "Trưng Vương ban lệnh xá thuế" },
+        { "id": "trungNhi", "viec": "đồng cam cộng khổ dấy nghĩa" }
+      ],
+      "props": {
+        "who": "trungTrac",
+        "name": "Trưng Vương",
+        "role": "Trưng Nữ Vương",
+        "nameAt": 0.8,
+        "side": "left",
+        "face": "Solemn",
+        "faces": [{ "at": 3.0, "face": "Driven" }],
+        "others": [{ "who": "trungNhi", "face": "Calm" }]
+      },
+      "sfx": ["pop@0.8:0.3"],
+      "lyDo": "Cận cảnh Trưng Nữ Vương uy nghi cùng Trưng Nhị ban lệnh xá thuế cho muôn dân phục hồi sản xuất"
+    },
+    {
+      "id": "k304",
+      "canh": "c7-trung-nu-vuong-dinh-do-me-linh",
+      "cue": 2,
+      "tu": 22.0,
+      "den": 30.0,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "langQueLacViet",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "danChung", "viec": "nhân dân phục hồi sản xuất" }
+      ],
+      "props": {
+        "people": [
+          { "slot": 0, "who": "vnNongDan", "name": "Giao Chỉ", "role": "Xá thuế", "appearAt": 0.5, "face": "Smile" },
+          { "slot": 1, "who": "vnNongDan", "name": "Cửu Chân", "role": "Phục hồi sản xuất", "appearAt": 2.0, "face": "SmileBig" }
+        ]
+      },
+      "sfx": ["dong-dau@0.8:0.35", "dong-dau@2.2:0.35"],
+      "lyDo": "Thẻ nhân dân hai quận Giao Chỉ và Cửu Chân hân hoan trước chính sách xá thuế phục hồi sản xuất"
+    },
+    {
+      "id": "k305",
+      "canh": "c7-trung-nu-vuong-dinh-do-me-linh",
+      "cue": 3,
+      "tu": 30.0,
+      "den": 38.1,
+      "mau": "Artifact",
+      "co": "dacTa",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "object": "co-khoi-nghia",
+        "title": "Chủ quyền dân tộc",
+        "sub": "Trưng Nữ Vương",
+        "notes": [{ "at": 1.5, "text": "Độc lập tự chủ" }],
+        "bg": "toi",
+        "side": "left"
+      },
+      "sfx": ["trong-tran-nhip@1.0:0.4"],
+      "lyDo": "Đặc tả lá đại kỳ biểu trưng cho nền độc lập tự chủ sơ khai thiêng liêng và chủ quyền dân tộc vững chắc"
+    },
+    {
+      "id": "k306",
+      "canh": "c8-ma-vien-nam-chinh-lang-bac",
+      "cue": 0,
+      "tu": 0,
+      "den": 7.0,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "kinhDoLacDuong",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "quanLinhHan", "viec": "báo tin thất trận truyền về Lạc Dương" }
+      ],
+      "props": {
+        "who": "hanVuDe",
+        "name": "Hán Quang Vũ Đế",
+        "role": "Lạc Dương",
+        "nameAt": 1.0,
+        "side": "left",
+        "face": "Serious",
+        "faces": [{ "at": 2.5, "face": "Solemn" }],
+        "others": [{ "who": "bacLinh", "face": "Awe" }]
+      },
+      "sfx": ["vut-chuyen-canh@0.3:0.3", "dam-trung-1@2.0:0.35"],
+      "lyDo": "Cận cảnh vua Hán tại kinh đô Lạc Dương bàng hoàng giận dữ khi nhận tin thất trận từ Giao Chỉ"
+    },
+    {
+      "id": "k307",
+      "canh": "c8-ma-vien-nam-chinh-lang-bac",
+      "cue": 1,
+      "tu": 7.0,
+      "den": 14.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "kinhDoLacDuong",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "maVien", "viec": "viên tướng lão luyện Phục Ba tướng quân" },
+        { "id": "quanLinhHan", "viec": "quân Hán tiến đánh Giao Chỉ" }
+      ],
+      "props": {
+        "who": "maVien",
+        "name": "Mã Viện",
+        "role": "Phục Ba tướng quân",
+        "nameAt": 1.2,
+        "side": "right",
+        "face": "Solemn",
+        "others": [{ "who": "bacTuong", "face": "Serious" }]
+      },
+      "sfx": ["kiem-cham-1@2.0:0.35"],
+      "lyDo": "Cận cảnh Phục Ba tướng quân Mã Viện nhận mệnh vua Hán thống lĩnh đại quân nam chinh"
+    },
+    {
+      "id": "k308",
+      "canh": "c8-ma-vien-nam-chinh-lang-bac",
+      "cue": 1,
+      "tu": 14.5,
+      "den": 21.5,
+      "mau": "MapShot",
+      "co": "toan",
+      "diaDiem": "khongGianTuLieu",
+      "may": "keo-ra",
+      "nhanVat": [],
+      "props": {
+        "bbox": [[105.0, 18.0], [112.0, 24.0]],
+        "title": "Tiến đánh Giao Chỉ",
+        "labels": [{ "lonlat": [106.0, 21.0], "text": "Giao Chỉ" }],
+        "markers": [
+          { "at": 1.0, "lonlat": [110.0, 23.0], "label": "Lạc Dương", "side": "tren" },
+          { "at": 3.0, "lonlat": [106.0, 21.0], "label": "Giao Chỉ", "side": "duoi" }
+        ],
+        "routes": [{ "pts": [[110.0, 23.0], [108.0, 22.0], [106.0, 21.0]], "from": 1.5, "to": 5.0, "color": "#b23a2b" }]
+      },
+      "sfx": ["vut-chuyen-canh@0.5:0.35"],
+      "lyDo": "Bản đồ hai cánh quân thủy bộ của Mã Viện từ phương Bắc tiến đánh Giao Chỉ"
+    },
+    {
+      "id": "k309",
+      "canh": "c8-ma-vien-nam-chinh-lang-bac",
+      "cue": 2,
+      "tu": 21.5,
+      "den": 28.5,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "chienTruongLangBac",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "maVien", "viec": "chỉ huy hai vạn quân Hán" },
+        { "id": "quanLinhHan", "viec": "tinh binh phương Nam tràn xuống" }
+      ],
+      "props": {
+        "people": ["quanLinhHan", "quanLinhHan", "quanLinhHan"],
+        "place": "dam-lay-lang-bac",
+        "time": "ngay",
+        "leader": {
+          "who": "maVien",
+          "name": "Mã Viện",
+          "face": "Serious",
+          "raiseAt": 1.0,
+          "hold": "spear"
+        },
+        "action": "dung",
+        "density": "dong",
+        "title": "Quân giặc tràn xuống"
+      },
+      "sfx": ["rec-war-drums-1-taiko@1.0:0.4", "tu-va@2.0:0.35"],
+      "lyDo": "Đám đông quân Hán tinh binh phương Bắc cùng thuyền xe ồ ạt tràn xuống đất Việt dưới sự chỉ huy của Mã Viện"
+    },
+    {
+      "id": "k310",
+      "canh": "c8-ma-vien-nam-chinh-lang-bac",
+      "cue": 3,
+      "tu": 28.5,
+      "den": 34.5,
+      "mau": "tu-dung",
+      "co": "toan",
+      "diaDiem": "chienTruongLangBac",
+      "may": "rung",
+      "nhanVat": [
+        { "id": "trungTrac", "viec": "Hai Bà Trưng cưỡi voi chiến xông pha trận mạc" },
+        { "id": "maVien", "viec": "quân thiết kỵ Mã Viện giáp lá cà kịch chiến" }
+      ],
+      "props": {},
+      "sfx": ["rec-sword-battle-vikings@0.5:0.6", "rec-war-cry-1@1.5:0.5"],
+      "lyDo": "Đại cảnh giao chiến giáp lá cà khốc liệt giữa voi chiến Hai Bà Trưng và thiết kỵ Mã Viện giữa đầm lầy Lãng Bạc mù mịt khói sương"
+    },
+    {
+      "id": "k311",
+      "canh": "c8-ma-vien-nam-chinh-lang-bac",
+      "cue": 3,
+      "tu": 34.5,
+      "den": 40.93,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "chienTruongLangBac",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "trungTrac", "viec": "Trưng Vương kiên cường chỉ huy kịch chiến" },
+        { "id": "trungNhi", "viec": "Trưng Nhị sát cánh tác chiến" }
+      ],
+      "props": {
+        "who": "trungTrac",
+        "name": "Trưng Vương",
+        "role": "Kịch chiến Lãng Bạc",
+        "nameAt": 0.8,
+        "side": "left",
+        "face": "Driven",
+        "raiseAt": 1.2,
+        "hold": "sword",
+        "others": [{ "who": "trungNhi", "face": "Serious" }]
+      },
+      "sfx": ["kiem-cham-2@1.5:0.4", "lua-chay@0.5:0.3"],
+      "lyDo": "Cận cảnh Trưng Vương cùng Trưng Nhị quyết chiến kiên cường giữa sa trường Lãng Bạc khói lửa"
+    },
+    {
+      "id": "k312",
+      "canh": "c9-cam-khe-va-khi-tiet",
+      "cue": 0,
+      "tu": 0,
+      "den": 7.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "vungNuiCamKhe",
+      "may": "keo-ra",
+      "nhanVat": [
+        { "id": "trungTrac", "viec": "chủ động lui quân về Cấm Khê" },
+        { "id": "nghiaQuan", "viec": "nghĩa quân lui về vùng núi hiểm trở" }
+      ],
+      "props": {
+        "place": "nui-cao",
+        "time": "chieu",
+        "name": "Căn cứ Cấm Khê",
+        "sub": "Căn cứ hiểm trở",
+        "nameAt": 1.0,
+        "walkers": [
+          { "who": "haiBaTrung", "from": "trai", "at": 0.5 },
+          { "who": "trungNhi", "from": "trai", "at": 1.5 }
+        ],
+        "weather": "suong"
+      },
+      "sfx": ["gio@0.5:0.35"],
+      "lyDo": "Toàn cảnh căn cứ Cấm Khê hiểm trở giữa buổi chiều tà nơi Hai Bà Trưng chủ động lui quân bảo toàn lực lượng"
+    },
+    {
+      "id": "k313",
+      "canh": "c9-cam-khe-va-khi-tiet",
+      "cue": 1,
+      "tu": 7.5,
+      "den": 14.5,
+      "mau": "tu-dung",
+      "co": "toan",
+      "diaDiem": "vungNuiCamKhe",
+      "may": "rung",
+      "nhanVat": [
+        { "id": "trungNhi", "viec": "Hai Bà Trưng kiên cường huyết chiến trên lưng voi" },
+        { "id": "nghiaQuan", "viec": "nghĩa quân huyết chiến phá vòng vây giặc" }
+      ],
+      "props": {},
+      "sfx": ["rec-sword-clash-1@1.2:0.6", "rec-war-cry-2@2.0:0.5"],
+      "lyDo": "Trận huyết chiến đẫm máu quả cảm tại Cấm Khê giữa nghĩa quân Mê Linh trên lưng voi chiến và quân giặc đông gấp bội"
+    },
+    {
+      "id": "k314",
+      "canh": "c9-cam-khe-va-khi-tiet",
+      "cue": 1,
+      "tu": 14.5,
+      "den": 21.5,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "vungNuiCamKhe",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "trungTrac", "viec": "Hai Bà Trưng kiên trung bất khuất" },
+        { "id": "trungNhi", "viec": "Trưng Nhị cùng chung khí phách" }
+      ],
+      "props": {
+        "people": [
+          { "slot": 0, "who": "haiBaTrung", "name": "Trưng Trắc", "role": "Khí phách kiên trung", "appearAt": 0.5, "face": "Serious" },
+          { "slot": 1, "who": "trungNhi", "name": "Trưng Nhị", "role": "Lòng quả cảm", "appearAt": 1.5, "face": "Driven" }
+        ]
+      },
+      "sfx": ["vut-chuyen-canh@0.5:0.3"],
+      "lyDo": "Thẻ chân dung hai vị nữ anh hùng Trưng Trắc và Trưng Nhị trước giờ phút quyết định giữ trọn khí tiết"
+    },
+    {
+      "id": "k315",
+      "canh": "c9-cam-khe-va-khi-tiet",
+      "cue": 2,
+      "tu": 21.5,
+      "den": 30.0,
+      "mau": "Portrait",
+      "co": "dacTa",
+      "diaDiem": "songHatMon",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "trungTrac", "viec": "Hai Bà Trưng kiêu hãnh tuẫn tiết nơi dòng Hát Giang bảo toàn khí tiết" },
+        { "id": "trungNhi", "viec": "Trưng Nhị giữ trọn khí tiết ngàn thu" }
+      ],
+      "props": {
+        "who": "trungTrac",
+        "name": "Hai Bà Trưng",
+        "role": "Khí tiết ngàn thu",
+        "nameAt": 1.0,
+        "place": "ben-song",
+        "time": "ngay",
+        "side": "left",
+        "face": "Solemn",
+        "faces": [{ "at": 3.0, "face": "Driven" }],
+        "others": [{ "who": "trungNhi", "face": "Solemn" }]
+      },
+      "sfx": ["song-nuoc@0.5:0.4", "toe-nuoc-lon@4.5:0.5"],
+      "lyDo": "Đặc tả khoảnh khắc đắt giá 3: Hai Bà Trưng kiêu hãnh gieo mình xuống dòng Hát Giang tuẫn tiết giữ trọn khí tiết thiêng liêng"
+    },
+    {
+      "id": "k316",
+      "canh": "c9-cam-khe-va-khi-tiet",
+      "cue": 3,
+      "tu": 30.0,
+      "den": 37.0,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "songHatMon",
+      "may": "keo-ra",
+      "nhanVat": [],
+      "props": {
+        "place": "ben-song",
+        "time": "ngay",
+        "name": "Dòng sông Hát Giang",
+        "sub": "Khí tiết ngàn thu",
+        "nameAt": 1.0,
+        "weather": "suong"
+      },
+      "sfx": ["song-nuoc@0.5:0.35"],
+      "lyDo": "Toàn cảnh dòng sông Hát Giang bi tráng mênh mang khói sương nơi lưu dấu sự hy sinh oanh liệt của Hai Bà"
+    },
+    {
+      "id": "k317",
+      "canh": "c9-cam-khe-va-khi-tiet",
+      "cue": 3,
+      "tu": 37.0,
+      "den": 45.0,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "trungTrac", "viec": "tượng đài bất tử về lòng quả cảm và khí phách kiên trung" }
+      ],
+      "props": {
+        "who": "trungTrac",
+        "name": "Trưng Nữ Vương",
+        "role": "Khí phách kiên trung",
+        "nameAt": 1.0,
+        "side": "left",
+        "face": "Driven",
+        "others": [{ "who": "trungNhi", "face": "Solemn" }]
+      },
+      "sfx": ["trong-tran-nhip@1.0:0.4"],
+      "lyDo": "Cận cảnh hình tượng Trưng Nữ Vương uy nghiêm bất tử tạc vào lịch sử với lòng quả cảm kiên trung"
+    }
+  ]
+}

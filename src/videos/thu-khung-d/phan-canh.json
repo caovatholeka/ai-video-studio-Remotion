@@ -1,0 +1,337 @@
+{
+  "nhanVat": {
+    "hungVuong": {
+      "costume": "hungVuong",
+      "ten": "Vua Hùng",
+      "vai": "Đứng đầu nhà nước",
+      "dauHieu": ["mũ lông chim vàng", "hộ tâm kính đồng", "râu dài uy nghiêm", "áo nâu đỏ vạt V"]
+    },
+    "lacHau": {
+      "costume": "lacHau",
+      "ten": "Lạc hầu",
+      "vai": "Phụ trách việc văn",
+      "dauHieu": ["áo chàm vạt chéo", "chòm râu dê trí thức", "băng trán sơ sử", "khuôn mặt giảng giải"]
+    },
+    "lacTuong": {
+      "costume": "lacTuong",
+      "ten": "Lạc tướng",
+      "vai": "Phụ trách việc võ",
+      "dauHieu": ["giáp đồng viền vàng", "mũ lông chim chiến binh", "ria mép sắc bén", "váy ngắn ngang gối"]
+    },
+    "quanLang": {
+      "costume": "quanLang",
+      "ten": "Quan lang",
+      "vai": "Con trai vua",
+      "dauHieu": ["áo cam đất nung", "băng trán tiền sử", "tóc ngắn trẻ tuổi", "khuôn mặt kiên định"]
+    },
+    "myNuong": {
+      "costume": "myNuong",
+      "ten": "Mỵ nương",
+      "vai": "Con gái vua",
+      "dauHieu": ["yếm đào hồng thắm", "chuỗi ngọc bích", "tóc dài buông xõa", "nụ cười thanh tú"]
+    },
+    "boChinh": {
+      "costume": "boChinh",
+      "ten": "Bồ chính",
+      "vai": "Già làng",
+      "dauHieu": ["tóc bạc râu bạc", "áo vải xám mộc mạc", "khuôn mặt già lão", "váy thô ngắn"]
+    },
+    "dongSonNam": {
+      "costume": "dongSonNam",
+      "ten": "Nam Lạc Việt",
+      "vai": "Người dân canh tác",
+      "dauHieu": ["búi tóc củ hành", "tấm che ngực thô", "váy ngắn làm đồng", "khuôn mặt lao động"]
+    },
+    "dongSonNu": {
+      "costume": "dongSonNu",
+      "ten": "Nữ Lạc Việt",
+      "vai": "Người dân canh tác",
+      "dauHieu": ["búi tóc xoăn tròn", "chuỗi hạt vỏ sò", "váy dài dệt thổ cẩm", "khuôn mặt tươi tắn"]
+    }
+  },
+  "diaDiem": {
+    "trieu-dinh": {
+      "place": "cung-dien",
+      "time": "ngay"
+    },
+    "san-chau-chieu": {
+      "place": "cung-dien",
+      "time": "chieu"
+    },
+    "lang-cha": {
+      "place": "nha-san",
+      "time": "ngay"
+    },
+    "dong-ruong": {
+      "place": "ruong-lua",
+      "time": "ngay"
+    }
+  },
+  "khung": [
+    {
+      "id": "k101",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 0,
+      "tu": 0.0,
+      "den": 4.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "may": "day-vao",
+      "diaDiem": "trieu-dinh",
+      "props": {
+        "place": "cung-dien",
+        "walkers": [
+          { "who": "dongSonNam", "at": 0.5 },
+          { "who": "dongSonNu", "from": "phai", "at": 1.2 }
+        ]
+      },
+      "lyDo": "Mở đầu nhà nước Văn Lang: toàn cảnh điện chầu trang nghiêm, người đi qua tạo sức sống"
+    },
+    {
+      "id": "k102",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 0,
+      "tu": 4.5,
+      "den": 8.8,
+      "mau": "Crowd",
+      "co": "trung",
+      "may": "day-vao",
+      "diaDiem": "trieu-dinh",
+      "props": {
+        "place": "cung-dien",
+        "people": ["dongSonNam", "dongSonNu"],
+        "leader": { "who": "hungVuong", "name": "Vua Hùng" },
+        "action": "cui",
+        "actionAt": 1.2
+      },
+      "lyDo": "Định hình chính quyền thứ bậc: quần thần triều kiến Vua Hùng"
+    },
+    {
+      "id": "k103",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 1,
+      "tu": 8.8,
+      "den": 13.5,
+      "mau": "Portrait",
+      "co": "can",
+      "may": "day-vao",
+      "diaDiem": "trieu-dinh",
+      "props": {
+        "who": "hungVuong",
+        "name": "Vua Hùng",
+        "role": "Đứng đầu nhà nước",
+        "nameAt": 0.8,
+        "side": "left",
+        "co": "can",
+        "faces": [{ "at": 1.8, "face": "Solemn" }],
+        "others": [{ "who": "lacHau" }, { "who": "lacTuong" }]
+      },
+      "lyDo": "Cận cảnh Vua Hùng: nhấn mạnh quyền lực tối cao về quân sự và tế lễ"
+    },
+    {
+      "id": "k104",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 1,
+      "tu": 13.5,
+      "den": 20.8,
+      "mau": "Cards",
+      "co": "trung",
+      "may": "day-vao",
+      "diaDiem": "trieu-dinh",
+      "props": {
+        "people": [
+          { "slot": 1, "who": "hungVuong", "name": "Vua Hùng", "role": "Đứng đầu", "appearAt": 0.2, "face": "Solemn" },
+          { "slot": 0, "who": "lacHau", "name": "Lạc hầu", "role": "việc văn", "appearAt": 1.2, "face": "Explaining" },
+          { "slot": 2, "who": "lacTuong", "name": "Lạc tướng", "role": "việc võ", "appearAt": 2.5, "face": "Driven" }
+        ]
+      },
+      "lyDo": "Bộ máy tam đầu chế: Vua Hùng ở giữa, Lạc hầu văn quan bên trái, Lạc tướng võ quan bên phải"
+    },
+    {
+      "id": "k105",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 2,
+      "tu": 20.8,
+      "den": 27.5,
+      "mau": "Cards",
+      "co": "trung",
+      "may": "day-vao",
+      "diaDiem": "san-chau-chieu",
+      "props": {
+        "people": [
+          { "slot": 0, "who": "quanLang", "name": "Quan lang", "role": "Con trai vua", "appearAt": 0.3, "face": "Driven" },
+          { "slot": 2, "who": "myNuong", "name": "Mỵ nương", "role": "Con gái vua", "appearAt": 1.6, "face": "Smile" }
+        ]
+      },
+      "lyDo": "Con trai là Quan lang, con gái là Mỵ nương: giới thiệu thế hệ kế tục"
+    },
+    {
+      "id": "k106",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 2,
+      "tu": 27.5,
+      "den": 34.5,
+      "mau": "Portrait",
+      "co": "can",
+      "may": "day-vao",
+      "diaDiem": "san-chau-chieu",
+      "props": {
+        "who": "quanLang",
+        "name": "Quan lang",
+        "role": "Thế tập",
+        "nameAt": 0.5,
+        "side": "right",
+        "co": "can",
+        "faces": [{ "at": 1.5, "face": "Driven" }],
+        "others": [{ "who": "hungVuong" }]
+      },
+      "lyDo": "Thế tập cha truyền con nối: cận cảnh Quan lang tiếp bước vua cha"
+    },
+    {
+      "id": "k107",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 2,
+      "tu": 34.5,
+      "den": 42.0,
+      "mau": "Crowd",
+      "co": "toan",
+      "may": "keo-ra",
+      "diaDiem": "san-chau-chieu",
+      "props": {
+        "place": "cung-dien",
+        "people": ["lacHau", "lacTuong", "dongSonNam"],
+        "leader": { "who": "hungVuong", "name": "Vua Hùng" },
+        "action": "reo",
+        "actionAt": 1.0
+      },
+      "lyDo": "Kết cảnh: kéo máy ra toàn cảnh triều đình hưng thịnh vững bền"
+    },
+    {
+      "id": "k201",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 0,
+      "tu": 0.0,
+      "den": 8.5,
+      "mau": "MapShot",
+      "co": "toan",
+      "may": "day-vao",
+      "props": {
+        "bbox": [[103.5, 17.5], [108.5, 23.0]],
+        "title": "15 bộ Văn Lang",
+        "note": "Vị trí phỏng đoán theo sử cũ",
+        "markers": [
+          { "at": 1.2, "lonlat": [105.85, 21.03], "label": "Giao Chỉ", "side": "duoi" },
+          { "at": 2.4, "lonlat": [105.5, 21.2], "label": "Chu Diên", "side": "trai" },
+          { "at": 3.6, "lonlat": [106.1, 21.15], "label": "Vũ Ninh", "side": "phai" },
+          { "at": 4.8, "lonlat": [105.65, 18.8], "label": "Hoài Hoan", "side": "trai" },
+          { "at": 6.0, "lonlat": [105.78, 19.8], "label": "Cửu Chân", "side": "phai" }
+        ]
+      },
+      "lyDo": "Bản đồ 15 bộ Văn Lang: 5 địa danh lần lượt nhấp nháy xuất hiện khớp lời đọc"
+    },
+    {
+      "id": "k202",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 1,
+      "tu": 8.5,
+      "den": 13.5,
+      "mau": "Cards",
+      "co": "trung",
+      "may": "day-vao",
+      "diaDiem": "lang-cha",
+      "props": {
+        "people": [
+          { "slot": 0, "who": "lacTuong", "name": "Lạc tướng", "role": "Trị vì ở mỗi bộ", "appearAt": 0.3, "face": "Driven" },
+          { "slot": 2, "who": "boChinh", "name": "Bồ chính", "role": "Già làng cai quản", "appearAt": 2.0, "face": "OldAged" }
+        ]
+      },
+      "lyDo": "Phân cấp quản lý: Lạc tướng cấp bộ đối chiếu Bồ chính cấp làng chạ"
+    },
+    {
+      "id": "k203",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 1,
+      "tu": 13.5,
+      "den": 19.0,
+      "mau": "Portrait",
+      "co": "can",
+      "may": "day-vao",
+      "diaDiem": "lang-cha",
+      "props": {
+        "who": "boChinh",
+        "name": "Bồ chính",
+        "role": "Già làng",
+        "nameAt": 0.6,
+        "side": "left",
+        "co": "can",
+        "faces": [{ "at": 1.5, "face": "OldAged" }],
+        "others": [{ "who": "dongSonNam" }]
+      },
+      "lyDo": "Cận cảnh già làng Bồ chính: người trực tiếp cai quản công xã làng chạ"
+    },
+    {
+      "id": "k204",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 2,
+      "tu": 19.0,
+      "den": 25.0,
+      "mau": "Establishing",
+      "co": "toan",
+      "may": "lia-trai",
+      "diaDiem": "dong-ruong",
+      "props": {
+        "place": "ruong-lua",
+        "name": "Làng chạ",
+        "sub": "Canh tác",
+        "nameAt": 0.5,
+        "walkers": [
+          { "who": "dongSonNam", "at": 0.2 },
+          { "who": "dongSonNu", "from": "phai", "at": 1.0 }
+        ]
+      },
+      "lyDo": "Chuyển cảnh sang không gian nông thôn: ruộng lúa bát ngát, dân làng đi làm đồng"
+    },
+    {
+      "id": "k205",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 2,
+      "tu": 25.0,
+      "den": 33.5,
+      "mau": "Crowd",
+      "co": "trung",
+      "may": "day-vao",
+      "diaDiem": "dong-ruong",
+      "props": {
+        "place": "ruong-lua",
+        "people": ["dongSonNam", "dongSonNu"],
+        "leader": { "who": "boChinh", "name": "Bồ chính" },
+        "action": "cui",
+        "actionAt": 1.0
+      },
+      "lyDo": "Công xã nông thôn bền chặt: người dân cùng nhau canh tác trên ruộng đất chung"
+    },
+    {
+      "id": "k206",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 2,
+      "tu": 33.5,
+      "den": 44.0,
+      "mau": "Portrait",
+      "co": "can",
+      "may": "day-vao",
+      "diaDiem": "dong-ruong",
+      "props": {
+        "who": "dongSonNam",
+        "name": "Người dân",
+        "role": "Cùng nhau canh tác",
+        "nameAt": 0.8,
+        "side": "left",
+        "co": "can",
+        "faces": [{ "at": 2.5, "face": "Smile" }],
+        "others": [{ "who": "dongSonNu" }, { "who": "boChinh" }]
+      },
+      "lyDo": "Cận cảnh nụ cười người nông dân Lạc Việt: sức sống trường tồn của công xã"
+    }
+  ],
+  "kitThieu": []
+}

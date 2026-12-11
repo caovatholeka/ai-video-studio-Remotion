@@ -1,0 +1,65 @@
+--- scripts/soat-hinh.mjs
++++ scripts/soat-hinh.mjs
+@@ -9,7 +9,7 @@
+ import { spawnSync } from "node:child_process";
+-import { existsSync, readdirSync, readFileSync, rmSync } from "node:fs";
++import { existsSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
+ import path from "node:path";
+ import { nhapDir, outFile, rel, ROOT } from "./paths.mjs";
+ 
+ const slug = process.argv[2];
+-if (!slug) throw new Error("Dùng: node scripts/soat-hinh.mjs <slug>");
++if (!slug) throw new Error("Dùng: node scripts/soat-hinh.mjs <slug> [--force]");
++const force = process.argv.includes("--force");
+ const video = outFile(slug, ".mp4");
+ if (!existsSync(video)) throw new Error(`Chưa có ${rel(video)} — render trước (npm run render -- ${slug})`);
+ const k = JSON.parse(readFileSync(path.join(ROOT, "src/videos", slug, "kichban.json"), "utf8"));
+ const dir = nhapDir(slug);
+ const ff = (args) => {
+   const r = spawnSync("ffmpeg", ["-v", "error", "-y", ...args], { encoding: "utf8" });
+   if (r.status !== 0) throw new Error(r.stderr);
+ };
+ const dur = Number(spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video], { encoding: "utf8" }).stdout);
++const videoTime = statSync(video).mtimeMs;
+ 
+ // 1. Ảnh ghép 16 khung
+-ff(["-i", video, "-vf", `fps=16/${dur},scale=480:270,tile=4x4`, "-frames:v", "1", path.join(dir, "soat-16.png")]);
+-console.log(`Tổng thể: ${rel(path.join(dir, "soat-16.png"))}`);
++const s16 = path.join(dir, "soat-16.png");
++if (force || !existsSync(s16) || statSync(s16).mtimeMs < videoTime) {
++  ff(["-i", video, "-vf", `fps=16/${dur},scale=480:270,tile=4x4`, "-frames:v", "1", s16]);
++  console.log(`Tổng thể: ${rel(s16)}`);
++} else {
++  console.log(`Tổng thể: ${rel(s16)} (đã có, mới hơn video)`);
++}
+ 
+ // Mốc bắt đầu từng cảnh (giây) — để nói đoạn lỗi nằm ở cảnh nào
+@@ -90,14 +95,19 @@
+   process.exit(0);
+ }
+-const tmp = nhapDir(slug, "soat-tmp");
+-let n = 0;
+-for (const m of moments) {
+-  const pad = Math.min(0.3, (m.b - m.a) / 4);
+-  for (const t of [m.a + pad, (m.a + m.b) / 2, m.b - pad]) {
+-    ff(["-ss", t.toFixed(2), "-i", video, "-frames:v", "1", "-vf", "scale=640:360", path.join(tmp, `k${String(n++).padStart(3, "0")}.png`)]);
++const out = path.join(dir, "soat-khoanh-khac.png");
++if (force || !existsSync(out) || statSync(out).mtimeMs < videoTime) {
++  const tmp = nhapDir(slug, "soat-tmp");
++  let n = 0;
++  for (const m of moments) {
++    const pad = Math.min(0.3, (m.b - m.a) / 4);
++    for (const t of [m.a + pad, (m.a + m.b) / 2, m.b - pad]) {
++      ff(["-ss", t.toFixed(2), "-i", video, "-frames:v", "1", "-vf", "scale=640:360", path.join(tmp, `k${String(n++).padStart(3, "0")}.png`)]);
++    }
+   }
++  ff(["-i", path.join(tmp, "k%03d.png"), "-vf", `tile=3x${moments.length}`, "-frames:v", "1", out]);
++  rmSync(tmp, { recursive: true, force: true });
++  console.log(`Khoảnh khắc: ${rel(out)} — mỗi hàng là đầu / giữa / cuối câu. Đối chiếu từng hàng:`);
++} else {
++  console.log(`Khoảnh khắc: ${rel(out)} (đã có, mới hơn video)`);
+ }
+-const out = path.join(dir, "soat-khoanh-khac.png");
+-ff(["-i", path.join(tmp, "k%03d.png"), "-vf", `tile=3x${moments.length}`, "-frames:v", "1", out]);
+-rmSync(tmp, { recursive: true, force: true });
+-console.log(`Khoảnh khắc: ${rel(out)} — mỗi hàng là đầu / giữa / cuối câu. Đối chiếu từng hàng:`);

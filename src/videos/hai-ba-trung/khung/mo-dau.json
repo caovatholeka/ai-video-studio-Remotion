@@ -1,0 +1,119 @@
+{
+  "chuong": "mo-dau",
+  "khung": [
+    {
+      "id": "k001",
+      "canh": "c0-mo-dau",
+      "cue": 0,
+      "tu": 0,
+      "den": 6.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "langQueLacViet",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "danChung",
+          "viec": "người dân lam lũ dưới thời Bắc thuộc"
+        }
+      ],
+      "props": {
+        "place": "lang-que",
+        "time": "ngay",
+        "name": "Đất Việt",
+        "sub": "Bắc thuộc tăm tối",
+        "walkers": [
+          {
+            "who": "danChung",
+            "from": "trai",
+            "at": 0.5
+          }
+        ]
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.2:0.4"
+      ],
+      "lyDo": "Mở đầu toàn cảnh làng quê Lạc Việt trong thời kỳ Bắc thuộc tăm tối"
+    },
+    {
+      "id": "k002",
+      "canh": "c0-mo-dau",
+      "cue": 0,
+      "tu": 6.5,
+      "den": 11.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "khongGianToi",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trungTrac",
+          "viec": "hình tượng nữ anh hùng quật khởi"
+        }
+      ],
+      "props": {
+        "who": "trungTrac",
+        "co": "can",
+        "face": "Driven",
+        "name": "Trưng Trắc",
+        "role": "Thủ lĩnh khởi nghĩa"
+      },
+      "sfx": [
+        "kiem-rut@0.5:0.5"
+      ],
+      "lyDo": "Cận cảnh Trưng Trắc thể hiện ý chí vung gươm quật khởi giành lại độc lập non sông"
+    },
+    {
+      "id": "k003",
+      "canh": "c0-mo-dau",
+      "cue": 1,
+      "tu": 11.5,
+      "den": 20.0,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trungTrac",
+          "viec": "thủ lĩnh Hai Bà Trưng"
+        },
+        {
+          "id": "trungNhi",
+          "viec": "dũng tướng Hai Bà Trưng"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "trungTrac",
+            "name": "Trưng Trắc",
+            "role": "Thủ lĩnh",
+            "appearAt": 0.5
+          },
+          {
+            "slot": 2,
+            "who": "trungNhi",
+            "name": "Trưng Nhị",
+            "role": "Dũng tướng",
+            "appearAt": 1.0
+          }
+        ],
+        "stamps": [
+          {
+            "at": 1.5,
+            "text": "Hai Bà Trưng",
+            "sub": "Mê Linh",
+            "x": 960,
+            "y": 380
+          }
+        ]
+      },
+      "sfx": [
+        "dong-dau@1.5:0.6"
+      ],
+      "lyDo": "Thẻ đôi giới thiệu Hai Bà Trưng lãnh đạo cuộc khởi nghĩa lẫy lừng làm rung chuyển nhà Hán"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "title": "Trận Bạch Đằng năm 938",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "transitionFrames": 15,
+  "scenes": [
+    {
+      "id": "title",
+      "durationInFrames": 180,
+      "cues": [
+        {
+          "from": 1,
+          "to": 5.6,
+          "text": "Năm 938, trên sông Bạch Đằng đã diễn ra một trận thủy chiến lẫy lừng."
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gio",
+          "from": 0,
+          "to": 6,
+          "volume": 0.25
+        },
+        {
+          "id": "vut-chuyen-canh",
+          "at": 0.15,
+          "volume": 0.43
+        },
+        {
+          "id": "trong-tran-1",
+          "at": 0.3,
+          "volume": 0.68
+        },
+        {
+          "id": "trong-tran-3",
+          "at": 0.95,
+          "volume": 0.6
+        },
+        {
+          "id": "dong-dau",
+          "at": 1.45,
+          "volume": 0.77
+        },
+        {
+          "id": "trong-tran-2",
+          "at": 1.5,
+          "volume": 0.85
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "durationInFrames": 330,
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 6.4,
+          "text": "Vua Nam Hán sai con trai là Lưu Hoằng Tháo đem đại quân, theo đường biển sang xâm lược nước ta."
+        },
+        {
+          "from": 6.7,
+          "to": 10.4,
+          "text": "Ngô Quyền đã chờ sẵn ở cửa sông Bạch Đằng."
+        }
+      ],
+      "sfx": [
+        {
+          "id": "song-bien",
+          "from": 0,
+          "to": 11,
+          "volume": 0.35
+        },
+        {
+          "id": "tu-va",
+          "at": 0.5,
+          "volume": 0.55
+        },
+        {
+          "id": "trong-tran-nhip",
+          "from": 0.8,
+          "to": 6.8,
+          "volume": 0.35,
+          "fadeOut": 1
+        },
+        {
+          "id": "pop",
+          "at": 6.55,
+          "volume": 0.6
+        },
+        {
+          "id": "trong-tran-1",
+          "at": 6.6,
+          "volume": 0.8
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "durationInFrames": 300,
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 4.8,
+          "text": "Biết thuyền giặc to, nặng, khó xoay trở, Ngô Quyền bày ra một kế lạ."
+        }
+      ],
+      "bubbles": [
+        {
+          "from": 5,
+          "to": 9.4,
+          "speaker": "Ngô Quyền",
+          "text": "Cắm cọc nhọn xuống lòng sông. Đợi triều lên, nhử giặc vào bãi cọc!"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "song-nuoc",
+          "from": 0,
+          "to": 10,
+          "volume": 0.3
+        },
+        {
+          "id": "gio",
+          "from": 0,
+          "to": 10,
+          "volume": 0.12
+        },
+        {
+          "id": "trong-tran-3",
+          "at": 4.7,
+          "volume": 0.5
+        },
+        {
+          "id": "pop",
+          "at": 5,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "stakes",
+      "durationInFrames": 330,
+      "cues": [
+        {
+          "from": 0.3,
+          "to": 5.4,
+          "text": "Quân sĩ đẵn gỗ, đẽo nhọn, bịt sắt, rồi đóng thành bãi cọc lớn dưới lòng sông."
+        },
+        {
+          "from": 5.8,
+          "to": 10.4,
+          "text": "Khi nước triều lên, cả bãi cọc bị che lấp hoàn toàn."
+        }
+      ],
+      "sfx": [
+        {
+          "id": "pop",
+          "at": 3.17,
+          "volume": 0.5
+        },
+        {
+          "id": "pop",
+          "at": 5.73,
+          "volume": 0.5
+        },
+        {
+          "id": "ken-ket-go",
+          "at": 8.3,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "battle",
+      "durationInFrames": 630,
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 6.6,
+          "text": "Quân ta dùng thuyền nhẹ ra khiêu chiến, rồi giả vờ thua chạy, nhử giặc vào sâu trong bãi cọc."
+        },
+        {
+          "from": 9.6,
+          "to": 12.8,
+          "text": "Nước triều rút, Ngô Quyền cho quân đánh quật trở lại."
+        },
+        {
+          "from": 13,
+          "to": 17,
+          "text": "Thuyền giặc to nặng, va vào cọc nhọn, vỡ tan và đắm rất nhiều."
+        },
+        {
+          "from": 17.2,
+          "to": 20.6,
+          "text": "Lưu Hoằng Tháo tử trận, quân Nam Hán đại bại."
+        }
+      ],
+      "bubbles": [
+        {
+          "from": 6.8,
+          "to": 9.4,
+          "speaker": "Lưu Hoằng Tháo",
+          "text": "Đuổi theo! Đừng để chúng chạy thoát!"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "song-nuoc",
+          "from": 0,
+          "to": 21,
+          "volume": 0.3
+        },
+        {
+          "id": "cheo-thuyen",
+          "from": 0,
+          "to": 7.5,
+          "volume": 0.4
+        },
+        {
+          "id": "tu-va",
+          "at": 0.3,
+          "volume": 0.36
+        },
+        {
+          "id": "trong-tran-nhip",
+          "from": 0.5,
+          "to": 9.5,
+          "volume": 0.3,
+          "fadeOut": 1.5
+        },
+        {
+          "id": "pop",
+          "at": 6.8,
+          "volume": 0.5
+        },
+        {
+          "id": "vut-chuyen-canh",
+          "at": 9.6,
+          "volume": 0.4
+        },
+        {
+          "id": "ho-xung-tran",
+          "at": 10.3,
+          "volume": 0.72
+        },
+        {
+          "id": "trong-tran-nhip",
+          "from": 11,
+          "to": 20.8,
+          "volume": 0.45,
+          "fadeOut": 1
+        },
+        {
+          "id": "ho-xung-tran",
+          "at": 17.3,
+          "volume": 0.4
+        },
+        {
+          "id": "rec-war-horn-2-viking",
+          "at": 10,
+          "offset": 0.5,
+          "trim": 3,
+          "volume": 0.5
+        },
+        {
+          "id": "rec-war-cry-1",
+          "at": 10.4,
+          "offset": 1.05,
+          "trim": 4.5,
+          "volume": 0.7
+        },
+        {
+          "id": "rec-war-cry-2",
+          "at": 10.7,
+          "volume": 0.55
+        },
+        {
+          "id": "rec-men-panic-1",
+          "at": 12,
+          "offset": 4.4,
+          "trim": 3.5,
+          "volume": 0.4
+        },
+        {
+          "id": "rec-sword-battle-vikings",
+          "at": 14.4,
+          "offset": 130.75,
+          "trim": 6,
+          "volume": 0.45
+        },
+        {
+          "id": "rec-sword-clash-1",
+          "at": 15.2,
+          "offset": 0.75,
+          "trim": 0.9,
+          "volume": 0.5
+        },
+        {
+          "id": "rec-sword-clash-1",
+          "at": 15.9,
+          "offset": 2.85,
+          "trim": 0.9,
+          "volume": 0.45
+        },
+        {
+          "id": "rec-sword-clash-1",
+          "at": 16.7,
+          "offset": 7.25,
+          "trim": 0.9,
+          "volume": 0.5
+        },
+        {
+          "id": "rec-war-cry-3",
+          "at": 17.4,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "durationInFrames": 390,
+      "cues": [
+        {
+          "from": 0.5,
+          "to": 4.8,
+          "text": "Mùa xuân năm 939, Ngô Quyền xưng vương, đóng đô ở Cổ Loa."
+        },
+        {
+          "from": 5,
+          "to": 11.8,
+          "text": "Chiến thắng Bạch Đằng đã chấm dứt hơn một nghìn năm Bắc thuộc, mở ra thời kỳ độc lập lâu dài cho dân tộc."
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gio",
+          "from": 0,
+          "to": 13,
+          "volume": 0.15,
+          "fadeOut": 1.5
+        },
+        {
+          "id": "reo-ho",
+          "at": 0.3,
+          "volume": 0.63
+        },
+        {
+          "id": "tu-va",
+          "at": 0.5,
+          "volume": 0.39
+        },
+        {
+          "id": "trong-tran-1",
+          "at": 0.6,
+          "volume": 0.63
+        },
+        {
+          "id": "trong-tran-3",
+          "at": 1.2,
+          "volume": 0.6
+        },
+        {
+          "id": "dong-dau",
+          "at": 1.45,
+          "volume": 0.56
+        },
+        {
+          "id": "trong-tran-2",
+          "at": 1.8,
+          "volume": 0.63
+        },
+        {
+          "id": "reo-ho",
+          "at": 5,
+          "volume": 0.35
+        },
+        {
+          "id": "rec-victory-cheer-1",
+          "at": 0.3,
+          "offset": 7.1,
+          "trim": 5,
+          "volume": 0.55
+        },
+        {
+          "id": "rec-sword-unsheathe-1-katana",
+          "at": 0.5,
+          "trim": 1.6,
+          "volume": 0.45
+        },
+        {
+          "id": "rec-victory-cheer-1",
+          "at": 5,
+          "offset": 13,
+          "trim": 5,
+          "volume": 0.3
+        }
+      ]
+    }
+  ],
+  "genre": "lich-su",
+  "credits": [
+    "Nhân vật: Open Peeps (Pablo Stanley, CC0) qua react-peeps (MIT)",
+    "Bản đồ: Natural Earth (public domain)"
+  ]
+}

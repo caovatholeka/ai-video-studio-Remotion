@@ -1,0 +1,578 @@
+{
+  "title": "SOLAR ODYSSEY — A POV Journey Through All 8 Planets",
+  "genre": "vien-tuong",
+  "language": "en-US",
+  "voice": {
+    "engine": "kokoro",
+    "language": "en-US",
+    "voice": "am_michael"
+  },
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "transitionFrames": 0,
+  "transition": "none",
+  "credits": [
+    "Visuals & Spacecraft Continuity: Muse AI Image & Video Generation (Helios-Vanguard Reference Pipeline)",
+    "Scientific Calibration & Public Imagery Reference: NASA / JPL / ESA",
+    "Narration: Kokoro-82M (am_michael, Apache-2.0)",
+    "Sound Design & Spacecraft Sonification: Procedural Vacuum-Compliant Synthesis",
+    "Music: Through The Universe by vitalezzz (CC0 1.0); Tension by Komiku (Loyalty Freak Music) (CC0 1.0); Sad orchestral theme by obscure music (CC0 1.0); Fantasy Orchestral Theme by Joth (CC0 1.0); Pondering the Cosmos by Ruskerdax (CC0 1.0)"
+  ],
+  "scenes": [
+    {
+      "id": "SC01",
+      "title": "Introduction — The Staging Orbit",
+      "durationInFrames": 1200,
+      "cues": [
+        {
+          "from": 6.35,
+          "to": 11.925,
+          "text": "You are aboard a spacecraft, at the very beginning of an extraordinary journey.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH002.wav",
+            "duration": 5.575
+          }
+        },
+        {
+          "from": 14.35,
+          "to": 21.725,
+          "text": "Ahead lie eight worlds. Every planet that circles our Sun, each one completely different from the last.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH003.wav",
+            "duration": 7.375
+          }
+        },
+        {
+          "from": 22.35,
+          "to": 29.3,
+          "text": "The planets never line up in a row. Reaching all eight means years of curving paths around the Sun.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH004.wav",
+            "duration": 6.95
+          }
+        },
+        {
+          "from": 31.35,
+          "to": 35.225,
+          "text": "From here, the other worlds are only points of light.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH005.wav",
+            "duration": 3.875
+          }
+        },
+        {
+          "from": 44.35,
+          "to": 48.5,
+          "text": "The voyage will take years. You will cross it in minutes.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH007.wav",
+            "duration": 4.15
+          }
+        }
+      ]
+    },
+    {
+      "id": "SC02",
+      "title": "Mercury — The Scorched World",
+      "durationInFrames": 1440,
+      "cues": [
+        {
+          "from": 56.35,
+          "to": 59.4,
+          "text": "You approach a world of ancient scars.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH009.wav",
+            "duration": 3.05
+          }
+        },
+        {
+          "from": 64.35,
+          "to": 71.3,
+          "text": "There are no oceans here. No clouds. Only cratered plains under the relentless light of the Sun.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH010.wav",
+            "duration": 6.95
+          }
+        },
+        {
+          "from": 73.35,
+          "to": 81.6,
+          "text": "Mercury circles the Sun every eighty-eight days. Sunlight here is nearly seven times stronger than on Earth.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH011.wav",
+            "duration": 8.25
+          }
+        },
+        {
+          "from": 82.35,
+          "to": 88.425,
+          "text": "These cliffs rose as Mercury's iron core cooled, and the whole planet slowly shrank.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH012.wav",
+            "duration": 6.075
+          }
+        },
+        {
+          "from": 90.35,
+          "to": 97.8,
+          "text": "By day, the ground reaches four hundred thirty degrees Celsius. By night, minus one hundred eighty.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH013.wav",
+            "duration": 7.45
+          }
+        },
+        {
+          "from": 98.35,
+          "to": 104.1,
+          "text": "Yet Mercury is not the hottest planet. Its heat escapes straight into space.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH014.wav",
+            "duration": 5.75
+          }
+        }
+      ]
+    },
+    {
+      "id": "SC03",
+      "title": "Venus — The Veiled Furnace",
+      "durationInFrames": 1440,
+      "cues": [
+        {
+          "from": 116.35,
+          "to": 120.525,
+          "text": "Four months later, a brilliant world fills your view.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH017.wav",
+            "duration": 4.175
+          }
+        },
+        {
+          "from": 124.35,
+          "to": 131.325,
+          "text": "Venus is nearly Earth's size. But no camera will ever show you its ground in ordinary light.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH018.wav",
+            "duration": 6.975
+          }
+        },
+        {
+          "from": 132.1,
+          "to": 140.25,
+          "text": "An unbroken layer of sulfuric acid clouds reflects most of the sunlight and hides the surface completely.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH019.wav",
+            "duration": 8.15
+          }
+        },
+        {
+          "from": 140.53,
+          "to": 149.505,
+          "text": "Only radar can see through. Beneath the clouds, a crushing carbon dioxide atmosphere traps heat in a runaway greenhouse.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH020.wav",
+            "duration": 8.975
+          }
+        },
+        {
+          "from": 149.785,
+          "to": 159.76,
+          "text": "The surface reaches about four hundred sixty-four degrees Celsius. Hotter than Mercury, though Venus is nearly twice as far from the Sun.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH021.wav",
+            "duration": 9.975
+          }
+        },
+        {
+          "from": 160.35,
+          "to": 164.975,
+          "text": "The air there presses down ninety-two times harder than on Earth.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH022.wav",
+            "duration": 4.625
+          }
+        }
+      ]
+    },
+    {
+      "id": "SC04",
+      "title": "Earth — The Pale Blue Thread",
+      "durationInFrames": 1728,
+      "cues": [
+        {
+          "from": 184.35,
+          "to": 187.125,
+          "text": "And then, a blue world. Home.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH026.wav",
+            "duration": 2.775
+          }
+        },
+        {
+          "from": 193.35,
+          "to": 200.65,
+          "text": "One astronomical unit from the Sun, liquid water covers seventy-one percent of Earth's surface.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH027.wav",
+            "duration": 7.3
+          }
+        },
+        {
+          "from": 203.35,
+          "to": 211.4,
+          "text": "Clouds drift over oceans. Storms turn slowly. Every one of them lives inside this thin layer of air.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH028.wav",
+            "duration": 8.05
+          }
+        },
+        {
+          "from": 212.35,
+          "to": 217.975,
+          "text": "Seen edge-on, the entire atmosphere is a thin blue thread against the dark.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH029.wav",
+            "duration": 5.625
+          }
+        },
+        {
+          "from": 221.35,
+          "to": 225.325,
+          "text": "Earth is the only world we know of that holds life.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH030.wav",
+            "duration": 3.975
+          }
+        },
+        {
+          "from": 236.35,
+          "to": 239.45,
+          "text": "You leave it behind, and carry it with you.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH032.wav",
+            "duration": 3.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "SC05",
+      "title": "Mars — The Silent Desert",
+      "durationInFrames": 1776,
+      "cues": [
+        {
+          "from": 248.35,
+          "to": 252.6,
+          "text": "Seven months on, the Sun has grown smaller and dimmer.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH034.wav",
+            "duration": 4.25
+          }
+        },
+        {
+          "from": 256.35,
+          "to": 262.525,
+          "text": "Mars is about half the width of Earth, yet its day lasts just over twenty-four hours.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH035.wav",
+            "duration": 6.175
+          }
+        },
+        {
+          "from": 265.1,
+          "to": 275.675,
+          "text": "Below rises Olympus Mons, the largest known volcano in the Solar System. More than twenty kilometers high, and about six hundred wide.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH036.wav",
+            "duration": 10.575
+          }
+        },
+        {
+          "from": 275.955,
+          "to": 283.53,
+          "text": "Iron oxide in the dust gives Mars its color. The air is less than one percent as dense as Earth's.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH037.wav",
+            "duration": 7.575
+          }
+        },
+        {
+          "from": 285.35,
+          "to": 295.35,
+          "text": "Then the ground splits open. Valles Marineris runs more than three thousand kilometers across the planet, and plunges several kilometers deep.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH038.wav",
+            "duration": 10.0
+          }
+        },
+        {
+          "from": 304.35,
+          "to": 307.125,
+          "text": "A vast, cold desert world.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH040.wav",
+            "duration": 2.775
+          }
+        }
+      ]
+    },
+    {
+      "id": "SC06",
+      "title": "Interplanetary Transit — The Asteroid Belt",
+      "durationInFrames": 672,
+      "cues": [
+        {
+          "from": 316.35,
+          "to": 320.025,
+          "text": "Beyond Mars, the distances grow enormous.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH042.wav",
+            "duration": 3.675
+          }
+        },
+        {
+          "from": 323.35,
+          "to": 330.6,
+          "text": "This is the asteroid belt. In films it is crowded. In reality, it is mostly empty space.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH043.wav",
+            "duration": 7.25
+          }
+        },
+        {
+          "from": 339.35,
+          "to": 342.3,
+          "text": "Behind you, the Sun keeps shrinking.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH045.wav",
+            "duration": 2.95
+          }
+        }
+      ]
+    },
+    {
+      "id": "SC07",
+      "title": "Jupiter — The Giant",
+      "durationInFrames": 2208,
+      "cues": [
+        {
+          "from": 360.35,
+          "to": 368.425,
+          "text": "Jupiter. Eleven times wider than Earth, it holds more than twice the mass of all the other planets combined.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH048.wav",
+            "duration": 8.075
+          }
+        },
+        {
+          "from": 370.35,
+          "to": 377.35,
+          "text": "There is no surface to land on. Only hydrogen and helium, deepening into darkness and pressure.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH049.wav",
+            "duration": 7.0
+          }
+        },
+        {
+          "from": 380.35,
+          "to": 388.675,
+          "text": "Jupiter spins once in under ten hours, faster than any other world, pulling its clouds into opposing bands.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH050.wav",
+            "duration": 8.325
+          }
+        },
+        {
+          "from": 400.35,
+          "to": 404.875,
+          "text": "The Great Red Spot. A storm wider than the entire Earth.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH052.wav",
+            "duration": 4.525
+          }
+        },
+        {
+          "from": 409.35,
+          "to": 416.775,
+          "text": "A small shadow crosses the clouds. It belongs to Io, the most volcanically active world known.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH053.wav",
+            "duration": 7.425
+          }
+        },
+        {
+          "from": 418.35,
+          "to": 425.725,
+          "text": "You keep your distance. Jupiter's radiation belts are among the harshest environments in the Solar System.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH054.wav",
+            "duration": 7.375
+          }
+        }
+      ]
+    },
+    {
+      "id": "SC08",
+      "title": "Saturn — The Ringed World",
+      "durationInFrames": 2208,
+      "cues": [
+        {
+          "from": 452.35,
+          "to": 458.7,
+          "text": "Two years later, you have nearly doubled your distance from the Sun. And waiting here is Saturn.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH058.wav",
+            "duration": 6.35
+          }
+        },
+        {
+          "from": 462.35,
+          "to": 472.6,
+          "text": "Its main rings stretch about two hundred seventy thousand kilometers from edge to edge. Yet in most places, they are only about ten meters thick.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH059.wav",
+            "duration": 10.25
+          }
+        },
+        {
+          "from": 474.35,
+          "to": 483.8,
+          "text": "They are not solid. They are countless pieces of water ice, from tiny grains to chunks as large as a house, each on its own orbit.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH060.wav",
+            "duration": 9.45
+          }
+        },
+        {
+          "from": 496.35,
+          "to": 502.325,
+          "text": "At the north pole, the winds flow in a vast six-sided pattern called the hexagon.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH062.wav",
+            "duration": 5.975
+          }
+        },
+        {
+          "from": 504.35,
+          "to": 510.25,
+          "text": "Saturn is so light for its size that its average density is less than water's.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH063.wav",
+            "duration": 5.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "SC09",
+      "title": "Uranus — The Sideways World",
+      "durationInFrames": 1584,
+      "cues": [
+        {
+          "from": 546.35,
+          "to": 552.375,
+          "text": "Three more years. Nineteen times farther from the Sun than Earth, you reach Uranus.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH068.wav",
+            "duration": 6.025
+          }
+        },
+        {
+          "from": 556.35,
+          "to": 561.9,
+          "text": "Methane in its atmosphere absorbs red light, leaving this soft blue-green.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH069.wav",
+            "duration": 5.55
+          }
+        },
+        {
+          "from": 566.35,
+          "to": 575.875,
+          "text": "Uranus is tipped on its side. Over its eighty-four-year orbit, each pole gets decades of sunlight, then decades of darkness.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH070.wav",
+            "duration": 9.525
+          }
+        },
+        {
+          "from": 576.35,
+          "to": 583.2,
+          "text": "Only one spacecraft has ever been here before: Voyager Two, in nineteen eighty-six.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH071.wav",
+            "duration": 6.85
+          }
+        }
+      ]
+    },
+    {
+      "id": "SC10",
+      "title": "Neptune — The Last Planet",
+      "durationInFrames": 1776,
+      "cues": [
+        {
+          "from": 610.35,
+          "to": 617.75,
+          "text": "Nearly four years later, four and a half billion kilometers from the Sun. Neptune. The last planet.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH075.wav",
+            "duration": 7.4
+          }
+        },
+        {
+          "from": 620.35,
+          "to": 627.675,
+          "text": "It is a paler blue than old photographs suggested. Close in tone to Uranus, but slightly deeper.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH076.wav",
+            "duration": 7.325
+          }
+        },
+        {
+          "from": 630.35,
+          "to": 640.75,
+          "text": "Sunlight here is about nine hundred times weaker than at Earth. Yet the winds are the fastest of any planet, over two thousand kilometers per hour.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH077.wav",
+            "duration": 10.4
+          }
+        },
+        {
+          "from": 642.35,
+          "to": 649.1,
+          "text": "Light that leaves the Sun reaches Earth in about eight minutes. Here, it takes about four hours.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH078.wav",
+            "duration": 6.75
+          }
+        },
+        {
+          "from": 662.35,
+          "to": 665.75,
+          "text": "Eight worlds. Each one unlike the others.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH080.wav",
+            "duration": 3.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "SC11",
+      "title": "Closing — Looking Back",
+      "durationInFrames": 288,
+      "cues": [
+        {
+          "from": 668.35,
+          "to": 674.95,
+          "text": "Behind you, the Sun is a single bright star. Every world you passed still turns around it.",
+          "voice": {
+            "file": "solar_odyssey_001/voiceover/VO_SH081.wav",
+            "duration": 6.6
+          }
+        }
+      ]
+    }
+  ]
+}

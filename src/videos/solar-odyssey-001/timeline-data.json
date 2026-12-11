@@ -1,0 +1,3255 @@
+{
+  "project_id": "SOLAR_ODYSSEY_001",
+  "fps": 24,
+  "total_frames": 16320,
+  "shots": [
+    {
+      "shot_id": "SH001",
+      "scene_id": "SC01",
+      "planet_id": null,
+      "start_frame": 0,
+      "end_frame": 144,
+      "duration_frames": 144,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH001.mp4"
+    },
+    {
+      "shot_id": "SH002",
+      "scene_id": "SC01",
+      "planet_id": null,
+      "start_frame": 144,
+      "end_frame": 336,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH002.mp4"
+    },
+    {
+      "shot_id": "SH003",
+      "scene_id": "SC01",
+      "planet_id": null,
+      "start_frame": 336,
+      "end_frame": 528,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH003.mp4"
+    },
+    {
+      "shot_id": "SH004",
+      "scene_id": "SC01",
+      "planet_id": null,
+      "start_frame": 528,
+      "end_frame": 744,
+      "duration_frames": 216,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH004.mp4"
+    },
+    {
+      "shot_id": "SH005",
+      "scene_id": "SC01",
+      "planet_id": null,
+      "start_frame": 744,
+      "end_frame": 912,
+      "duration_frames": 168,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH005.mp4"
+    },
+    {
+      "shot_id": "SH006",
+      "scene_id": "SC01",
+      "planet_id": null,
+      "start_frame": 912,
+      "end_frame": 1056,
+      "duration_frames": 144,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH006.mp4"
+    },
+    {
+      "shot_id": "SH007",
+      "scene_id": "SC01",
+      "planet_id": null,
+      "start_frame": 1056,
+      "end_frame": 1200,
+      "duration_frames": 144,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH007.mp4"
+    },
+    {
+      "shot_id": "SH008",
+      "scene_id": "SC02",
+      "planet_id": "PLANET_01_MERCURY",
+      "start_frame": 1200,
+      "end_frame": 1344,
+      "duration_frames": 144,
+      "transition": "scene_transition:TR_00_STAGING_TO_MERCURY (0.5 s dip-to-black into mission card)",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH008.mp4"
+    },
+    {
+      "shot_id": "SH009",
+      "scene_id": "SC02",
+      "planet_id": "PLANET_01_MERCURY",
+      "start_frame": 1344,
+      "end_frame": 1536,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH009.mp4"
+    },
+    {
+      "shot_id": "SH010",
+      "scene_id": "SC02",
+      "planet_id": "PLANET_01_MERCURY",
+      "start_frame": 1536,
+      "end_frame": 1752,
+      "duration_frames": 216,
+      "transition": "seamless_match_cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH010.mp4"
+    },
+    {
+      "shot_id": "SH011",
+      "scene_id": "SC02",
+      "planet_id": "PLANET_01_MERCURY",
+      "start_frame": 1752,
+      "end_frame": 1968,
+      "duration_frames": 216,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH011.mp4"
+    },
+    {
+      "shot_id": "SH012",
+      "scene_id": "SC02",
+      "planet_id": "PLANET_01_MERCURY",
+      "start_frame": 1968,
+      "end_frame": 2160,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH012.mp4"
+    },
+    {
+      "shot_id": "SH013",
+      "scene_id": "SC02",
+      "planet_id": "PLANET_01_MERCURY",
+      "start_frame": 2160,
+      "end_frame": 2352,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH013.mp4"
+    },
+    {
+      "shot_id": "SH014",
+      "scene_id": "SC02",
+      "planet_id": "PLANET_01_MERCURY",
+      "start_frame": 2352,
+      "end_frame": 2520,
+      "duration_frames": 168,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH014.mp4"
+    },
+    {
+      "shot_id": "SH015",
+      "scene_id": "SC02",
+      "planet_id": "PLANET_01_MERCURY",
+      "start_frame": 2520,
+      "end_frame": 2640,
+      "duration_frames": 120,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH015.mp4"
+    },
+    {
+      "shot_id": "SH016",
+      "scene_id": "SC03",
+      "planet_id": "PLANET_02_VENUS",
+      "start_frame": 2640,
+      "end_frame": 2784,
+      "duration_frames": 144,
+      "transition": "scene_transition:TR_01_MERCURY_TO_VENUS (0.5 s dip-to-black into mission card)",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH016.mp4"
+    },
+    {
+      "shot_id": "SH017",
+      "scene_id": "SC03",
+      "planet_id": "PLANET_02_VENUS",
+      "start_frame": 2784,
+      "end_frame": 2976,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH017.mp4"
+    },
+    {
+      "shot_id": "SH018",
+      "scene_id": "SC03",
+      "planet_id": "PLANET_02_VENUS",
+      "start_frame": 2976,
+      "end_frame": 3168,
+      "duration_frames": 192,
+      "transition": "seamless_match_cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH018.mp4"
+    },
+    {
+      "shot_id": "SH019",
+      "scene_id": "SC03",
+      "planet_id": "PLANET_02_VENUS",
+      "start_frame": 3168,
+      "end_frame": 3360,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH019.mp4"
+    },
+    {
+      "shot_id": "SH020",
+      "scene_id": "SC03",
+      "planet_id": "PLANET_02_VENUS",
+      "start_frame": 3360,
+      "end_frame": 3576,
+      "duration_frames": 216,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH020.mp4"
+    },
+    {
+      "shot_id": "SH021",
+      "scene_id": "SC03",
+      "planet_id": "PLANET_02_VENUS",
+      "start_frame": 3576,
+      "end_frame": 3840,
+      "duration_frames": 264,
+      "transition": "cut",
+      "playback_rate": 0.9091,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH021.mp4"
+    },
+    {
+      "shot_id": "SH022",
+      "scene_id": "SC03",
+      "planet_id": "PLANET_02_VENUS",
+      "start_frame": 3840,
+      "end_frame": 3984,
+      "duration_frames": 144,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH022.mp4"
+    },
+    {
+      "shot_id": "SH023",
+      "scene_id": "SC03",
+      "planet_id": "PLANET_02_VENUS",
+      "start_frame": 3984,
+      "end_frame": 4080,
+      "duration_frames": 96,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH023.mp4"
+    },
+    {
+      "shot_id": "SH024",
+      "scene_id": "SC04",
+      "planet_id": "PLANET_03_EARTH",
+      "start_frame": 4080,
+      "end_frame": 4224,
+      "duration_frames": 144,
+      "transition": "scene_transition:TR_02_VENUS_TO_EARTH (0.5 s dip-to-black into mission card)",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH024.mp4"
+    },
+    {
+      "shot_id": "SH025",
+      "scene_id": "SC04",
+      "planet_id": "PLANET_03_EARTH",
+      "start_frame": 4224,
+      "end_frame": 4416,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH025.mp4"
+    },
+    {
+      "shot_id": "SH026",
+      "scene_id": "SC04",
+      "planet_id": "PLANET_03_EARTH",
+      "start_frame": 4416,
+      "end_frame": 4632,
+      "duration_frames": 216,
+      "transition": "seamless_match_cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH026.mp4"
+    },
+    {
+      "shot_id": "SH027",
+      "scene_id": "SC04",
+      "planet_id": "PLANET_03_EARTH",
+      "start_frame": 4632,
+      "end_frame": 4872,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH027.mp4"
+    },
+    {
+      "shot_id": "SH028",
+      "scene_id": "SC04",
+      "planet_id": "PLANET_03_EARTH",
+      "start_frame": 4872,
+      "end_frame": 5088,
+      "duration_frames": 216,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH028.mp4"
+    },
+    {
+      "shot_id": "SH029",
+      "scene_id": "SC04",
+      "planet_id": "PLANET_03_EARTH",
+      "start_frame": 5088,
+      "end_frame": 5304,
+      "duration_frames": 216,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH029.mp4"
+    },
+    {
+      "shot_id": "SH030",
+      "scene_id": "SC04",
+      "planet_id": "PLANET_03_EARTH",
+      "start_frame": 5304,
+      "end_frame": 5520,
+      "duration_frames": 216,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH030.mp4"
+    },
+    {
+      "shot_id": "SH031",
+      "scene_id": "SC04",
+      "planet_id": "PLANET_03_EARTH",
+      "start_frame": 5520,
+      "end_frame": 5664,
+      "duration_frames": 144,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH031.mp4"
+    },
+    {
+      "shot_id": "SH032",
+      "scene_id": "SC04",
+      "planet_id": "PLANET_03_EARTH",
+      "start_frame": 5664,
+      "end_frame": 5808,
+      "duration_frames": 144,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH032.mp4"
+    },
+    {
+      "shot_id": "SH033",
+      "scene_id": "SC05",
+      "planet_id": "PLANET_04_MARS",
+      "start_frame": 5808,
+      "end_frame": 5952,
+      "duration_frames": 144,
+      "transition": "scene_transition:TR_03_EARTH_TO_MARS (0.5 s dip-to-black into mission card)",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH033.mp4"
+    },
+    {
+      "shot_id": "SH034",
+      "scene_id": "SC05",
+      "planet_id": "PLANET_04_MARS",
+      "start_frame": 5952,
+      "end_frame": 6144,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH034.mp4"
+    },
+    {
+      "shot_id": "SH035",
+      "scene_id": "SC05",
+      "planet_id": "PLANET_04_MARS",
+      "start_frame": 6144,
+      "end_frame": 6360,
+      "duration_frames": 216,
+      "transition": "seamless_match_cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH035.mp4"
+    },
+    {
+      "shot_id": "SH036",
+      "scene_id": "SC05",
+      "planet_id": "PLANET_04_MARS",
+      "start_frame": 6360,
+      "end_frame": 6600,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH036.mp4"
+    },
+    {
+      "shot_id": "SH037",
+      "scene_id": "SC05",
+      "planet_id": "PLANET_04_MARS",
+      "start_frame": 6600,
+      "end_frame": 6840,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH037.mp4"
+    },
+    {
+      "shot_id": "SH038",
+      "scene_id": "SC05",
+      "planet_id": "PLANET_04_MARS",
+      "start_frame": 6840,
+      "end_frame": 7128,
+      "duration_frames": 288,
+      "transition": "cut",
+      "playback_rate": 0.8333,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH038.mp4"
+    },
+    {
+      "shot_id": "SH039",
+      "scene_id": "SC05",
+      "planet_id": "PLANET_04_MARS",
+      "start_frame": 7128,
+      "end_frame": 7296,
+      "duration_frames": 168,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH039.mp4"
+    },
+    {
+      "shot_id": "SH040",
+      "scene_id": "SC05",
+      "planet_id": "PLANET_04_MARS",
+      "start_frame": 7296,
+      "end_frame": 7464,
+      "duration_frames": 168,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH040.mp4"
+    },
+    {
+      "shot_id": "SH041",
+      "scene_id": "SC05",
+      "planet_id": "PLANET_04_MARS",
+      "start_frame": 7464,
+      "end_frame": 7584,
+      "duration_frames": 120,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH041.mp4"
+    },
+    {
+      "shot_id": "SH042",
+      "scene_id": "SC06",
+      "planet_id": null,
+      "start_frame": 7584,
+      "end_frame": 7752,
+      "duration_frames": 168,
+      "transition": "scene_transition:TR_04_MARS_TO_ASTEROID_BELT (0.5 s dip-to-black into mission card)",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH042.mp4"
+    },
+    {
+      "shot_id": "SH043",
+      "scene_id": "SC06",
+      "planet_id": null,
+      "start_frame": 7752,
+      "end_frame": 7968,
+      "duration_frames": 216,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH043.mp4"
+    },
+    {
+      "shot_id": "SH044",
+      "scene_id": "SC06",
+      "planet_id": null,
+      "start_frame": 7968,
+      "end_frame": 8136,
+      "duration_frames": 168,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH044.mp4"
+    },
+    {
+      "shot_id": "SH045",
+      "scene_id": "SC06",
+      "planet_id": null,
+      "start_frame": 8136,
+      "end_frame": 8256,
+      "duration_frames": 120,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH045.mp4"
+    },
+    {
+      "shot_id": "SH046",
+      "scene_id": "SC07",
+      "planet_id": "PLANET_05_JUPITER",
+      "start_frame": 8256,
+      "end_frame": 8400,
+      "duration_frames": 144,
+      "transition": "scene_transition:TR_05_BELT_TO_JUPITER (0.5 s dip-to-black into mission card)",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH046.mp4"
+    },
+    {
+      "shot_id": "SH047",
+      "scene_id": "SC07",
+      "planet_id": "PLANET_05_JUPITER",
+      "start_frame": 8400,
+      "end_frame": 8640,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH047.mp4"
+    },
+    {
+      "shot_id": "SH048",
+      "scene_id": "SC07",
+      "planet_id": "PLANET_05_JUPITER",
+      "start_frame": 8640,
+      "end_frame": 8880,
+      "duration_frames": 240,
+      "transition": "seamless_match_cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH048.mp4"
+    },
+    {
+      "shot_id": "SH049",
+      "scene_id": "SC07",
+      "planet_id": "PLANET_05_JUPITER",
+      "start_frame": 8880,
+      "end_frame": 9120,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH049.mp4"
+    },
+    {
+      "shot_id": "SH050",
+      "scene_id": "SC07",
+      "planet_id": "PLANET_05_JUPITER",
+      "start_frame": 9120,
+      "end_frame": 9360,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH050.mp4"
+    },
+    {
+      "shot_id": "SH051",
+      "scene_id": "SC07",
+      "planet_id": "PLANET_05_JUPITER",
+      "start_frame": 9360,
+      "end_frame": 9600,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH051.mp4"
+    },
+    {
+      "shot_id": "SH052",
+      "scene_id": "SC07",
+      "planet_id": "PLANET_05_JUPITER",
+      "start_frame": 9600,
+      "end_frame": 9816,
+      "duration_frames": 216,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH052.mp4"
+    },
+    {
+      "shot_id": "SH053",
+      "scene_id": "SC07",
+      "planet_id": "PLANET_05_JUPITER",
+      "start_frame": 9816,
+      "end_frame": 10032,
+      "duration_frames": 216,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH053.mp4"
+    },
+    {
+      "shot_id": "SH054",
+      "scene_id": "SC07",
+      "planet_id": "PLANET_05_JUPITER",
+      "start_frame": 10032,
+      "end_frame": 10224,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH054.mp4"
+    },
+    {
+      "shot_id": "SH055",
+      "scene_id": "SC07",
+      "planet_id": "PLANET_05_JUPITER",
+      "start_frame": 10224,
+      "end_frame": 10464,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH055.mp4"
+    },
+    {
+      "shot_id": "SH056",
+      "scene_id": "SC08",
+      "planet_id": "PLANET_06_SATURN",
+      "start_frame": 10464,
+      "end_frame": 10608,
+      "duration_frames": 144,
+      "transition": "scene_transition:TR_06_JUPITER_TO_SATURN (0.5 s dip-to-black into mission card)",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH056.mp4"
+    },
+    {
+      "shot_id": "SH057",
+      "scene_id": "SC08",
+      "planet_id": "PLANET_06_SATURN",
+      "start_frame": 10608,
+      "end_frame": 10848,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH057.mp4"
+    },
+    {
+      "shot_id": "SH058",
+      "scene_id": "SC08",
+      "planet_id": "PLANET_06_SATURN",
+      "start_frame": 10848,
+      "end_frame": 11088,
+      "duration_frames": 240,
+      "transition": "seamless_match_cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH058.mp4"
+    },
+    {
+      "shot_id": "SH059",
+      "scene_id": "SC08",
+      "planet_id": "PLANET_06_SATURN",
+      "start_frame": 11088,
+      "end_frame": 11376,
+      "duration_frames": 288,
+      "transition": "cut",
+      "playback_rate": 0.8333,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH059.mp4"
+    },
+    {
+      "shot_id": "SH060",
+      "scene_id": "SC08",
+      "planet_id": "PLANET_06_SATURN",
+      "start_frame": 11376,
+      "end_frame": 11664,
+      "duration_frames": 288,
+      "transition": "cut",
+      "playback_rate": 0.8333,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH060.mp4"
+    },
+    {
+      "shot_id": "SH061",
+      "scene_id": "SC08",
+      "planet_id": "PLANET_06_SATURN",
+      "start_frame": 11664,
+      "end_frame": 11904,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH061.mp4"
+    },
+    {
+      "shot_id": "SH062",
+      "scene_id": "SC08",
+      "planet_id": "PLANET_06_SATURN",
+      "start_frame": 11904,
+      "end_frame": 12096,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH062.mp4"
+    },
+    {
+      "shot_id": "SH063",
+      "scene_id": "SC08",
+      "planet_id": "PLANET_06_SATURN",
+      "start_frame": 12096,
+      "end_frame": 12288,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH063.mp4"
+    },
+    {
+      "shot_id": "SH064",
+      "scene_id": "SC08",
+      "planet_id": "PLANET_06_SATURN",
+      "start_frame": 12288,
+      "end_frame": 12576,
+      "duration_frames": 288,
+      "transition": "cut",
+      "playback_rate": 0.8333,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH064.mp4"
+    },
+    {
+      "shot_id": "SH065",
+      "scene_id": "SC08",
+      "planet_id": "PLANET_06_SATURN",
+      "start_frame": 12576,
+      "end_frame": 12672,
+      "duration_frames": 96,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH065.mp4"
+    },
+    {
+      "shot_id": "SH066",
+      "scene_id": "SC09",
+      "planet_id": "PLANET_07_URANUS",
+      "start_frame": 12672,
+      "end_frame": 12816,
+      "duration_frames": 144,
+      "transition": "scene_transition:TR_07_SATURN_TO_URANUS (0.5 s dip-to-black into mission card)",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH066.mp4"
+    },
+    {
+      "shot_id": "SH067",
+      "scene_id": "SC09",
+      "planet_id": "PLANET_07_URANUS",
+      "start_frame": 12816,
+      "end_frame": 13104,
+      "duration_frames": 288,
+      "transition": "cut",
+      "playback_rate": 0.8333,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH067.mp4"
+    },
+    {
+      "shot_id": "SH068",
+      "scene_id": "SC09",
+      "planet_id": "PLANET_07_URANUS",
+      "start_frame": 13104,
+      "end_frame": 13344,
+      "duration_frames": 240,
+      "transition": "seamless_match_cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH068.mp4"
+    },
+    {
+      "shot_id": "SH069",
+      "scene_id": "SC09",
+      "planet_id": "PLANET_07_URANUS",
+      "start_frame": 13344,
+      "end_frame": 13584,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH069.mp4"
+    },
+    {
+      "shot_id": "SH070",
+      "scene_id": "SC09",
+      "planet_id": "PLANET_07_URANUS",
+      "start_frame": 13584,
+      "end_frame": 13824,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH070.mp4"
+    },
+    {
+      "shot_id": "SH071",
+      "scene_id": "SC09",
+      "planet_id": "PLANET_07_URANUS",
+      "start_frame": 13824,
+      "end_frame": 14016,
+      "duration_frames": 192,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH071.mp4"
+    },
+    {
+      "shot_id": "SH072",
+      "scene_id": "SC09",
+      "planet_id": "PLANET_07_URANUS",
+      "start_frame": 14016,
+      "end_frame": 14256,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH072.mp4"
+    },
+    {
+      "shot_id": "SH073",
+      "scene_id": "SC10",
+      "planet_id": "PLANET_08_NEPTUNE",
+      "start_frame": 14256,
+      "end_frame": 14400,
+      "duration_frames": 144,
+      "transition": "scene_transition:TR_08_URANUS_TO_NEPTUNE (0.5 s dip-to-black into mission card)",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH073.mp4"
+    },
+    {
+      "shot_id": "SH074",
+      "scene_id": "SC10",
+      "planet_id": "PLANET_08_NEPTUNE",
+      "start_frame": 14400,
+      "end_frame": 14640,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH074.mp4"
+    },
+    {
+      "shot_id": "SH075",
+      "scene_id": "SC10",
+      "planet_id": "PLANET_08_NEPTUNE",
+      "start_frame": 14640,
+      "end_frame": 14880,
+      "duration_frames": 240,
+      "transition": "seamless_match_cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH075.mp4"
+    },
+    {
+      "shot_id": "SH076",
+      "scene_id": "SC10",
+      "planet_id": "PLANET_08_NEPTUNE",
+      "start_frame": 14880,
+      "end_frame": 15120,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH076.mp4"
+    },
+    {
+      "shot_id": "SH077",
+      "scene_id": "SC10",
+      "planet_id": "PLANET_08_NEPTUNE",
+      "start_frame": 15120,
+      "end_frame": 15408,
+      "duration_frames": 288,
+      "transition": "cut",
+      "playback_rate": 0.8333,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH077.mp4"
+    },
+    {
+      "shot_id": "SH078",
+      "scene_id": "SC10",
+      "planet_id": "PLANET_08_NEPTUNE",
+      "start_frame": 15408,
+      "end_frame": 15648,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH078.mp4"
+    },
+    {
+      "shot_id": "SH079",
+      "scene_id": "SC10",
+      "planet_id": "PLANET_08_NEPTUNE",
+      "start_frame": 15648,
+      "end_frame": 15888,
+      "duration_frames": 240,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH079.mp4"
+    },
+    {
+      "shot_id": "SH080",
+      "scene_id": "SC10",
+      "planet_id": "PLANET_08_NEPTUNE",
+      "start_frame": 15888,
+      "end_frame": 16032,
+      "duration_frames": 144,
+      "transition": "cut",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH080.mp4"
+    },
+    {
+      "shot_id": "SH081",
+      "scene_id": "SC11",
+      "planet_id": null,
+      "start_frame": 16032,
+      "end_frame": 16224,
+      "duration_frames": 192,
+      "transition": "scene_transition:TR_09_NEPTUNE_TO_CLOSING (0.5 s dip-to-black into mission card)",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH081.mp4"
+    },
+    {
+      "shot_id": "SH082",
+      "scene_id": "SC11",
+      "planet_id": null,
+      "start_frame": 16224,
+      "end_frame": 16320,
+      "duration_frames": 96,
+      "transition": "fade_to_black_final_1500_ms",
+      "playback_rate": 1.0,
+      "muse_audio_gain": 0.0,
+      "video_file": "solar_odyssey_001/videos/SH082.mp4"
+    }
+  ],
+  "overlays": [
+    {
+      "overlay_id": "OV_SH001",
+      "shot_id": "SH001",
+      "start_frame": 7,
+      "duration_frames": 130,
+      "text": "SECOND TIMELINE PRESENTS",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH004",
+      "shot_id": "SH004",
+      "start_frame": 535,
+      "duration_frames": 202,
+      "text": "MISSION TRAJECTORY \u2014 CONCEPTUAL, NOT TO SCALE",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH005",
+      "shot_id": "SH005",
+      "start_frame": 751,
+      "duration_frames": 154,
+      "text": "VENUS \u00b7 EARTH",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH007",
+      "shot_id": "SH007",
+      "start_frame": 1063,
+      "duration_frames": 130,
+      "text": "MET YEAR 00 \u00b7 DAY 000 \u2014 FICTIONAL SPACECRAFT \u00b7 SCIENTIFICALLY INFORMED VISUALIZATION",
+      "style": "mission_card"
+    },
+    {
+      "overlay_id": "OV_SH008",
+      "shot_id": "SH008",
+      "start_frame": 1207,
+      "duration_frames": 130,
+      "text": "MET YEAR 00 \u00b7 DAY 042 | MERCURY \u00b7 0.39 AU",
+      "style": "mission_card"
+    },
+    {
+      "overlay_id": "OV_SH012",
+      "shot_id": "SH012",
+      "start_frame": 1975,
+      "duration_frames": 178,
+      "text": "LOBATE SCARP \u2014 SCIENCE-BASED RENDER",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH016",
+      "shot_id": "SH016",
+      "start_frame": 2647,
+      "duration_frames": 130,
+      "text": "MET YEAR 00 \u00b7 DAY 168 | VENUS \u00b7 0.72 AU",
+      "style": "mission_card"
+    },
+    {
+      "overlay_id": "OV_SH020",
+      "shot_id": "SH020",
+      "start_frame": 3367,
+      "duration_frames": 202,
+      "text": "RADAR DATA (NASA MAGELLAN) \u2014 NOT VISIBLE LIGHT",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH024",
+      "shot_id": "SH024",
+      "start_frame": 4087,
+      "duration_frames": 130,
+      "text": "MET YEAR 01 \u00b7 DAY 019 | EARTH \u00b7 1.00 AU",
+      "style": "mission_card"
+    },
+    {
+      "overlay_id": "OV_SH033",
+      "shot_id": "SH033",
+      "start_frame": 5815,
+      "duration_frames": 130,
+      "text": "MET YEAR 01 \u00b7 DAY 245 | MARS \u00b7 1.52 AU",
+      "style": "mission_card"
+    },
+    {
+      "overlay_id": "OV_SH036",
+      "shot_id": "SH036",
+      "start_frame": 6367,
+      "duration_frames": 226,
+      "text": "OLYMPUS MONS",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH038",
+      "shot_id": "SH038",
+      "start_frame": 6847,
+      "duration_frames": 274,
+      "text": "VALLES MARINERIS",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH039",
+      "shot_id": "SH039",
+      "start_frame": 7135,
+      "duration_frames": 154,
+      "text": "RECONSTRUCTION BASED ON NASA ORBITER DATA",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH042",
+      "shot_id": "SH042",
+      "start_frame": 7591,
+      "duration_frames": 154,
+      "text": "MET YEAR 02 \u00b7 DAY 190 | MAIN ASTEROID BELT \u00b7 2.7 AU",
+      "style": "mission_card"
+    },
+    {
+      "overlay_id": "OV_SH046",
+      "shot_id": "SH046",
+      "start_frame": 8263,
+      "duration_frames": 130,
+      "text": "MET YEAR 03 \u00b7 DAY 112 | JUPITER \u00b7 5.20 AU",
+      "style": "mission_card"
+    },
+    {
+      "overlay_id": "OV_SH052",
+      "shot_id": "SH052",
+      "start_frame": 9607,
+      "duration_frames": 202,
+      "text": "GREAT RED SPOT",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH053",
+      "shot_id": "SH053",
+      "start_frame": 9823,
+      "duration_frames": 202,
+      "text": "IO",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH056",
+      "shot_id": "SH056",
+      "start_frame": 10471,
+      "duration_frames": 130,
+      "text": "MET YEAR 05 \u00b7 DAY 084 | SATURN \u00b7 9.58 AU",
+      "style": "mission_card"
+    },
+    {
+      "overlay_id": "OV_SH060",
+      "shot_id": "SH060",
+      "start_frame": 11383,
+      "duration_frames": 274,
+      "text": "CASSINI DIVISION",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH062",
+      "shot_id": "SH062",
+      "start_frame": 11911,
+      "duration_frames": 178,
+      "text": "NORTH POLAR HEXAGON",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH066",
+      "shot_id": "SH066",
+      "start_frame": 12679,
+      "duration_frames": 130,
+      "text": "MET YEAR 08 \u00b7 DAY 215 | URANUS \u00b7 19.2 AU",
+      "style": "mission_card"
+    },
+    {
+      "overlay_id": "OV_SH071",
+      "shot_id": "SH071",
+      "start_frame": 13831,
+      "duration_frames": 178,
+      "text": "MIRANDA",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH073",
+      "shot_id": "SH073",
+      "start_frame": 14263,
+      "duration_frames": 130,
+      "text": "MET YEAR 12 \u00b7 DAY 006 | NEPTUNE \u00b7 30.1 AU",
+      "style": "mission_card"
+    },
+    {
+      "overlay_id": "OV_SH076",
+      "shot_id": "SH076",
+      "start_frame": 14887,
+      "duration_frames": 226,
+      "text": "CALIBRATED TRUE-COLOR RENDER",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH078",
+      "shot_id": "SH078",
+      "start_frame": 15415,
+      "duration_frames": 226,
+      "text": "TRITON",
+      "style": "science_label"
+    },
+    {
+      "overlay_id": "OV_SH082",
+      "shot_id": "SH082",
+      "start_frame": 16231,
+      "duration_frames": 82,
+      "text": "SECOND TIMELINE \u00b7 SOLAR ODYSSEY",
+      "style": "science_label"
+    }
+  ],
+  "narration": [
+    {
+      "narration_id": "VO_SH002",
+      "shot_id": "SH002",
+      "scene_id": "SC01",
+      "text": "You are aboard a spacecraft, at the very beginning of an extraordinary journey.",
+      "word_count": 13,
+      "estimated_ms": 5379,
+      "planned_start_ms": 6400,
+      "planned_end_ms": 11779,
+      "fact_ids": [],
+      "planned_start_frame": 153,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 6350,
+      "actual_end_ms": 11925,
+      "actual_voice_ms": 5575,
+      "start_frame": 152,
+      "end_frame": 286
+    },
+    {
+      "narration_id": "VO_SH003",
+      "shot_id": "SH003",
+      "scene_id": "SC01",
+      "text": "Ahead lie eight worlds. Every planet that circles our Sun, each one completely different from the last.",
+      "word_count": 17,
+      "estimated_ms": 7034,
+      "planned_start_ms": 14400,
+      "planned_end_ms": 21434,
+      "fact_ids": [
+        "FACT_SYS_01"
+      ],
+      "planned_start_frame": 345,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 14350,
+      "actual_end_ms": 21725,
+      "actual_voice_ms": 7375,
+      "start_frame": 344,
+      "end_frame": 521
+    },
+    {
+      "narration_id": "VO_SH004",
+      "shot_id": "SH004",
+      "scene_id": "SC01",
+      "text": "The planets never line up in a row. Reaching all eight means years of curving paths around the Sun.",
+      "word_count": 19,
+      "estimated_ms": 7862,
+      "planned_start_ms": 22400,
+      "planned_end_ms": 30262,
+      "fact_ids": [
+        "FACT_SYS_02"
+      ],
+      "planned_start_frame": 537,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 22350,
+      "actual_end_ms": 29300,
+      "actual_voice_ms": 6950,
+      "start_frame": 536,
+      "end_frame": 703
+    },
+    {
+      "narration_id": "VO_SH005",
+      "shot_id": "SH005",
+      "scene_id": "SC01",
+      "text": "From here, the other worlds are only points of light.",
+      "word_count": 10,
+      "estimated_ms": 4138,
+      "planned_start_ms": 31400,
+      "planned_end_ms": 35538,
+      "fact_ids": [
+        "FACT_SYS_01"
+      ],
+      "planned_start_frame": 753,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 31350,
+      "actual_end_ms": 35225,
+      "actual_voice_ms": 3875,
+      "start_frame": 752,
+      "end_frame": 845
+    },
+    {
+      "narration_id": "VO_SH007",
+      "shot_id": "SH007",
+      "scene_id": "SC01",
+      "text": "The voyage will take years. You will cross it in minutes.",
+      "word_count": 11,
+      "estimated_ms": 4552,
+      "planned_start_ms": 44400,
+      "planned_end_ms": 48952,
+      "fact_ids": [],
+      "planned_start_frame": 1065,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 44350,
+      "actual_end_ms": 48500,
+      "actual_voice_ms": 4150,
+      "start_frame": 1064,
+      "end_frame": 1164
+    },
+    {
+      "narration_id": "VO_SH009",
+      "shot_id": "SH009",
+      "scene_id": "SC02",
+      "text": "You approach a world of ancient scars.",
+      "word_count": 7,
+      "estimated_ms": 2897,
+      "planned_start_ms": 56400,
+      "planned_end_ms": 59297,
+      "fact_ids": [],
+      "planned_start_frame": 1353,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 56350,
+      "actual_end_ms": 59400,
+      "actual_voice_ms": 3050,
+      "start_frame": 1352,
+      "end_frame": 1426
+    },
+    {
+      "narration_id": "VO_SH010",
+      "shot_id": "SH010",
+      "scene_id": "SC02",
+      "text": "There are no oceans here. No clouds. Only cratered plains under the relentless light of the Sun.",
+      "word_count": 17,
+      "estimated_ms": 7034,
+      "planned_start_ms": 64400,
+      "planned_end_ms": 71434,
+      "fact_ids": [
+        "FACT_MER_03"
+      ],
+      "planned_start_frame": 1545,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 64350,
+      "actual_end_ms": 71300,
+      "actual_voice_ms": 6950,
+      "start_frame": 1544,
+      "end_frame": 1711
+    },
+    {
+      "narration_id": "VO_SH011",
+      "shot_id": "SH011",
+      "scene_id": "SC02",
+      "text": "Mercury circles the Sun every eighty-eight days. Sunlight here is nearly seven times stronger than on Earth.",
+      "word_count": 18,
+      "estimated_ms": 7448,
+      "planned_start_ms": 73400,
+      "planned_end_ms": 80848,
+      "fact_ids": [
+        "FACT_MER_01",
+        "FACT_MER_02",
+        "FACT_SYS_04"
+      ],
+      "planned_start_frame": 1761,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 73350,
+      "actual_end_ms": 81600,
+      "actual_voice_ms": 8250,
+      "start_frame": 1760,
+      "end_frame": 1958
+    },
+    {
+      "narration_id": "VO_SH012",
+      "shot_id": "SH012",
+      "scene_id": "SC02",
+      "text": "These cliffs rose as Mercury's iron core cooled, and the whole planet slowly shrank.",
+      "word_count": 14,
+      "estimated_ms": 5793,
+      "planned_start_ms": 82400,
+      "planned_end_ms": 88193,
+      "fact_ids": [
+        "FACT_MER_04"
+      ],
+      "planned_start_frame": 1977,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 82350,
+      "actual_end_ms": 88425,
+      "actual_voice_ms": 6075,
+      "start_frame": 1976,
+      "end_frame": 2122
+    },
+    {
+      "narration_id": "VO_SH013",
+      "shot_id": "SH013",
+      "scene_id": "SC02",
+      "text": "By day, the ground reaches four hundred thirty degrees Celsius. By night, minus one hundred eighty.",
+      "word_count": 16,
+      "estimated_ms": 6621,
+      "planned_start_ms": 90400,
+      "planned_end_ms": 97021,
+      "fact_ids": [
+        "FACT_MER_02"
+      ],
+      "planned_start_frame": 2169,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 90350,
+      "actual_end_ms": 97800,
+      "actual_voice_ms": 7450,
+      "start_frame": 2168,
+      "end_frame": 2347
+    },
+    {
+      "narration_id": "VO_SH014",
+      "shot_id": "SH014",
+      "scene_id": "SC02",
+      "text": "Yet Mercury is not the hottest planet. Its heat escapes straight into space.",
+      "word_count": 13,
+      "estimated_ms": 5379,
+      "planned_start_ms": 98400,
+      "planned_end_ms": 103779,
+      "fact_ids": [
+        "FACT_MER_03"
+      ],
+      "planned_start_frame": 2361,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 98350,
+      "actual_end_ms": 104100,
+      "actual_voice_ms": 5750,
+      "start_frame": 2360,
+      "end_frame": 2498
+    },
+    {
+      "narration_id": "VO_SH017",
+      "shot_id": "SH017",
+      "scene_id": "SC03",
+      "text": "Four months later, a brilliant world fills your view.",
+      "word_count": 9,
+      "estimated_ms": 3724,
+      "planned_start_ms": 116400,
+      "planned_end_ms": 120124,
+      "fact_ids": [],
+      "planned_start_frame": 2793,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 116350,
+      "actual_end_ms": 120525,
+      "actual_voice_ms": 4175,
+      "start_frame": 2792,
+      "end_frame": 2893
+    },
+    {
+      "narration_id": "VO_SH018",
+      "shot_id": "SH018",
+      "scene_id": "SC03",
+      "text": "Venus is nearly Earth's size. But no camera will ever show you its ground in ordinary light.",
+      "word_count": 17,
+      "estimated_ms": 7034,
+      "planned_start_ms": 124400,
+      "planned_end_ms": 131434,
+      "fact_ids": [
+        "FACT_VEN_01",
+        "FACT_VEN_02"
+      ],
+      "planned_start_frame": 2985,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 124350,
+      "actual_end_ms": 131325,
+      "actual_voice_ms": 6975,
+      "start_frame": 2984,
+      "end_frame": 3152
+    },
+    {
+      "narration_id": "VO_SH019",
+      "shot_id": "SH019",
+      "scene_id": "SC03",
+      "text": "An unbroken layer of sulfuric acid clouds reflects most of the sunlight and hides the surface completely.",
+      "word_count": 17,
+      "estimated_ms": 7034,
+      "planned_start_ms": 132400,
+      "planned_end_ms": 139434,
+      "fact_ids": [
+        "FACT_VEN_02"
+      ],
+      "planned_start_frame": 3177,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 132100,
+      "actual_end_ms": 140250,
+      "actual_voice_ms": 8150,
+      "start_frame": 3170,
+      "end_frame": 3366
+    },
+    {
+      "narration_id": "VO_SH020",
+      "shot_id": "SH020",
+      "scene_id": "SC03",
+      "text": "Only radar can see through. Beneath the clouds, a crushing carbon dioxide atmosphere traps heat in a runaway greenhouse.",
+      "word_count": 19,
+      "estimated_ms": 7862,
+      "planned_start_ms": 140400,
+      "planned_end_ms": 148262,
+      "fact_ids": [
+        "FACT_VEN_03"
+      ],
+      "planned_start_frame": 3369,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 140530,
+      "actual_end_ms": 149505,
+      "actual_voice_ms": 8975,
+      "start_frame": 3373,
+      "end_frame": 3588
+    },
+    {
+      "narration_id": "VO_SH021",
+      "shot_id": "SH021",
+      "scene_id": "SC03",
+      "text": "The surface reaches about four hundred sixty-four degrees Celsius. Hotter than Mercury, though Venus is nearly twice as far from the Sun.",
+      "word_count": 23,
+      "estimated_ms": 9517,
+      "planned_start_ms": 149400,
+      "planned_end_ms": 158917,
+      "fact_ids": [
+        "FACT_VEN_03",
+        "FACT_MER_01",
+        "FACT_VEN_01"
+      ],
+      "planned_start_frame": 3585,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 149785,
+      "actual_end_ms": 159760,
+      "actual_voice_ms": 9975,
+      "start_frame": 3595,
+      "end_frame": 3834
+    },
+    {
+      "narration_id": "VO_SH022",
+      "shot_id": "SH022",
+      "scene_id": "SC03",
+      "text": "The air there presses down ninety-two times harder than on Earth.",
+      "word_count": 12,
+      "estimated_ms": 4966,
+      "planned_start_ms": 160400,
+      "planned_end_ms": 165366,
+      "fact_ids": [
+        "FACT_VEN_04"
+      ],
+      "planned_start_frame": 3849,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 160350,
+      "actual_end_ms": 164975,
+      "actual_voice_ms": 4625,
+      "start_frame": 3848,
+      "end_frame": 3959
+    },
+    {
+      "narration_id": "VO_SH026",
+      "shot_id": "SH026",
+      "scene_id": "SC04",
+      "text": "And then, a blue world. Home.",
+      "word_count": 6,
+      "estimated_ms": 2483,
+      "planned_start_ms": 184400,
+      "planned_end_ms": 186883,
+      "fact_ids": [],
+      "planned_start_frame": 4425,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 184350,
+      "actual_end_ms": 187125,
+      "actual_voice_ms": 2775,
+      "start_frame": 4424,
+      "end_frame": 4491
+    },
+    {
+      "narration_id": "VO_SH027",
+      "shot_id": "SH027",
+      "scene_id": "SC04",
+      "text": "One astronomical unit from the Sun, liquid water covers seventy-one percent of Earth's surface.",
+      "word_count": 15,
+      "estimated_ms": 6207,
+      "planned_start_ms": 193400,
+      "planned_end_ms": 199607,
+      "fact_ids": [
+        "FACT_EAR_01"
+      ],
+      "planned_start_frame": 4641,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 193350,
+      "actual_end_ms": 200650,
+      "actual_voice_ms": 7300,
+      "start_frame": 4640,
+      "end_frame": 4816
+    },
+    {
+      "narration_id": "VO_SH028",
+      "shot_id": "SH028",
+      "scene_id": "SC04",
+      "text": "Clouds drift over oceans. Storms turn slowly. Every one of them lives inside this thin layer of air.",
+      "word_count": 18,
+      "estimated_ms": 7448,
+      "planned_start_ms": 203400,
+      "planned_end_ms": 210848,
+      "fact_ids": [
+        "FACT_EAR_03"
+      ],
+      "planned_start_frame": 4881,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 203350,
+      "actual_end_ms": 211400,
+      "actual_voice_ms": 8050,
+      "start_frame": 4880,
+      "end_frame": 5074
+    },
+    {
+      "narration_id": "VO_SH029",
+      "shot_id": "SH029",
+      "scene_id": "SC04",
+      "text": "Seen edge-on, the entire atmosphere is a thin blue thread against the dark.",
+      "word_count": 14,
+      "estimated_ms": 5793,
+      "planned_start_ms": 212400,
+      "planned_end_ms": 218193,
+      "fact_ids": [
+        "FACT_EAR_03"
+      ],
+      "planned_start_frame": 5097,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 212350,
+      "actual_end_ms": 217975,
+      "actual_voice_ms": 5625,
+      "start_frame": 5096,
+      "end_frame": 5231
+    },
+    {
+      "narration_id": "VO_SH030",
+      "shot_id": "SH030",
+      "scene_id": "SC04",
+      "text": "Earth is the only world we know of that holds life.",
+      "word_count": 11,
+      "estimated_ms": 4552,
+      "planned_start_ms": 221400,
+      "planned_end_ms": 225952,
+      "fact_ids": [
+        "FACT_EAR_04"
+      ],
+      "planned_start_frame": 5313,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 221350,
+      "actual_end_ms": 225325,
+      "actual_voice_ms": 3975,
+      "start_frame": 5312,
+      "end_frame": 5408
+    },
+    {
+      "narration_id": "VO_SH032",
+      "shot_id": "SH032",
+      "scene_id": "SC04",
+      "text": "You leave it behind, and carry it with you.",
+      "word_count": 9,
+      "estimated_ms": 3724,
+      "planned_start_ms": 236400,
+      "planned_end_ms": 240124,
+      "fact_ids": [],
+      "planned_start_frame": 5673,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 236350,
+      "actual_end_ms": 239450,
+      "actual_voice_ms": 3100,
+      "start_frame": 5672,
+      "end_frame": 5747
+    },
+    {
+      "narration_id": "VO_SH034",
+      "shot_id": "SH034",
+      "scene_id": "SC05",
+      "text": "Seven months on, the Sun has grown smaller and dimmer.",
+      "word_count": 10,
+      "estimated_ms": 4138,
+      "planned_start_ms": 248400,
+      "planned_end_ms": 252538,
+      "fact_ids": [
+        "FACT_SYS_04"
+      ],
+      "planned_start_frame": 5961,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 248350,
+      "actual_end_ms": 252600,
+      "actual_voice_ms": 4250,
+      "start_frame": 5960,
+      "end_frame": 6062
+    },
+    {
+      "narration_id": "VO_SH035",
+      "shot_id": "SH035",
+      "scene_id": "SC05",
+      "text": "Mars is about half the width of Earth, yet its day lasts just over twenty-four hours.",
+      "word_count": 17,
+      "estimated_ms": 7034,
+      "planned_start_ms": 256400,
+      "planned_end_ms": 263434,
+      "fact_ids": [
+        "FACT_MAR_01"
+      ],
+      "planned_start_frame": 6153,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 256350,
+      "actual_end_ms": 262525,
+      "actual_voice_ms": 6175,
+      "start_frame": 6152,
+      "end_frame": 6301
+    },
+    {
+      "narration_id": "VO_SH036",
+      "shot_id": "SH036",
+      "scene_id": "SC05",
+      "text": "Below rises Olympus Mons, the largest known volcano in the Solar System. More than twenty kilometers high, and about six hundred wide.",
+      "word_count": 22,
+      "estimated_ms": 9103,
+      "planned_start_ms": 265400,
+      "planned_end_ms": 274503,
+      "fact_ids": [
+        "FACT_MAR_04"
+      ],
+      "planned_start_frame": 6369,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 265100,
+      "actual_end_ms": 275675,
+      "actual_voice_ms": 10575,
+      "start_frame": 6362,
+      "end_frame": 6616
+    },
+    {
+      "narration_id": "VO_SH037",
+      "shot_id": "SH037",
+      "scene_id": "SC05",
+      "text": "Iron oxide in the dust gives Mars its color. The air is less than one percent as dense as Earth's.",
+      "word_count": 20,
+      "estimated_ms": 8276,
+      "planned_start_ms": 275400,
+      "planned_end_ms": 283676,
+      "fact_ids": [
+        "FACT_MAR_02"
+      ],
+      "planned_start_frame": 6609,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 275955,
+      "actual_end_ms": 283530,
+      "actual_voice_ms": 7575,
+      "start_frame": 6623,
+      "end_frame": 6805
+    },
+    {
+      "narration_id": "VO_SH038",
+      "shot_id": "SH038",
+      "scene_id": "SC05",
+      "text": "Then the ground splits open. Valles Marineris runs more than three thousand kilometers across the planet, and plunges several kilometers deep.",
+      "word_count": 21,
+      "estimated_ms": 8690,
+      "planned_start_ms": 285400,
+      "planned_end_ms": 294090,
+      "fact_ids": [
+        "FACT_MAR_03"
+      ],
+      "planned_start_frame": 6849,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 285350,
+      "actual_end_ms": 295350,
+      "actual_voice_ms": 10000,
+      "start_frame": 6848,
+      "end_frame": 7088
+    },
+    {
+      "narration_id": "VO_SH040",
+      "shot_id": "SH040",
+      "scene_id": "SC05",
+      "text": "A vast, cold desert world.",
+      "word_count": 5,
+      "estimated_ms": 2069,
+      "planned_start_ms": 304400,
+      "planned_end_ms": 306469,
+      "fact_ids": [
+        "FACT_MAR_02"
+      ],
+      "planned_start_frame": 7305,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 304350,
+      "actual_end_ms": 307125,
+      "actual_voice_ms": 2775,
+      "start_frame": 7304,
+      "end_frame": 7371
+    },
+    {
+      "narration_id": "VO_SH042",
+      "shot_id": "SH042",
+      "scene_id": "SC06",
+      "text": "Beyond Mars, the distances grow enormous.",
+      "word_count": 6,
+      "estimated_ms": 2483,
+      "planned_start_ms": 316400,
+      "planned_end_ms": 318883,
+      "fact_ids": [],
+      "planned_start_frame": 7593,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 316350,
+      "actual_end_ms": 320025,
+      "actual_voice_ms": 3675,
+      "start_frame": 7592,
+      "end_frame": 7681
+    },
+    {
+      "narration_id": "VO_SH043",
+      "shot_id": "SH043",
+      "scene_id": "SC06",
+      "text": "This is the asteroid belt. In films it is crowded. In reality, it is mostly empty space.",
+      "word_count": 17,
+      "estimated_ms": 7034,
+      "planned_start_ms": 323400,
+      "planned_end_ms": 330434,
+      "fact_ids": [
+        "FACT_SYS_03"
+      ],
+      "planned_start_frame": 7761,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 323350,
+      "actual_end_ms": 330600,
+      "actual_voice_ms": 7250,
+      "start_frame": 7760,
+      "end_frame": 7934
+    },
+    {
+      "narration_id": "VO_SH045",
+      "shot_id": "SH045",
+      "scene_id": "SC06",
+      "text": "Behind you, the Sun keeps shrinking.",
+      "word_count": 6,
+      "estimated_ms": 2483,
+      "planned_start_ms": 339400,
+      "planned_end_ms": 341883,
+      "fact_ids": [
+        "FACT_SYS_04"
+      ],
+      "planned_start_frame": 8145,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 339350,
+      "actual_end_ms": 342300,
+      "actual_voice_ms": 2950,
+      "start_frame": 8144,
+      "end_frame": 8215
+    },
+    {
+      "narration_id": "VO_SH048",
+      "shot_id": "SH048",
+      "scene_id": "SC07",
+      "text": "Jupiter. Eleven times wider than Earth, it holds more than twice the mass of all the other planets combined.",
+      "word_count": 19,
+      "estimated_ms": 7862,
+      "planned_start_ms": 360400,
+      "planned_end_ms": 368262,
+      "fact_ids": [
+        "FACT_JUP_02"
+      ],
+      "planned_start_frame": 8649,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 360350,
+      "actual_end_ms": 368425,
+      "actual_voice_ms": 8075,
+      "start_frame": 8648,
+      "end_frame": 8842
+    },
+    {
+      "narration_id": "VO_SH049",
+      "shot_id": "SH049",
+      "scene_id": "SC07",
+      "text": "There is no surface to land on. Only hydrogen and helium, deepening into darkness and pressure.",
+      "word_count": 16,
+      "estimated_ms": 6621,
+      "planned_start_ms": 370400,
+      "planned_end_ms": 377021,
+      "fact_ids": [
+        "FACT_JUP_05"
+      ],
+      "planned_start_frame": 8889,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 370350,
+      "actual_end_ms": 377350,
+      "actual_voice_ms": 7000,
+      "start_frame": 8888,
+      "end_frame": 9056
+    },
+    {
+      "narration_id": "VO_SH050",
+      "shot_id": "SH050",
+      "scene_id": "SC07",
+      "text": "Jupiter spins once in under ten hours, faster than any other world, pulling its clouds into opposing bands.",
+      "word_count": 18,
+      "estimated_ms": 7448,
+      "planned_start_ms": 380400,
+      "planned_end_ms": 387848,
+      "fact_ids": [
+        "FACT_JUP_03"
+      ],
+      "planned_start_frame": 9129,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 380350,
+      "actual_end_ms": 388675,
+      "actual_voice_ms": 8325,
+      "start_frame": 9128,
+      "end_frame": 9328
+    },
+    {
+      "narration_id": "VO_SH052",
+      "shot_id": "SH052",
+      "scene_id": "SC07",
+      "text": "The Great Red Spot. A storm wider than the entire Earth.",
+      "word_count": 11,
+      "estimated_ms": 4552,
+      "planned_start_ms": 400400,
+      "planned_end_ms": 404952,
+      "fact_ids": [
+        "FACT_JUP_04"
+      ],
+      "planned_start_frame": 9609,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 400350,
+      "actual_end_ms": 404875,
+      "actual_voice_ms": 4525,
+      "start_frame": 9608,
+      "end_frame": 9717
+    },
+    {
+      "narration_id": "VO_SH053",
+      "shot_id": "SH053",
+      "scene_id": "SC07",
+      "text": "A small shadow crosses the clouds. It belongs to Io, the most volcanically active world known.",
+      "word_count": 16,
+      "estimated_ms": 6621,
+      "planned_start_ms": 409400,
+      "planned_end_ms": 416021,
+      "fact_ids": [
+        "FACT_JUP_06"
+      ],
+      "planned_start_frame": 9825,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 409350,
+      "actual_end_ms": 416775,
+      "actual_voice_ms": 7425,
+      "start_frame": 9824,
+      "end_frame": 10003
+    },
+    {
+      "narration_id": "VO_SH054",
+      "shot_id": "SH054",
+      "scene_id": "SC07",
+      "text": "You keep your distance. Jupiter's radiation belts are among the harshest environments in the Solar System.",
+      "word_count": 16,
+      "estimated_ms": 6621,
+      "planned_start_ms": 418400,
+      "planned_end_ms": 425021,
+      "fact_ids": [
+        "FACT_JUP_07"
+      ],
+      "planned_start_frame": 10041,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 418350,
+      "actual_end_ms": 425725,
+      "actual_voice_ms": 7375,
+      "start_frame": 10040,
+      "end_frame": 10217
+    },
+    {
+      "narration_id": "VO_SH058",
+      "shot_id": "SH058",
+      "scene_id": "SC08",
+      "text": "Two years later, you have nearly doubled your distance from the Sun. And waiting here is Saturn.",
+      "word_count": 17,
+      "estimated_ms": 7034,
+      "planned_start_ms": 452400,
+      "planned_end_ms": 459434,
+      "fact_ids": [
+        "FACT_SAT_01"
+      ],
+      "planned_start_frame": 10857,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 452350,
+      "actual_end_ms": 458700,
+      "actual_voice_ms": 6350,
+      "start_frame": 10856,
+      "end_frame": 11009
+    },
+    {
+      "narration_id": "VO_SH059",
+      "shot_id": "SH059",
+      "scene_id": "SC08",
+      "text": "Its main rings stretch about two hundred seventy thousand kilometers from edge to edge. Yet in most places, they are only about ten meters thick.",
+      "word_count": 25,
+      "estimated_ms": 10345,
+      "planned_start_ms": 462400,
+      "planned_end_ms": 472745,
+      "fact_ids": [
+        "FACT_SAT_02"
+      ],
+      "planned_start_frame": 11097,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 462350,
+      "actual_end_ms": 472600,
+      "actual_voice_ms": 10250,
+      "start_frame": 11096,
+      "end_frame": 11342
+    },
+    {
+      "narration_id": "VO_SH060",
+      "shot_id": "SH060",
+      "scene_id": "SC08",
+      "text": "They are not solid. They are countless pieces of water ice, from tiny grains to chunks as large as a house, each on its own orbit.",
+      "word_count": 26,
+      "estimated_ms": 10759,
+      "planned_start_ms": 474400,
+      "planned_end_ms": 485159,
+      "fact_ids": [
+        "FACT_SAT_03"
+      ],
+      "planned_start_frame": 11385,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 474350,
+      "actual_end_ms": 483800,
+      "actual_voice_ms": 9450,
+      "start_frame": 11384,
+      "end_frame": 11611
+    },
+    {
+      "narration_id": "VO_SH062",
+      "shot_id": "SH062",
+      "scene_id": "SC08",
+      "text": "At the north pole, the winds flow in a vast six-sided pattern called the hexagon.",
+      "word_count": 16,
+      "estimated_ms": 6621,
+      "planned_start_ms": 496400,
+      "planned_end_ms": 503021,
+      "fact_ids": [
+        "FACT_SAT_04"
+      ],
+      "planned_start_frame": 11913,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 496350,
+      "actual_end_ms": 502325,
+      "actual_voice_ms": 5975,
+      "start_frame": 11912,
+      "end_frame": 12056
+    },
+    {
+      "narration_id": "VO_SH063",
+      "shot_id": "SH063",
+      "scene_id": "SC08",
+      "text": "Saturn is so light for its size that its average density is less than water's.",
+      "word_count": 15,
+      "estimated_ms": 6207,
+      "planned_start_ms": 504400,
+      "planned_end_ms": 510607,
+      "fact_ids": [
+        "FACT_SAT_01"
+      ],
+      "planned_start_frame": 12105,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 504350,
+      "actual_end_ms": 510250,
+      "actual_voice_ms": 5900,
+      "start_frame": 12104,
+      "end_frame": 12246
+    },
+    {
+      "narration_id": "VO_SH068",
+      "shot_id": "SH068",
+      "scene_id": "SC09",
+      "text": "Three more years. Nineteen times farther from the Sun than Earth, you reach Uranus.",
+      "word_count": 14,
+      "estimated_ms": 5793,
+      "planned_start_ms": 546400,
+      "planned_end_ms": 552193,
+      "fact_ids": [
+        "FACT_URA_01"
+      ],
+      "planned_start_frame": 13113,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 546350,
+      "actual_end_ms": 552375,
+      "actual_voice_ms": 6025,
+      "start_frame": 13112,
+      "end_frame": 13257
+    },
+    {
+      "narration_id": "VO_SH069",
+      "shot_id": "SH069",
+      "scene_id": "SC09",
+      "text": "Methane in its atmosphere absorbs red light, leaving this soft blue-green.",
+      "word_count": 12,
+      "estimated_ms": 4966,
+      "planned_start_ms": 556400,
+      "planned_end_ms": 561366,
+      "fact_ids": [
+        "FACT_URA_02"
+      ],
+      "planned_start_frame": 13353,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 556350,
+      "actual_end_ms": 561900,
+      "actual_voice_ms": 5550,
+      "start_frame": 13352,
+      "end_frame": 13486
+    },
+    {
+      "narration_id": "VO_SH070",
+      "shot_id": "SH070",
+      "scene_id": "SC09",
+      "text": "Uranus is tipped on its side. Over its eighty-four-year orbit, each pole gets decades of sunlight, then decades of darkness.",
+      "word_count": 22,
+      "estimated_ms": 9103,
+      "planned_start_ms": 566400,
+      "planned_end_ms": 575503,
+      "fact_ids": [
+        "FACT_URA_03"
+      ],
+      "planned_start_frame": 13593,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 566350,
+      "actual_end_ms": 575875,
+      "actual_voice_ms": 9525,
+      "start_frame": 13592,
+      "end_frame": 13821
+    },
+    {
+      "narration_id": "VO_SH071",
+      "shot_id": "SH071",
+      "scene_id": "SC09",
+      "text": "Only one spacecraft has ever been here before: Voyager Two, in nineteen eighty-six.",
+      "word_count": 14,
+      "estimated_ms": 5793,
+      "planned_start_ms": 576400,
+      "planned_end_ms": 582193,
+      "fact_ids": [
+        "FACT_URA_04"
+      ],
+      "planned_start_frame": 13833,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 576350,
+      "actual_end_ms": 583200,
+      "actual_voice_ms": 6850,
+      "start_frame": 13832,
+      "end_frame": 13997
+    },
+    {
+      "narration_id": "VO_SH075",
+      "shot_id": "SH075",
+      "scene_id": "SC10",
+      "text": "Nearly four years later, four and a half billion kilometers from the Sun. Neptune. The last planet.",
+      "word_count": 17,
+      "estimated_ms": 7034,
+      "planned_start_ms": 610400,
+      "planned_end_ms": 617434,
+      "fact_ids": [
+        "FACT_NEP_01"
+      ],
+      "planned_start_frame": 14649,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 610350,
+      "actual_end_ms": 617750,
+      "actual_voice_ms": 7400,
+      "start_frame": 14648,
+      "end_frame": 14826
+    },
+    {
+      "narration_id": "VO_SH076",
+      "shot_id": "SH076",
+      "scene_id": "SC10",
+      "text": "It is a paler blue than old photographs suggested. Close in tone to Uranus, but slightly deeper.",
+      "word_count": 17,
+      "estimated_ms": 7034,
+      "planned_start_ms": 620400,
+      "planned_end_ms": 627434,
+      "fact_ids": [
+        "FACT_NEP_02"
+      ],
+      "planned_start_frame": 14889,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 620350,
+      "actual_end_ms": 627675,
+      "actual_voice_ms": 7325,
+      "start_frame": 14888,
+      "end_frame": 15064
+    },
+    {
+      "narration_id": "VO_SH077",
+      "shot_id": "SH077",
+      "scene_id": "SC10",
+      "text": "Sunlight here is about nine hundred times weaker than at Earth. Yet the winds are the fastest of any planet, over two thousand kilometers per hour.",
+      "word_count": 26,
+      "estimated_ms": 10759,
+      "planned_start_ms": 630400,
+      "planned_end_ms": 641159,
+      "fact_ids": [
+        "FACT_SYS_04",
+        "FACT_NEP_03"
+      ],
+      "planned_start_frame": 15129,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 630350,
+      "actual_end_ms": 640750,
+      "actual_voice_ms": 10400,
+      "start_frame": 15128,
+      "end_frame": 15378
+    },
+    {
+      "narration_id": "VO_SH078",
+      "shot_id": "SH078",
+      "scene_id": "SC10",
+      "text": "Light that leaves the Sun reaches Earth in about eight minutes. Here, it takes about four hours.",
+      "word_count": 17,
+      "estimated_ms": 7034,
+      "planned_start_ms": 642400,
+      "planned_end_ms": 649434,
+      "fact_ids": [
+        "FACT_SYS_05",
+        "FACT_NEP_05"
+      ],
+      "planned_start_frame": 15417,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 642350,
+      "actual_end_ms": 649100,
+      "actual_voice_ms": 6750,
+      "start_frame": 15416,
+      "end_frame": 15578
+    },
+    {
+      "narration_id": "VO_SH080",
+      "shot_id": "SH080",
+      "scene_id": "SC10",
+      "text": "Eight worlds. Each one unlike the others.",
+      "word_count": 7,
+      "estimated_ms": 2897,
+      "planned_start_ms": 662400,
+      "planned_end_ms": 665297,
+      "fact_ids": [
+        "FACT_SYS_01"
+      ],
+      "planned_start_frame": 15897,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 662350,
+      "actual_end_ms": 665750,
+      "actual_voice_ms": 3400,
+      "start_frame": 15896,
+      "end_frame": 15978
+    },
+    {
+      "narration_id": "VO_SH081",
+      "shot_id": "SH081",
+      "scene_id": "SC11",
+      "text": "Behind you, the Sun is a single bright star. Every world you passed still turns around it.",
+      "word_count": 17,
+      "estimated_ms": 7034,
+      "planned_start_ms": 668400,
+      "planned_end_ms": 675434,
+      "fact_ids": [
+        "FACT_SYS_01",
+        "FACT_NEP_04"
+      ],
+      "planned_start_frame": 16041,
+      "retime_policy": "Place measured TTS at shot start + 400 ms; if longer than estimate, start earlier (min +150 ms) or extend into an adjacent silent hold in the same scene; never cut words or rewrite.",
+      "actual_start_ms": 668350,
+      "actual_end_ms": 674950,
+      "actual_voice_ms": 6600,
+      "start_frame": 16040,
+      "end_frame": 16199
+    }
+  ],
+  "subtitles": [
+    {
+      "start_ms": 6350,
+      "end_ms": 8286,
+      "start_frame": 152,
+      "end_frame": 199,
+      "lines": [
+        "You are aboard a spacecraft,"
+      ]
+    },
+    {
+      "start_ms": 8326,
+      "end_ms": 11925,
+      "start_frame": 200,
+      "end_frame": 286,
+      "lines": [
+        "at the very beginning of",
+        "an extraordinary journey."
+      ]
+    },
+    {
+      "start_ms": 14350,
+      "end_ms": 15973,
+      "start_frame": 344,
+      "end_frame": 383,
+      "lines": [
+        "Ahead lie eight worlds."
+      ]
+    },
+    {
+      "start_ms": 16013,
+      "end_ms": 18431,
+      "start_frame": 384,
+      "end_frame": 442,
+      "lines": [
+        "Every planet that circles our Sun,"
+      ]
+    },
+    {
+      "start_ms": 18471,
+      "end_ms": 21725,
+      "start_frame": 443,
+      "end_frame": 521,
+      "lines": [
+        "each one completely",
+        "different from the last."
+      ]
+    },
+    {
+      "start_ms": 22350,
+      "end_ms": 24792,
+      "start_frame": 536,
+      "end_frame": 595,
+      "lines": [
+        "The planets never line up in a row."
+      ]
+    },
+    {
+      "start_ms": 24832,
+      "end_ms": 29300,
+      "start_frame": 596,
+      "end_frame": 703,
+      "lines": [
+        "Reaching all eight means years",
+        "of curving paths around the Sun."
+      ]
+    },
+    {
+      "start_ms": 31350,
+      "end_ms": 35225,
+      "start_frame": 752,
+      "end_frame": 845,
+      "lines": [
+        "From here, the other worlds",
+        "are only points of light."
+      ]
+    },
+    {
+      "start_ms": 44350,
+      "end_ms": 46311,
+      "start_frame": 1064,
+      "end_frame": 1111,
+      "lines": [
+        "The voyage will take years."
+      ]
+    },
+    {
+      "start_ms": 46351,
+      "end_ms": 48500,
+      "start_frame": 1112,
+      "end_frame": 1164,
+      "lines": [
+        "You will cross it in minutes."
+      ]
+    },
+    {
+      "start_ms": 56350,
+      "end_ms": 59400,
+      "start_frame": 1352,
+      "end_frame": 1426,
+      "lines": [
+        "You approach a world of ancient scars."
+      ]
+    },
+    {
+      "start_ms": 64350,
+      "end_ms": 66158,
+      "start_frame": 1544,
+      "end_frame": 1588,
+      "lines": [
+        "There are no oceans here."
+      ]
+    },
+    {
+      "start_ms": 66198,
+      "end_ms": 66958,
+      "start_frame": 1589,
+      "end_frame": 1607,
+      "lines": [
+        "No clouds."
+      ]
+    },
+    {
+      "start_ms": 66998,
+      "end_ms": 71300,
+      "start_frame": 1608,
+      "end_frame": 1711,
+      "lines": [
+        "Only cratered plains under the",
+        "relentless light of the Sun."
+      ]
+    },
+    {
+      "start_ms": 73350,
+      "end_ms": 77011,
+      "start_frame": 1760,
+      "end_frame": 1848,
+      "lines": [
+        "Mercury circles the Sun",
+        "every eighty-eight days."
+      ]
+    },
+    {
+      "start_ms": 77051,
+      "end_ms": 81600,
+      "start_frame": 1849,
+      "end_frame": 1958,
+      "lines": [
+        "Sunlight here is nearly seven",
+        "times stronger than on Earth."
+      ]
+    },
+    {
+      "start_ms": 82350,
+      "end_ms": 85781,
+      "start_frame": 1976,
+      "end_frame": 2059,
+      "lines": [
+        "These cliffs rose as",
+        "Mercury's iron core cooled,"
+      ]
+    },
+    {
+      "start_ms": 85821,
+      "end_ms": 88425,
+      "start_frame": 2060,
+      "end_frame": 2122,
+      "lines": [
+        "and the whole planet slowly shrank."
+      ]
+    },
+    {
+      "start_ms": 90350,
+      "end_ms": 95099,
+      "start_frame": 2168,
+      "end_frame": 2282,
+      "lines": [
+        "By day, the ground reaches four",
+        "hundred thirty degrees Celsius."
+      ]
+    },
+    {
+      "start_ms": 95139,
+      "end_ms": 97800,
+      "start_frame": 2283,
+      "end_frame": 2347,
+      "lines": [
+        "By night, minus one hundred eighty."
+      ]
+    },
+    {
+      "start_ms": 98350,
+      "end_ms": 101223,
+      "start_frame": 2360,
+      "end_frame": 2429,
+      "lines": [
+        "Yet Mercury is not the hottest planet."
+      ]
+    },
+    {
+      "start_ms": 101263,
+      "end_ms": 104100,
+      "start_frame": 2430,
+      "end_frame": 2498,
+      "lines": [
+        "Its heat escapes straight into space."
+      ]
+    },
+    {
+      "start_ms": 116350,
+      "end_ms": 120525,
+      "start_frame": 2792,
+      "end_frame": 2893,
+      "lines": [
+        "Four months later, a brilliant",
+        "world fills your view."
+      ]
+    },
+    {
+      "start_ms": 124350,
+      "end_ms": 126533,
+      "start_frame": 2984,
+      "end_frame": 3037,
+      "lines": [
+        "Venus is nearly Earth's size."
+      ]
+    },
+    {
+      "start_ms": 126573,
+      "end_ms": 131325,
+      "start_frame": 3038,
+      "end_frame": 3152,
+      "lines": [
+        "But no camera will ever show you",
+        "its ground in ordinary light."
+      ]
+    },
+    {
+      "start_ms": 132100,
+      "end_ms": 138347,
+      "start_frame": 3170,
+      "end_frame": 3320,
+      "lines": [
+        "An unbroken layer of sulfuric acid clouds",
+        "reflects most of the sunlight and hides"
+      ]
+    },
+    {
+      "start_ms": 138387,
+      "end_ms": 140250,
+      "start_frame": 3321,
+      "end_frame": 3366,
+      "lines": [
+        "the surface completely."
+      ]
+    },
+    {
+      "start_ms": 140530,
+      "end_ms": 142526,
+      "start_frame": 3373,
+      "end_frame": 3421,
+      "lines": [
+        "Only radar can see through."
+      ]
+    },
+    {
+      "start_ms": 142566,
+      "end_ms": 143959,
+      "start_frame": 3422,
+      "end_frame": 3455,
+      "lines": [
+        "Beneath the clouds,"
+      ]
+    },
+    {
+      "start_ms": 143999,
+      "end_ms": 149505,
+      "start_frame": 3456,
+      "end_frame": 3588,
+      "lines": [
+        "a crushing carbon dioxide atmosphere",
+        "traps heat in a runaway greenhouse."
+      ]
+    },
+    {
+      "start_ms": 149785,
+      "end_ms": 154586,
+      "start_frame": 3595,
+      "end_frame": 3710,
+      "lines": [
+        "The surface reaches about four",
+        "hundred sixty-four degrees Celsius."
+      ]
+    },
+    {
+      "start_ms": 154626,
+      "end_ms": 159760,
+      "start_frame": 3711,
+      "end_frame": 3834,
+      "lines": [
+        "Hotter than Mercury, though Venus is",
+        "nearly twice as far from the Sun."
+      ]
+    },
+    {
+      "start_ms": 160350,
+      "end_ms": 164975,
+      "start_frame": 3848,
+      "end_frame": 3959,
+      "lines": [
+        "The air there presses down ninety-two",
+        "times harder than on Earth."
+      ]
+    },
+    {
+      "start_ms": 184350,
+      "end_ms": 186589,
+      "start_frame": 4424,
+      "end_frame": 4478,
+      "lines": [
+        "And then, a blue world."
+      ]
+    },
+    {
+      "start_ms": 186629,
+      "end_ms": 187125,
+      "start_frame": 4479,
+      "end_frame": 4491,
+      "lines": [
+        "Home."
+      ]
+    },
+    {
+      "start_ms": 193350,
+      "end_ms": 195999,
+      "start_frame": 4640,
+      "end_frame": 4704,
+      "lines": [
+        "One astronomical unit from the Sun,"
+      ]
+    },
+    {
+      "start_ms": 196039,
+      "end_ms": 200650,
+      "start_frame": 4705,
+      "end_frame": 4816,
+      "lines": [
+        "liquid water covers seventy-one",
+        "percent of Earth's surface."
+      ]
+    },
+    {
+      "start_ms": 203350,
+      "end_ms": 205364,
+      "start_frame": 4880,
+      "end_frame": 4929,
+      "lines": [
+        "Clouds drift over oceans."
+      ]
+    },
+    {
+      "start_ms": 205404,
+      "end_ms": 206925,
+      "start_frame": 4930,
+      "end_frame": 4966,
+      "lines": [
+        "Storms turn slowly."
+      ]
+    },
+    {
+      "start_ms": 206965,
+      "end_ms": 211400,
+      "start_frame": 4967,
+      "end_frame": 5074,
+      "lines": [
+        "Every one of them lives inside",
+        "this thin layer of air."
+      ]
+    },
+    {
+      "start_ms": 212350,
+      "end_ms": 217975,
+      "start_frame": 5096,
+      "end_frame": 5231,
+      "lines": [
+        "Seen edge-on, the entire atmosphere is",
+        "a thin blue thread against the dark."
+      ]
+    },
+    {
+      "start_ms": 221350,
+      "end_ms": 225325,
+      "start_frame": 5312,
+      "end_frame": 5408,
+      "lines": [
+        "Earth is the only world we",
+        "know of that holds life."
+      ]
+    },
+    {
+      "start_ms": 236350,
+      "end_ms": 239450,
+      "start_frame": 5672,
+      "end_frame": 5747,
+      "lines": [
+        "You leave it behind,",
+        "and carry it with you."
+      ]
+    },
+    {
+      "start_ms": 248350,
+      "end_ms": 252600,
+      "start_frame": 5960,
+      "end_frame": 6062,
+      "lines": [
+        "Seven months on, the Sun has",
+        "grown smaller and dimmer."
+      ]
+    },
+    {
+      "start_ms": 256350,
+      "end_ms": 259071,
+      "start_frame": 6152,
+      "end_frame": 6218,
+      "lines": [
+        "Mars is about half the width of Earth,"
+      ]
+    },
+    {
+      "start_ms": 259111,
+      "end_ms": 262525,
+      "start_frame": 6219,
+      "end_frame": 6301,
+      "lines": [
+        "yet its day lasts just",
+        "over twenty-four hours."
+      ]
+    },
+    {
+      "start_ms": 265100,
+      "end_ms": 270785,
+      "start_frame": 6362,
+      "end_frame": 6499,
+      "lines": [
+        "Below rises Olympus Mons, the largest",
+        "known volcano in the Solar System."
+      ]
+    },
+    {
+      "start_ms": 270825,
+      "end_ms": 275675,
+      "start_frame": 6500,
+      "end_frame": 6616,
+      "lines": [
+        "More than twenty kilometers",
+        "high, and about six hundred wide."
+      ]
+    },
+    {
+      "start_ms": 275955,
+      "end_ms": 279351,
+      "start_frame": 6623,
+      "end_frame": 6704,
+      "lines": [
+        "Iron oxide in the dust",
+        "gives Mars its color."
+      ]
+    },
+    {
+      "start_ms": 279391,
+      "end_ms": 283530,
+      "start_frame": 6705,
+      "end_frame": 6805,
+      "lines": [
+        "The air is less than one",
+        "percent as dense as Earth's."
+      ]
+    },
+    {
+      "start_ms": 285350,
+      "end_ms": 287296,
+      "start_frame": 6848,
+      "end_frame": 6895,
+      "lines": [
+        "Then the ground splits open."
+      ]
+    },
+    {
+      "start_ms": 287336,
+      "end_ms": 292686,
+      "start_frame": 6896,
+      "end_frame": 7024,
+      "lines": [
+        "Valles Marineris runs more than three",
+        "thousand kilometers across the planet,"
+      ]
+    },
+    {
+      "start_ms": 292726,
+      "end_ms": 295350,
+      "start_frame": 7025,
+      "end_frame": 7088,
+      "lines": [
+        "and plunges several kilometers deep."
+      ]
+    },
+    {
+      "start_ms": 304350,
+      "end_ms": 307125,
+      "start_frame": 7304,
+      "end_frame": 7371,
+      "lines": [
+        "A vast, cold desert world."
+      ]
+    },
+    {
+      "start_ms": 316350,
+      "end_ms": 320025,
+      "start_frame": 7592,
+      "end_frame": 7681,
+      "lines": [
+        "Beyond Mars, the distances grow enormous."
+      ]
+    },
+    {
+      "start_ms": 323350,
+      "end_ms": 325502,
+      "start_frame": 7760,
+      "end_frame": 7812,
+      "lines": [
+        "This is the asteroid belt."
+      ]
+    },
+    {
+      "start_ms": 325542,
+      "end_ms": 327441,
+      "start_frame": 7813,
+      "end_frame": 7859,
+      "lines": [
+        "In films it is crowded."
+      ]
+    },
+    {
+      "start_ms": 327481,
+      "end_ms": 330600,
+      "start_frame": 7860,
+      "end_frame": 7934,
+      "lines": [
+        "In reality, it is mostly empty space."
+      ]
+    },
+    {
+      "start_ms": 339350,
+      "end_ms": 342300,
+      "start_frame": 8144,
+      "end_frame": 8215,
+      "lines": [
+        "Behind you, the Sun keeps shrinking."
+      ]
+    },
+    {
+      "start_ms": 360350,
+      "end_ms": 361110,
+      "start_frame": 8648,
+      "end_frame": 8667,
+      "lines": [
+        "Jupiter."
+      ]
+    },
+    {
+      "start_ms": 361150,
+      "end_ms": 363374,
+      "start_frame": 8668,
+      "end_frame": 8721,
+      "lines": [
+        "Eleven times wider than Earth,"
+      ]
+    },
+    {
+      "start_ms": 363414,
+      "end_ms": 368425,
+      "start_frame": 8722,
+      "end_frame": 8842,
+      "lines": [
+        "it holds more than twice the mass",
+        "of all the other planets combined."
+      ]
+    },
+    {
+      "start_ms": 370350,
+      "end_ms": 372619,
+      "start_frame": 8888,
+      "end_frame": 8943,
+      "lines": [
+        "There is no surface to land on."
+      ]
+    },
+    {
+      "start_ms": 372659,
+      "end_ms": 377350,
+      "start_frame": 8944,
+      "end_frame": 9056,
+      "lines": [
+        "Only hydrogen and helium, deepening",
+        "into darkness and pressure."
+      ]
+    },
+    {
+      "start_ms": 380350,
+      "end_ms": 383267,
+      "start_frame": 9128,
+      "end_frame": 9198,
+      "lines": [
+        "Jupiter spins once in under ten hours,"
+      ]
+    },
+    {
+      "start_ms": 383307,
+      "end_ms": 388675,
+      "start_frame": 9199,
+      "end_frame": 9328,
+      "lines": [
+        "faster than any other world, pulling",
+        "its clouds into opposing bands."
+      ]
+    },
+    {
+      "start_ms": 400350,
+      "end_ms": 401873,
+      "start_frame": 9608,
+      "end_frame": 9645,
+      "lines": [
+        "The Great Red Spot."
+      ]
+    },
+    {
+      "start_ms": 401913,
+      "end_ms": 404875,
+      "start_frame": 9646,
+      "end_frame": 9717,
+      "lines": [
+        "A storm wider than the entire Earth."
+      ]
+    },
+    {
+      "start_ms": 409350,
+      "end_ms": 412025,
+      "start_frame": 9824,
+      "end_frame": 9889,
+      "lines": [
+        "A small shadow crosses the clouds."
+      ]
+    },
+    {
+      "start_ms": 412065,
+      "end_ms": 416775,
+      "start_frame": 9890,
+      "end_frame": 10003,
+      "lines": [
+        "It belongs to Io, the most",
+        "volcanically active world known."
+      ]
+    },
+    {
+      "start_ms": 418350,
+      "end_ms": 419925,
+      "start_frame": 10040,
+      "end_frame": 10078,
+      "lines": [
+        "You keep your distance."
+      ]
+    },
+    {
+      "start_ms": 419965,
+      "end_ms": 425725,
+      "start_frame": 10079,
+      "end_frame": 10217,
+      "lines": [
+        "Jupiter's radiation belts are among the",
+        "harshest environments in the Solar System."
+      ]
+    },
+    {
+      "start_ms": 452350,
+      "end_ms": 456855,
+      "start_frame": 10856,
+      "end_frame": 10965,
+      "lines": [
+        "Two years later, you have nearly",
+        "doubled your distance from the Sun."
+      ]
+    },
+    {
+      "start_ms": 456895,
+      "end_ms": 458700,
+      "start_frame": 10965,
+      "end_frame": 11009,
+      "lines": [
+        "And waiting here is Saturn."
+      ]
+    },
+    {
+      "start_ms": 462350,
+      "end_ms": 468076,
+      "start_frame": 11096,
+      "end_frame": 11234,
+      "lines": [
+        "Its main rings stretch about two hundred",
+        "seventy thousand kilometers from edge to"
+      ]
+    },
+    {
+      "start_ms": 468116,
+      "end_ms": 468876,
+      "start_frame": 11235,
+      "end_frame": 11253,
+      "lines": [
+        "edge."
+      ]
+    },
+    {
+      "start_ms": 468916,
+      "end_ms": 472600,
+      "start_frame": 11254,
+      "end_frame": 11342,
+      "lines": [
+        "Yet in most places, they are",
+        "only about ten meters thick."
+      ]
+    },
+    {
+      "start_ms": 474350,
+      "end_ms": 475702,
+      "start_frame": 11384,
+      "end_frame": 11417,
+      "lines": [
+        "They are not solid."
+      ]
+    },
+    {
+      "start_ms": 475742,
+      "end_ms": 478559,
+      "start_frame": 11418,
+      "end_frame": 11485,
+      "lines": [
+        "They are countless pieces of water ice,"
+      ]
+    },
+    {
+      "start_ms": 478599,
+      "end_ms": 483800,
+      "start_frame": 11486,
+      "end_frame": 11611,
+      "lines": [
+        "from tiny grains to chunks as large",
+        "as a house, each on its own orbit."
+      ]
+    },
+    {
+      "start_ms": 496350,
+      "end_ms": 497638,
+      "start_frame": 11912,
+      "end_frame": 11943,
+      "lines": [
+        "At the north pole,"
+      ]
+    },
+    {
+      "start_ms": 497678,
+      "end_ms": 502325,
+      "start_frame": 11944,
+      "end_frame": 12056,
+      "lines": [
+        "the winds flow in a vast six-sided",
+        "pattern called the hexagon."
+      ]
+    },
+    {
+      "start_ms": 504350,
+      "end_ms": 510250,
+      "start_frame": 12104,
+      "end_frame": 12246,
+      "lines": [
+        "Saturn is so light for its size that its",
+        "average density is less than water's."
+      ]
+    },
+    {
+      "start_ms": 546350,
+      "end_ms": 547559,
+      "start_frame": 13112,
+      "end_frame": 13141,
+      "lines": [
+        "Three more years."
+      ]
+    },
+    {
+      "start_ms": 547599,
+      "end_ms": 552375,
+      "start_frame": 13142,
+      "end_frame": 13257,
+      "lines": [
+        "Nineteen times farther from the",
+        "Sun than Earth, you reach Uranus."
+      ]
+    },
+    {
+      "start_ms": 556350,
+      "end_ms": 561900,
+      "start_frame": 13352,
+      "end_frame": 13486,
+      "lines": [
+        "Methane in its atmosphere absorbs red",
+        "light, leaving this soft blue-green."
+      ]
+    },
+    {
+      "start_ms": 566350,
+      "end_ms": 568556,
+      "start_frame": 13592,
+      "end_frame": 13645,
+      "lines": [
+        "Uranus is tipped on its side."
+      ]
+    },
+    {
+      "start_ms": 568596,
+      "end_ms": 571034,
+      "start_frame": 13646,
+      "end_frame": 13705,
+      "lines": [
+        "Over its eighty-four-year orbit,"
+      ]
+    },
+    {
+      "start_ms": 571074,
+      "end_ms": 575875,
+      "start_frame": 13706,
+      "end_frame": 13821,
+      "lines": [
+        "each pole gets decades of",
+        "sunlight, then decades of darkness."
+      ]
+    },
+    {
+      "start_ms": 576350,
+      "end_ms": 581179,
+      "start_frame": 13832,
+      "end_frame": 13948,
+      "lines": [
+        "Only one spacecraft has ever",
+        "been here before: Voyager Two,"
+      ]
+    },
+    {
+      "start_ms": 581219,
+      "end_ms": 583200,
+      "start_frame": 13949,
+      "end_frame": 13997,
+      "lines": [
+        "in nineteen eighty-six."
+      ]
+    },
+    {
+      "start_ms": 610350,
+      "end_ms": 615879,
+      "start_frame": 14648,
+      "end_frame": 14781,
+      "lines": [
+        "Nearly four years later, four and a",
+        "half billion kilometers from the Sun."
+      ]
+    },
+    {
+      "start_ms": 615919,
+      "end_ms": 616679,
+      "start_frame": 14782,
+      "end_frame": 14800,
+      "lines": [
+        "Neptune."
+      ]
+    },
+    {
+      "start_ms": 616719,
+      "end_ms": 617750,
+      "start_frame": 14801,
+      "end_frame": 14826,
+      "lines": [
+        "The last planet."
+      ]
+    },
+    {
+      "start_ms": 620350,
+      "end_ms": 624165,
+      "start_frame": 14888,
+      "end_frame": 14980,
+      "lines": [
+        "It is a paler blue than",
+        "old photographs suggested."
+      ]
+    },
+    {
+      "start_ms": 624205,
+      "end_ms": 627675,
+      "start_frame": 14981,
+      "end_frame": 15064,
+      "lines": [
+        "Close in tone to Uranus,",
+        "but slightly deeper."
+      ]
+    },
+    {
+      "start_ms": 630350,
+      "end_ms": 634798,
+      "start_frame": 15128,
+      "end_frame": 15235,
+      "lines": [
+        "Sunlight here is about nine",
+        "hundred times weaker than at Earth."
+      ]
+    },
+    {
+      "start_ms": 634838,
+      "end_ms": 637932,
+      "start_frame": 15236,
+      "end_frame": 15310,
+      "lines": [
+        "Yet the winds are the",
+        "fastest of any planet,"
+      ]
+    },
+    {
+      "start_ms": 637972,
+      "end_ms": 640750,
+      "start_frame": 15311,
+      "end_frame": 15378,
+      "lines": [
+        "over two thousand kilometers per hour."
+      ]
+    },
+    {
+      "start_ms": 642350,
+      "end_ms": 646786,
+      "start_frame": 15416,
+      "end_frame": 15523,
+      "lines": [
+        "Light that leaves the Sun reaches",
+        "Earth in about eight minutes."
+      ]
+    },
+    {
+      "start_ms": 646826,
+      "end_ms": 649100,
+      "start_frame": 15524,
+      "end_frame": 15578,
+      "lines": [
+        "Here, it takes about four hours."
+      ]
+    },
+    {
+      "start_ms": 662350,
+      "end_ms": 663415,
+      "start_frame": 15896,
+      "end_frame": 15922,
+      "lines": [
+        "Eight worlds."
+      ]
+    },
+    {
+      "start_ms": 663455,
+      "end_ms": 665750,
+      "start_frame": 15923,
+      "end_frame": 15978,
+      "lines": [
+        "Each one unlike the others."
+      ]
+    },
+    {
+      "start_ms": 668350,
+      "end_ms": 671573,
+      "start_frame": 16040,
+      "end_frame": 16118,
+      "lines": [
+        "Behind you, the Sun is",
+        "a single bright star."
+      ]
+    },
+    {
+      "start_ms": 671613,
+      "end_ms": 674950,
+      "start_frame": 16119,
+      "end_frame": 16199,
+      "lines": [
+        "Every world you passed",
+        "still turns around it."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,815 @@
+{
+  "title": "You Wake Up as a Roman Slave in 117 AD — Can You Survive 7 Days?",
+  "genre": "lich-su",
+  "language": "en-US",
+  "voice": {
+    "engine": "kokoro",
+    "language": "en-US",
+    "voice": "am_michael"
+  },
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "transitionFrames": 0,
+  "transition": "none",
+  "credits": [
+    "Narration: Kokoro-82M (am_michael, Apache-2.0)",
+    "Visuals: Muse AI Image & Video Generation",
+    "Music: OpenGameArt CC0 1.0 (Komiku, RandomMind, congusbongus, wipics, obscure music)",
+    "Foley & Room Tone: Procedural CC0 Synthesis (Video Studio)"
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Cold open",
+      "durationInFrames": 600,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 5.542,
+          "text": "You wake on a reed mat. The wrist is unfamiliar. A voice at the door is calling.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S01-SH01.mp3",
+            "duration": 5.167
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 13.875,
+          "text": "You have seven days before your life changes again. The man at the door calls you Damon.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S01-SH02.mp3",
+            "duration": 5.458
+          }
+        },
+        {
+          "from": 16.25,
+          "to": 20.792,
+          "text": "Your boots, your phone, your own name: none of them can help you answer him.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S01-SH03.mp3",
+            "duration": 4.375
+          }
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "The threshold",
+      "durationInFrames": 720,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 7.458,
+          "text": "You understand his words before you understand why. In the passage, someone is already marking your lateness.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S02-SH01.mp3",
+            "duration": 7.083
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 14.125,
+          "text": "Rome, spring of one hundred seventeen. Trajan is emperor. Felix wants your hands free.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S02-SH02.mp3",
+            "duration": 5.708
+          }
+        },
+        {
+          "from": 15.25,
+          "to": 21.167,
+          "text": "Felix runs the work. He was enslaved here once. Now he is free, and he keeps you moving.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S02-SH03.mp3",
+            "duration": 5.792
+          }
+        },
+        {
+          "from": 23.25,
+          "to": 28.667,
+          "text": "Priscus, the merchant, is your owner. He plans to send you away in seven days.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S02-SH04.mp3",
+            "duration": 5.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "The seventh day",
+      "durationInFrames": 1080,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 6.875,
+          "text": "After the seventh day, a cart will take you to an estate outside Rome. They need hands at an oil store.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S03-SH01.mp3",
+            "duration": 6.5
+          }
+        },
+        {
+          "from": 9.25,
+          "to": 15.167,
+          "text": "To Priscus it is a change of assignment. To you it is a new bed, new orders, and no vote.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S03-SH02.mp3",
+            "duration": 5.75
+          }
+        },
+        {
+          "from": 18.25,
+          "to": 24.042,
+          "text": "You ask if it is final. Felix says it is settled enough to pack. Then he gives you work.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S03-SH03.mp3",
+            "duration": 5.667
+          }
+        },
+        {
+          "from": 27.25,
+          "to": 33.5,
+          "text": "Your plan is small. Make yourself useful here. Give the man who owns you a reason to leave you here.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S03-SH04.mp3",
+            "duration": 6.083
+          }
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Before the fire",
+      "durationInFrames": 840,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 5.833,
+          "text": "Someone has to fetch water before the house wakes. On the second day, that someone is you.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S04-SH01.mp3",
+            "duration": 5.417
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 14.083,
+          "text": "Cold water locks your fingers. The pitcher pulls harder when you try to lift it without spilling.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S04-SH02.mp3",
+            "duration": 5.708
+          }
+        },
+        {
+          "from": 17.25,
+          "to": 23.667,
+          "text": "Nysa catches the base. She looks at your grip. Next time, she shows you, take the weight from underneath.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S04-SH03.mp3",
+            "duration": 6.292
+          }
+        },
+        {
+          "from": 26.25,
+          "to": 31.292,
+          "text": "She has her own work waiting. She helps you anyway, then goes back to the fire.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S04-SH04.mp3",
+            "duration": 4.875
+          }
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Five fingers of room",
+      "durationInFrames": 960,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 6.125,
+          "text": "This time the base reaches wood without a sound. Nysa gives you room to finish on your own.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S05-SH01.mp3",
+            "duration": 5.708
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 13.375,
+          "text": "You learn the house by when you may enter each room. Even Nysa waits for orders.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S05-SH02.mp3",
+            "duration": 4.958
+          }
+        },
+        {
+          "from": 16.25,
+          "to": 21.583,
+          "text": "Tomorrow, take a packet to the oil shop. It is the first order you are glad to hear.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S05-SH03.mp3",
+            "duration": 5.167
+          }
+        },
+        {
+          "from": 24.25,
+          "to": 29.292,
+          "text": "You will get to see Rome. You already know exactly where you are expected to come back.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S05-SH04.mp3",
+            "duration": 4.875
+          }
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "The public road",
+      "durationInFrames": 840,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 6.083,
+          "text": "On the third day the front door opens. Take the packet to the oil shop, then come straight back.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S06-SH01.mp3",
+            "duration": 5.667
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 14.125,
+          "text": "You imagined white stone. Rome has laundry overhead and ruts deep enough to catch a sandal.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S06-SH02.mp3",
+            "duration": 5.708
+          }
+        },
+        {
+          "from": 15.25,
+          "to": 20.75,
+          "text": "You wait for a cart to pass. So does the man beside you. He chooses where to go next.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S06-SH03.mp3",
+            "duration": 5.375
+          }
+        },
+        {
+          "from": 23.25,
+          "to": 29.125,
+          "text": "Trajan’s Column tells Rome what the empire has done. Your errand tells you what it expects.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S06-SH04.mp3",
+            "duration": 5.708
+          }
+        },
+        {
+          "from": 30.25,
+          "to": 33.833,
+          "text": "Afer asks your name. You almost forgot it was yours.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S06-SH05.mp3",
+            "duration": 3.458
+          }
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "The sixth jar",
+      "durationInFrames": 960,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 6.583,
+          "text": "Felix arrives with oil. He sends one jar inside the shop. The rest are going to the house.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S07-SH01.mp3",
+            "duration": 6.167
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 13.125,
+          "text": "The handle is chipped. You catch the weight from underneath, the way Nysa taught you.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S07-SH02.mp3",
+            "duration": 4.708
+          }
+        },
+        {
+          "from": 16.25,
+          "to": 23.042,
+          "text": "Afer logs the arrival. The errand gives you no reason to remember the jar. You remember it anyway.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S07-SH03.mp3",
+            "duration": 6.625
+          }
+        },
+        {
+          "from": 24.25,
+          "to": 29.917,
+          "text": "Back at the house, nobody asks what Felix sent to the shop. The work is finished, you think.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S07-SH04.mp3",
+            "duration": 5.5
+          }
+        },
+        {
+          "from": 32.25,
+          "to": 38.917,
+          "text": "Nysa has received five jars. You know where the other one went. You do not know she expected six.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S07-SH05.mp3",
+            "duration": 6.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Through the service door",
+      "durationInFrames": 960,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 6.208,
+          "text": "By the fourth day, you can carry a full pitcher. You enter the dining room when somebody calls.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S08-SH01.mp3",
+            "duration": 5.792
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 13.875,
+          "text": "In the kitchen, you balance the bread yourself. Out there, you wait to be told where it goes.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S08-SH02.mp3",
+            "duration": 5.458
+          }
+        },
+        {
+          "from": 16.25,
+          "to": 21.667,
+          "text": "A guest lifts a finger. Your body knows to stop before you have worked out what he wants.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S08-SH03.mp3",
+            "duration": 5.25
+          }
+        },
+        {
+          "from": 24.25,
+          "to": 30.375,
+          "text": "Priscus and his guests debate when the cart should leave. It takes a moment to realize they mean you.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S08-SH04.mp3",
+            "duration": 5.958
+          }
+        },
+        {
+          "from": 32.25,
+          "to": 38.833,
+          "text": "Before it leaves, Priscus wants his city stores checked. Felix promises there will be no surprises.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S08-SH05.mp3",
+            "duration": 6.417
+          }
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Useful on paper",
+      "durationInFrames": 1080,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 7.792,
+          "text": "The guest reaches past you. Your arm aches, but you keep it still. Being indispensable suddenly feels less comforting.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S09-SH01.mp3",
+            "duration": 7.417
+          }
+        },
+        {
+          "from": 9.25,
+          "to": 15.042,
+          "text": "Felix will bring the count to Priscus on the seventh day. The matter is settled between them.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S09-SH02.mp3",
+            "duration": 5.625
+          }
+        },
+        {
+          "from": 18.25,
+          "to": 24.333,
+          "text": "In the passage, Nysa waits until the guests cannot hear. She asks what you are trying to stay for.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S09-SH03.mp3",
+            "duration": 5.917
+          }
+        },
+        {
+          "from": 27.25,
+          "to": 32.833,
+          "text": "You tell her it is better to stay somewhere you know. She asks you to think about who stays with you.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S09-SH04.mp3",
+            "duration": 5.458
+          }
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "After the lamps",
+      "durationInFrames": 1080,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 6,
+          "text": "On the fifth day, Nysa finds a moment with no orders in it. She sits without asking.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S10-SH01.mp3",
+            "duration": 5.583
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 15.208,
+          "text": "Her sister was freed before you arrived. On an errand, Nysa sometimes gets to see her for a few breaths.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S10-SH02.mp3",
+            "duration": 6.792
+          }
+        },
+        {
+          "from": 17.25,
+          "to": 24.542,
+          "text": "Nysa saves coins when the household allows it. Years could pass. Release would still depend on someone else.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S10-SH03.mp3",
+            "duration": 7.167
+          }
+        },
+        {
+          "from": 26.25,
+          "to": 30.583,
+          "text": "If she is sent away, she says, her sister is who she will miss first.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S10-SH04.mp3",
+            "duration": 4.208
+          }
+        },
+        {
+          "from": 35.25,
+          "to": 41.25,
+          "text": "You thought a person might save enough to buy their way out. Nysa asks who would have to agree to sell.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S10-SH05.mp3",
+            "duration": 5.833
+          }
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "An offer you cannot own",
+      "durationInFrames": 1080,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 6,
+          "text": "Felix told her to expect six. She counted five that morning, and five are still there.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S11-SH01.mp3",
+            "duration": 5.583
+          }
+        },
+        {
+          "from": 9.25,
+          "to": 15,
+          "text": "You tell her about the jar Felix sent away. She asks whether Afer can speak for himself.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S11-SH02.mp3",
+            "duration": 5.625
+          }
+        },
+        {
+          "from": 18.25,
+          "to": 24.208,
+          "text": "An empty place on a shelf can become whatever story the person counting wants it to be.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S11-SH03.mp3",
+            "duration": 5.792
+          }
+        },
+        {
+          "from": 27.25,
+          "to": 33.875,
+          "text": "You want to promise a solution. Instead, you promise to remember the jar, the shop, and who sent it there.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S11-SH04.mp3",
+            "duration": 6.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Five jars on the shelf",
+      "durationInFrames": 960,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 6.125,
+          "text": "On the sixth day, Felix counts five jars. It is the first time he calls one missing.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S12-SH01.mp3",
+            "duration": 5.75
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 13.25,
+          "text": "You know a few marks for quantities from your work. You cannot read the whole account.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S12-SH02.mp3",
+            "duration": 4.833
+          }
+        },
+        {
+          "from": 16.25,
+          "to": 22.5,
+          "text": "Nysa says she received five. Felix says the tally expects six. He asks who had the key.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S12-SH03.mp3",
+            "duration": 6.083
+          }
+        },
+        {
+          "from": 24.25,
+          "to": 29.875,
+          "text": "You tell him you carried the sixth jar into the shop. He asks whether anyone else heard you.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S12-SH04.mp3",
+            "duration": 5.458
+          }
+        },
+        {
+          "from": 32.25,
+          "to": 38.75,
+          "text": "Nysa remembers Afer recording it. You do not need to take the tablet. Someone just needs to ask.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S12-SH05.mp3",
+            "duration": 6.375
+          }
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "The price of silence",
+      "durationInFrames": 960,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 6.625,
+          "text": "Felix says the city shop needs hands. He could tell Priscus that, if the inventory stays simple.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S13-SH01.mp3",
+            "duration": 6.208
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 13.083,
+          "text": "Someone has offered you a way to stay. He does not say what will happen to Nysa.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S13-SH02.mp3",
+            "duration": 4.667
+          }
+        },
+        {
+          "from": 16.25,
+          "to": 22.208,
+          "text": "With luck, the cart would leave without you. If you stay quiet, Nysa’s name stays on the tally.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S13-SH03.mp3",
+            "duration": 5.792
+          }
+        },
+        {
+          "from": 24.25,
+          "to": 29.333,
+          "text": "Later, you are sent back with a pitcher. At the shop you ask one extra question.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S13-SH04.mp3",
+            "duration": 4.958
+          }
+        },
+        {
+          "from": 32.25,
+          "to": 37.708,
+          "text": "Afer still has the record. He will not hand it over, but he agrees to bring it when asked.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S13-SH05.mp3",
+            "duration": 5.333
+          }
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "A witness by request",
+      "durationInFrames": 960,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 6.5,
+          "text": "You return without a tablet. Handling either account would give Felix something else to accuse you of.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S14-SH01.mp3",
+            "duration": 6.125
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 13.917,
+          "text": "You tell Priscus the shop has the oil the house is counting as lost. You ask for Afer.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S14-SH02.mp3",
+            "duration": 5.5
+          }
+        },
+        {
+          "from": 16.25,
+          "to": 22.667,
+          "text": "Priscus wants to see the jar and the account before the cart leaves. Afer is told to come tomorrow.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S14-SH03.mp3",
+            "duration": 6.292
+          }
+        },
+        {
+          "from": 24.25,
+          "to": 29.917,
+          "text": "Felix leaves your bundle by the door. You understand that his offer to keep you here is gone.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S14-SH04.mp3",
+            "duration": 5.542
+          }
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Six, in two places",
+      "durationInFrames": 960,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 6.292,
+          "text": "On the seventh day, your bundle waits by the door. Afer arrives before it is time to go.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S15-SH01.mp3",
+            "duration": 5.875
+          }
+        },
+        {
+          "from": 8.25,
+          "to": 14.292,
+          "text": "The handle is chipped where you remember it. The tie is still there. The jar has not been opened.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S15-SH02.mp3",
+            "duration": 5.917
+          }
+        },
+        {
+          "from": 16.25,
+          "to": 22.167,
+          "text": "Priscus can read the entry. Afer tells him when the jar came and who pointed it toward the shop.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S15-SH03.mp3",
+            "duration": 5.75
+          }
+        },
+        {
+          "from": 24.25,
+          "to": 30.583,
+          "text": "Nysa asks him to count in both places. She shows him five. The one Afer brought makes six.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S15-SH04.mp3",
+            "duration": 6.167
+          }
+        },
+        {
+          "from": 32.25,
+          "to": 37.583,
+          "text": "Felix admits the diversion. He makes the correction only when Priscus asks him to.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S15-SH05.mp3",
+            "duration": 5.208
+          }
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "The cart leaves",
+      "durationInFrames": 840,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 7,
+          "text": "Priscus drops the accusation. The oil was where it belonged. It was the account that needed correcting.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S16-SH01.mp3",
+            "duration": 6.583
+          }
+        },
+        {
+          "from": 9.25,
+          "to": 16.292,
+          "text": "He puts off your transfer until after the next delivery. He wants you at the count. You are still under orders.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S16-SH02.mp3",
+            "duration": 6.917
+          }
+        },
+        {
+          "from": 18.25,
+          "to": 23.667,
+          "text": "The cart carries supplies instead of you. You let yourself take the breath you have been holding.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S16-SH03.mp3",
+            "duration": 5.25
+          }
+        },
+        {
+          "from": 27.25,
+          "to": 33.125,
+          "text": "Nysa shows you where the next jars go. She has kept her city work. Neither of you is free.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S16-SH04.mp3",
+            "duration": 5.708
+          }
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "The same threshold",
+      "durationInFrames": 480,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 5.167,
+          "text": "That night, you undo the knot. The order waits. Someone else still gets to give it.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S17-SH01.mp3",
+            "duration": 4.75
+          }
+        }
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "What stayed yours",
+      "durationInFrames": 720,
+      "cues": [
+        {
+          "from": 0.25,
+          "to": 7.833,
+          "text": "Damon, Nysa, and the missing jar are invented. The legal system that let one person own another was real.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S18-SH01.mp3",
+            "duration": 7.417
+          }
+        },
+        {
+          "from": 10.25,
+          "to": 15.875,
+          "text": "You could not choose where to spend your life. You could choose whether to let someone else carry the blame.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S18-SH02.mp3",
+            "duration": 5.5
+          }
+        },
+        {
+          "from": 20.25,
+          "to": 25.125,
+          "text": "The cart left without you. Tomorrow, the door still opens from the other side.",
+          "voice": {
+            "file": "roman_slave_117/voiceover/N_S18-SH03.mp3",
+            "duration": 4.708
+          }
+        }
+      ]
+    }
+  ]
+}

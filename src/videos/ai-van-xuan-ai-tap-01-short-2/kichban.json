@@ -1,0 +1,152 @@
+{
+  "title": "Đêm nước dâng ở Điển Triệt",
+  "genre": "lich-su",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Thiện Minh",
+    "speed": 1
+  },
+  "music": "a-dong-nu-flute",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transitionFrames": 8,
+  "transition": "fade",
+  "suThat": true,
+  "credits": [
+    "Hình ảnh động: tạo bằng AI (Muse)"
+  ],
+  "scenes": [
+    {
+      "id": "q201",
+      "phase": "short",
+      "title": "Nước tràn hồ",
+      "durationInFrames": 474,
+      "clips": [
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-2/q201a.mp4",
+          "giay": 10
+        },
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-2/q201b.mp4",
+          "giay": 10
+        }
+      ],
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 3.06,
+          "text": "Nước sông bất ngờ dâng vào hồ Điển Triệt giữa đêm.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-2/92d016f0bf5c.mp3",
+            "duration": 2.41
+          }
+        },
+        {
+          "from": 3.81,
+          "to": 9.38,
+          "text": "Sử cũ kể Trần Bá Tiên đã tận dụng dòng nước để đưa lực lượng tiến vào nơi thuyền của Lý Nam Đế đang đóng.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-2/8a771c8bf2e2.mp3",
+            "duration": 5.322
+          }
+        },
+        {
+          "from": 11.1,
+          "to": 14.01,
+          "text": "Một địa hình tưởng che chở bỗng trở thành đường cho đối phương.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-2/f90a443478ab.mp3",
+            "duration": 2.659
+          }
+        }
+      ]
+    },
+    {
+      "id": "q202",
+      "phase": "short",
+      "title": "Cuộc rút lui",
+      "durationInFrames": 476,
+      "clips": [
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-2/q202a.mp4",
+          "giay": 10
+        },
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-2/q202b.mp4",
+          "giay": 10
+        }
+      ],
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 3.71,
+          "text": "Trong mưa và bóng tối, quân Vạn Xuân không giữ được thế trận.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-2/0a6cc1518f6d.mp3",
+            "duration": 3.064
+          }
+        },
+        {
+          "from": 4.36,
+          "to": 9.97,
+          "text": "Các sử gia sau này bàn khác nhau về nguyên nhân thất bại, từ tài cầm quân đến việc phòng bị và nước dâng.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-2/f468a4fe29d9.mp3",
+            "duration": 5.357
+          }
+        },
+        {
+          "from": 11.38,
+          "to": 14.07,
+          "text": "Điều chắc chắn là Lý Nam Đế phải rút khỏi hồ.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-2/ebff2fce6096.mp3",
+            "duration": 2.444
+          }
+        }
+      ]
+    },
+    {
+      "id": "q203",
+      "phase": "ket",
+      "title": "Người kế tục",
+      "durationInFrames": 317,
+      "clips": [
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-2/q203a.mp4",
+          "giay": 10
+        }
+      ],
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 2.61,
+          "text": "Ông giao cuộc kháng chiến cho Triệu Quang Phục.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-2/731c38284733.mp3",
+            "duration": 1.959
+          }
+        },
+        {
+          "from": 3.25,
+          "to": 5.98,
+          "text": "Người kế tục sẽ tìm một pháo đài không có tường đá.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-2/a98d2a5b9e22.mp3",
+            "duration": 2.476
+          }
+        },
+        {
+          "from": 6.93,
+          "to": 8.78,
+          "text": "Mời xem bản đầy đủ trên kênh.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-2/beb15954f0be.mp3",
+            "duration": 1.6
+          }
+        }
+      ]
+    }
+  ]
+}

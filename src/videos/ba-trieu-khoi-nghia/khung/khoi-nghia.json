@@ -1,0 +1,423 @@
+{
+  "chuong": "khoi-nghia",
+  "khung": [
+    {
+      "id": "k201",
+      "canh": "c3-chi-khi-nui-nua",
+      "cue": 0,
+      "tu": 0,
+      "den": 9.0,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "canCuNuiNua",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "nghiaQuan",
+          "viec": "tập hợp nghĩa sĩ núi Nưa"
+        }
+      ],
+      "props": {
+        "place": "nui-nua",
+        "time": "ngay",
+        "name": "Núi Nưa",
+        "sub": "Căn cứ khởi nghĩa Cửu Chân",
+        "nameAt": 1.0,
+        "walkers": [
+          {
+            "who": "nghiaQuan",
+            "from": "trai",
+            "at": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "gio@0.5:0.5"
+      ],
+      "lyDo": "Toàn cảnh núi Nưa nơi Bà Triệu và Triệu Quốc Đạt chiêu mộ nghĩa binh"
+    },
+    {
+      "id": "k202",
+      "canh": "c3-chi-khi-nui-nua",
+      "cue": 1,
+      "tu": 9.0,
+      "den": 18.0,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trieuQuocDat",
+          "viec": "hào trưởng Cửu Chân"
+        },
+        {
+          "id": "baTrieu",
+          "viec": "nữ anh hùng Cửu Chân"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "trieuQuocDat",
+            "name": "Triệu Quốc Đạt",
+            "role": "Hào trưởng Cửu Chân",
+            "appearAt": 0.5
+          },
+          {
+            "slot": 1,
+            "who": "baTrieu",
+            "name": "Bà Triệu",
+            "role": "Nữ anh hùng Cửu Chân",
+            "appearAt": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.5"
+      ],
+      "lyDo": "Thẻ đôi giới thiệu hai anh em Triệu Quốc Đạt và Triệu Thị Trinh"
+    },
+    {
+      "id": "k203",
+      "canh": "c3-chi-khi-nui-nua",
+      "cue": 2,
+      "tu": 18.0,
+      "den": 26.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "canCuNuiNua",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "nuôi chí lớn đánh giặc"
+        }
+      ],
+      "props": {
+        "who": "baTrieu",
+        "name": "Bà Triệu",
+        "role": "Nuôi chí diệt giặc",
+        "face": "Driven",
+        "nameAt": 0.5
+      },
+      "sfx": [
+        "kiem-rut@0.8:0.5"
+      ],
+      "lyDo": "Cận cảnh Bà Triệu thể hiện ý chí đánh giặc noi gương Hai Bà Trưng"
+    },
+    {
+      "id": "k204",
+      "canh": "c3-chi-khi-nui-nua",
+      "cue": 3,
+      "tu": 26.5,
+      "den": 35.233,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "canCuNuiNua",
+      "may": "lia-phai",
+      "nhanVat": [
+        {
+          "id": "trieuQuocDat",
+          "viec": "chỉ huy luyện tập võ nghệ"
+        },
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa sĩ ngày đêm luyện binh"
+        }
+      ],
+      "props": {
+        "people": [
+          "nghiaQuan",
+          "nghiaQuan"
+        ],
+        "place": "nui-nua",
+        "time": "ngay",
+        "leader": {
+          "who": "trieuQuocDat",
+          "name": "Triệu Quốc Đạt",
+          "role": "Tập hợp nghĩa sĩ",
+          "face": "Serious",
+          "raiseAt": 1.0
+        }
+      },
+      "sfx": [
+        "reo-ho@1.0:0.6"
+      ],
+      "lyDo": "Quân dân Cửu Chân tề tựu trên đỉnh núi Nưa mài gươm luyện võ"
+    },
+    {
+      "id": "k205",
+      "canh": "c4-loi-the-ca-kinh",
+      "cue": 0,
+      "tu": 0,
+      "den": 9.5,
+      "mau": "Portrait",
+      "co": "trung",
+      "diaDiem": "canCuNuiNua",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trieuQuocDat",
+          "viec": "người thân khuyên can chuyện gia thất"
+        }
+      ],
+      "props": {
+        "who": "trieuQuocDat",
+        "name": "Triệu Quốc Đạt",
+        "role": "Khuyên can em gái",
+        "face": "Concerned",
+        "nameAt": 0.5
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.4"
+      ],
+      "lyDo": "Trung cảnh Triệu Quốc Đạt khuyên can em gái về chuyện gia thất"
+    },
+    {
+      "id": "k206",
+      "canh": "c4-loi-the-ca-kinh",
+      "cue": 1,
+      "tu": 9.5,
+      "den": 19.0,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "canCuNuiNua",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "khẳng khái thốt lên lời thề đanh thép"
+        }
+      ],
+      "props": {
+        "who": "baTrieu",
+        "name": "Bà Triệu",
+        "role": "Lời thề chém cá kình",
+        "face": "Driven",
+        "raiseAt": 1.0,
+        "nameAt": 0.5
+      },
+      "sfx": [
+        "kiem-rut@0.5:0.6",
+        "sam-set@1.5:0.7"
+      ],
+      "lyDo": "Khoảnh khắc đắt giá cận cảnh Bà Triệu tuốt gươm thề chém cá kình"
+    },
+    {
+      "id": "k207",
+      "canh": "c4-loi-the-ca-kinh",
+      "cue": 2,
+      "tu": 19.0,
+      "den": 26.5,
+      "mau": "Artifact",
+      "co": "dacTa",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "object": "guoc-nga-tram-vang",
+        "title": "Guốc ngà và Trâm vàng",
+        "sub": "Khí phách quật cường"
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.5"
+      ],
+      "lyDo": "Đặc tả guốc ngà trâm vàng biểu tượng khí phách kiêu hùng của Bà Triệu"
+    },
+    {
+      "id": "k208",
+      "canh": "c4-loi-the-ca-kinh",
+      "cue": 2,
+      "tu": 26.5,
+      "den": 35.500,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "canCuNuiNua",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "nữ chủ tướng dõng dạc xướng lời thề"
+        },
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa quân đồng thanh hưởng ứng"
+        }
+      ],
+      "props": {
+        "people": [
+          "nghiaQuan",
+          "nghiaQuan"
+        ],
+        "place": "nui-nua",
+        "time": "ngay",
+        "leader": {
+          "who": "baTrieu",
+          "name": "Bà Triệu",
+          "role": "Chủ tướng khởi nghĩa",
+          "face": "Rage",
+          "raiseAt": 1.0
+        }
+      },
+      "thoai": [
+        {
+          "tu": 0.5,
+          "den": 8.5,
+          "ai": "baTrieu",
+          "kieu": "shout",
+          "ben": "giua",
+          "text": "Tôi muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ, chém cá kình ở biển Đông, đánh đuổi quân Ngô, giành lại giang sơn, cởi ách nô lệ, chứ không chịu cúi đầu làm tì thiếp cho người."
+        }
+      ],
+      "sfx": [
+        "ho-xung-tran@1.0:0.8"
+      ],
+      "lyDo": "Đại cảnh Bà Triệu dõng dạc xướng lời thề chấn động non sông trước ba quân"
+    },
+    {
+      "id": "k209",
+      "canh": "c5-ha-thanh-tu-pho",
+      "cue": 0,
+      "tu": 0,
+      "den": 9.0,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "saTruongQuyetChien",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa quân Cửu Chân xuất kích"
+        }
+      ],
+      "props": {
+        "place": "sa-truong-cuu-chan",
+        "time": "chieu",
+        "name": "Quận Cửu Chân",
+        "sub": "Khởi nghĩa bùng nổ",
+        "nameAt": 1.0,
+        "walkers": [
+          {
+            "who": "nghiaQuan",
+            "from": "trai",
+            "at": 0.5
+          }
+        ]
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.5",
+        "reo-ho@1.0:0.6"
+      ],
+      "lyDo": "Toàn cảnh chiến trường Cửu Chân ngọn lửa khởi nghĩa bùng cháy dữ dội"
+    },
+    {
+      "id": "k210",
+      "canh": "c5-ha-thanh-tu-pho",
+      "cue": 1,
+      "tu": 9.0,
+      "den": 18.5,
+      "mau": "MapShot",
+      "co": "toan",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "bbox": [
+          [105.0, 18.5],
+          [107.0, 20.5]
+        ],
+        "title": "Địa bàn khởi nghĩa",
+        "labels": [
+          {
+            "lonlat": [105.8, 19.8],
+            "text": "Cửu Chân",
+            "at": 1.0
+          }
+        ],
+        "markers": [
+          {
+            "at": 1.5,
+            "lonlat": [105.8, 19.8],
+            "label": "Cửu Chân",
+            "color": "#eab308"
+          }
+        ]
+      },
+      "sfx": [
+        "dong-dau@1.5:0.6"
+      ],
+      "lyDo": "Bản đồ thể hiện cuộc khởi nghĩa lan tỏa khắp Cửu Chân ra Giao Chỉ"
+    },
+    {
+      "id": "k211",
+      "canh": "c5-ha-thanh-tu-pho",
+      "cue": 2,
+      "tu": 18.5,
+      "den": 28.5,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trieuQuocDat",
+          "viec": "hào trưởng qua đời"
+        },
+        {
+          "id": "baTrieu",
+          "viec": "nghĩa quân tôn làm chủ tướng"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "trieuQuocDat",
+            "name": "Triệu Quốc Đạt",
+            "role": "Hào trưởng Cửu Chân",
+            "appearAt": 0.5
+          },
+          {
+            "slot": 1,
+            "who": "baTrieu",
+            "name": "Bà Triệu",
+            "role": "Tôn làm chủ tướng",
+            "appearAt": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.5"
+      ],
+      "lyDo": "Thẻ đôi thể hiện bước ngoặt Bà Triệu được suy tôn làm chủ tướng"
+    },
+    {
+      "id": "k212",
+      "canh": "c5-ha-thanh-tu-pho",
+      "cue": 3,
+      "tu": 28.5,
+      "den": 40.000,
+      "mau": "tu-dung",
+      "co": "toan",
+      "diaDiem": "saTruongQuyetChien",
+      "may": "lia-trai",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "chỉ huy đánh phá thành ấp"
+        },
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa quân phá tan đồn giặc"
+        }
+      ],
+      "sfx": [
+        "ho-xung-tran@1.0:0.8",
+        "trong-tran-1@2.0:0.7"
+      ],
+      "lyDo": "Đại cảnh chiến trận công phá hạ thành Tư Phố cổng gỗ bốc cháy sụp đổ, mưa tên, nghĩa quân tràn lên phá đồn giặc"
+    }
+  ]
+}

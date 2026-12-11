@@ -1,0 +1,419 @@
+{
+  "chuong": "voi-chien",
+  "khung": [
+    {
+      "id": "k301",
+      "canh": "c6-can-cu-bo-dien",
+      "cue": 0,
+      "tu": 0,
+      "den": 9.0,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "canCuBoDien",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "nghiaQuan",
+          "viec": "xây dựng căn cứ Bồ Điền"
+        }
+      ],
+      "props": {
+        "place": "bo-dien",
+        "time": "ngay",
+        "name": "Căn cứ Bồ Điền",
+        "sub": "Hệ thống 7 đồn lũy",
+        "nameAt": 1.0,
+        "walkers": [
+          {
+            "who": "nghiaQuan",
+            "from": "trai",
+            "at": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.5"
+      ],
+      "lyDo": "Toàn cảnh căn cứ Bồ Điền bên dòng sông Lèn được xây dựng kiên cố"
+    },
+    {
+      "id": "k302",
+      "canh": "c6-can-cu-bo-dien",
+      "cue": 1,
+      "tu": 9.0,
+      "den": 18.5,
+      "mau": "Crowd",
+      "co": "trung",
+      "diaDiem": "canCuBoDien",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "chỉ huy xây dựng hệ thống đồn lũy"
+        },
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa quân đồng lòng đắp lũy"
+        }
+      ],
+      "props": {
+        "people": [
+          "nghiaQuan",
+          "nghiaQuan"
+        ],
+        "place": "bo-dien",
+        "time": "ngay",
+        "leader": {
+          "who": "baTrieu",
+          "name": "Bà Triệu",
+          "role": "Chỉ huy xây đồn lũy",
+          "face": "Serious",
+          "raiseAt": 1.0
+        }
+      },
+      "sfx": [
+        "go-coc-1@1.5:0.6"
+      ],
+      "lyDo": "Bà Triệu cùng các nghĩa sĩ chỉ huy xây dựng căn cứ 7 đồn lũy"
+    },
+    {
+      "id": "k303",
+      "canh": "c6-can-cu-bo-dien",
+      "cue": 2,
+      "tu": 18.5,
+      "den": 28.0,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "khongGianTuLieu",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "Lệ Hải Bà Vương"
+        },
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa quân giữ lũy"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "baTrieu",
+            "name": "Bà Triệu",
+            "role": "Lệ Hải Bà Vương",
+            "appearAt": 0.5
+          },
+          {
+            "slot": 1,
+            "who": "nghiaQuan",
+            "name": "Nghĩa quân Cửu Chân",
+            "role": "7 đồn lũy Bồ Điền",
+            "appearAt": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "trong-tran-1@1.0:0.7"
+      ],
+      "lyDo": "Thẻ đôi thể hiện danh hiệu Lệ Hải Bà Vương và hệ thống 7 đồn lũy"
+    },
+    {
+      "id": "k304",
+      "canh": "c6-can-cu-bo-dien",
+      "cue": 3,
+      "tu": 28.0,
+      "den": 37.233,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "canCuBoDien",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "pháo đài thép bất khả xâm phạm"
+        }
+      ],
+      "props": {
+        "who": "baTrieu",
+        "name": "Bà Triệu",
+        "role": "Pháo đài thép",
+        "face": "Driven",
+        "nameAt": 0.5
+      },
+      "sfx": [
+        "reo-ho@1.0:0.6"
+      ],
+      "lyDo": "Cận cảnh Bà Triệu khẳng định căn cứ Bồ Điền là pháo đài thép"
+    },
+    {
+      "id": "k305",
+      "canh": "c7-nu-tuong-cuoi-voi",
+      "cue": 0,
+      "tu": 0,
+      "den": 9.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "saTruongQuyetChien",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa quân xuất kích"
+        }
+      ],
+      "props": {
+        "place": "sa-truong-cuu-chan",
+        "time": "chieu",
+        "name": "Sa trường Bồ Điền",
+        "sub": "Nghĩa quân xuất kích",
+        "nameAt": 1.0,
+        "walkers": [
+          {
+            "who": "nghiaQuan",
+            "from": "phai",
+            "at": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.5"
+      ],
+      "lyDo": "Toàn cảnh sa trường Bồ Điền nơi nghĩa quân mở cuộc tiến công táo bạo"
+    },
+    {
+      "id": "k306",
+      "canh": "c7-nu-tuong-cuoi-voi",
+      "cue": 1,
+      "tu": 9.5,
+      "den": 19.0,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "saTruongQuyetChien",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "nữ tướng mặc áo giáp vàng cưỡi voi trắng xuất trận"
+        }
+      ],
+      "props": {
+        "who": "baTrieu",
+        "name": "Bà Triệu",
+        "role": "Áo giáp vàng cưỡi voi",
+        "face": "Driven",
+        "raiseAt": 1.0,
+        "nameAt": 0.5
+      },
+      "sfx": [
+        "tu-va@0.5:0.8",
+        "kiem-rut@1.5:0.7"
+      ],
+      "lyDo": "Khoảnh khắc đắt giá cận cảnh Bà Triệu áo giáp vàng cưỡi voi xuất trận"
+    },
+    {
+      "id": "k307",
+      "canh": "c7-nu-tuong-cuoi-voi",
+      "cue": 2,
+      "tu": 19.0,
+      "den": 30.5,
+      "mau": "Artifact",
+      "co": "dacTa",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "object": "voi-chien-mot-nga",
+        "title": "Voi trắng một ngà",
+        "sub": "Chiến tượng uy dũng"
+      },
+      "sfx": [
+        "tu-va@1.0:0.8"
+      ],
+      "lyDo": "Đặc tả voi trắng một ngà dũng mãnh hộ giá Bà Triệu xông trận"
+    },
+    {
+      "id": "k308",
+      "canh": "c7-nu-tuong-cuoi-voi",
+      "cue": 3,
+      "tu": 30.5,
+      "den": 42.267,
+      "mau": "tu-dung",
+      "co": "toan",
+      "diaDiem": "saTruongQuyetChien",
+      "may": "lia-trai",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "chỉ huy phá tan chiến lũy"
+        },
+        {
+          "id": "linhNgo",
+          "viec": "quân giặc tháo chạy tán loạn"
+        }
+      ],
+      "sfx": [
+        "ho-xung-tran@1.0:0.8",
+        "go-vo-1@2.5:0.7"
+      ],
+      "lyDo": "Đại cảnh voi chiến khổng lồ húc đổ chiến lũy đồn trại, giẫm nát phòng tuyến giặc Ngô tháo chạy"
+    },
+    {
+      "id": "k309",
+      "canh": "c8-giac-ngo-kinh-hai",
+      "cue": 0,
+      "tu": 0,
+      "den": 9.5,
+      "mau": "Crowd",
+      "co": "trung",
+      "diaDiem": "canCuBoDien",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "nhân dân muôn nơi tôn xưng Vua Bà"
+        },
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa quân hoan ca thắng trận"
+        }
+      ],
+      "props": {
+        "people": [
+          "nghiaQuan",
+          "nghiaQuan"
+        ],
+        "place": "bo-dien",
+        "time": "ngay",
+        "leader": {
+          "who": "baTrieu",
+          "name": "Bà Triệu",
+          "role": "Lệ Hải Bà Vương",
+          "face": "Serious",
+          "raiseAt": 1.0
+        }
+      },
+      "sfx": [
+        "reo-ho@1.0:0.7"
+      ],
+      "lyDo": "Nhân dân muôn nơi nô nức tôn xưng bà là Nhụy Kiều tướng quân Lệ Hải Bà Vương"
+    },
+    {
+      "id": "k310",
+      "canh": "c8-giac-ngo-kinh-hai",
+      "cue": 1,
+      "tu": 9.5,
+      "den": 19.0,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "doanhTraiDongNgo",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "linhNgo",
+          "viec": "quân giặc khiếp hãi Vua Bà"
+        }
+      ],
+      "props": {
+        "who": "linhNgo",
+        "name": "Quân Đông Ngô",
+        "role": "Kinh hãi trước Vua Bà",
+        "face": "Fear",
+        "nameAt": 0.5
+      },
+      "thoai": [
+        {
+          "tu": 0.5,
+          "den": 8.5,
+          "ai": "linhNgo",
+          "kieu": "shout",
+          "ben": "giua",
+          "text": "Hoành qua đương hổ dị, đối diện Bà Vương nan!"
+        }
+      ],
+      "sfx": [
+        "rec-men-panic-1@1.0:0.7"
+      ],
+      "lyDo": "Cận cảnh quân giặc thốt lên câu ca kinh hãi trước uy danh Vua Bà"
+    },
+    {
+      "id": "k311",
+      "canh": "c8-giac-ngo-kinh-hai",
+      "cue": 2,
+      "tu": 19.0,
+      "den": 28.0,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "uy danh lẫy lừng"
+        },
+        {
+          "id": "lucDan",
+          "viec": "quan đô hộ khiếp đảm"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "baTrieu",
+            "name": "Bà Triệu",
+            "role": "Lệ Hải Bà Vương",
+            "appearAt": 0.5
+          },
+          {
+            "slot": 1,
+            "who": "lucDan",
+            "name": "Lục Dận",
+            "role": "Kinh hoàng khiếp đảm",
+            "appearAt": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "dong-dau@1.0:0.6"
+      ],
+      "lyDo": "Thẻ đôi đối chiếu uy danh Bà Triệu và sự khiếp hãi của giặc Ngô"
+    },
+    {
+      "id": "k312",
+      "canh": "c8-giac-ngo-kinh-hai",
+      "cue": 3,
+      "tu": 28.0,
+      "den": 36.933,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "doanhTraiDongNgo",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "linhNgo",
+          "viec": "quân giặc hoang mang"
+        }
+      ],
+      "props": {
+        "place": "doanh-trai-dong-ngo",
+        "time": "dem",
+        "name": "Doanh trại Đông Ngô",
+        "sub": "Chính quyền lung lay",
+        "nameAt": 1.0,
+        "walkers": [
+          {
+            "who": "linhNgo",
+            "from": "phai",
+            "at": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "gio@1.0:0.5"
+      ],
+      "lyDo": "Toàn cảnh doanh trại Đông Ngô hoang tàn chính quyền đô hộ hoàn toàn tê liệt"
+    }
+  ]
+}

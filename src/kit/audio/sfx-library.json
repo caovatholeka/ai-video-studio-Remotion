@@ -1,0 +1,1249 @@
+{
+ "am-u": {
+  "file": "sfx/gen/am-u.mp3",
+  "duration": 15,
+  "loop": true,
+  "label": "Âm u ám rùng rợn (vòng lặp 15s)",
+  "tags": [
+   "kinh-di",
+   "moi-truong"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "cheo-thuyen": {
+  "file": "sfx/gen/cheo-thuyen.mp3",
+  "duration": 8.8,
+  "loop": true,
+  "label": "Mái chèo khua nước (vòng lặp 8.8s)",
+  "tags": [
+   "nuoc",
+   "chien-thuyen"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "dam-trung-1": {
+  "file": "sfx/gen/dam-trung-1.mp3",
+  "duration": 0.5,
+  "loop": false,
+  "label": "Đánh trúng / va chạm người",
+  "tags": [
+   "giao-tranh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "dam-trung-2": {
+  "file": "sfx/gen/dam-trung-2.mp3",
+  "duration": 0.5,
+  "loop": false,
+  "label": "Đánh trúng / va chạm người",
+  "tags": [
+   "giao-tranh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "dam-trung-3": {
+  "file": "sfx/gen/dam-trung-3.mp3",
+  "duration": 0.5,
+  "loop": false,
+  "label": "Đánh trúng / va chạm người",
+  "tags": [
+   "giao-tranh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "dong-dau": {
+  "file": "sfx/gen/dong-dau.mp3",
+  "duration": 0.9,
+  "loop": false,
+  "label": "Đóng dấu / chữ đập xuống",
+  "tags": [
+   "giao-dien",
+   "tieu-de"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "gio": {
+  "file": "sfx/gen/gio.mp3",
+  "duration": 12,
+  "loop": true,
+  "label": "Gió (vòng lặp 12s)",
+  "tags": [
+   "moi-truong"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "go-coc-1": {
+  "file": "sfx/gen/go-coc-1.mp3",
+  "duration": 0.8,
+  "loop": false,
+  "label": "Đóng cọc / cọc cắm xuống bùn",
+  "tags": [
+   "xay-dung",
+   "chien-thuyen"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "go-coc-2": {
+  "file": "sfx/gen/go-coc-2.mp3",
+  "duration": 0.8,
+  "loop": false,
+  "label": "Đóng cọc / cọc cắm xuống bùn",
+  "tags": [
+   "xay-dung",
+   "chien-thuyen"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "go-coc-3": {
+  "file": "sfx/gen/go-coc-3.mp3",
+  "duration": 0.8,
+  "loop": false,
+  "label": "Đóng cọc / cọc cắm xuống bùn",
+  "tags": [
+   "xay-dung",
+   "chien-thuyen"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "go-vo-1": {
+  "file": "sfx/gen/go-vo-1.mp3",
+  "duration": 2.4,
+  "loop": false,
+  "label": "Gỗ vỡ / thuyền đâm cọc",
+  "tags": [
+   "chien-thuyen",
+   "pha-huy"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "go-vo-2": {
+  "file": "sfx/gen/go-vo-2.mp3",
+  "duration": 2.4,
+  "loop": false,
+  "label": "Gỗ vỡ / thuyền đâm cọc",
+  "tags": [
+   "chien-thuyen",
+   "pha-huy"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "go-vo-3": {
+  "file": "sfx/gen/go-vo-3.mp3",
+  "duration": 2.4,
+  "loop": false,
+  "label": "Gỗ vỡ / thuyền đâm cọc",
+  "tags": [
+   "chien-thuyen",
+   "pha-huy"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "ho-xung-tran": {
+  "file": "sfx/gen/ho-xung-tran.mp3",
+  "duration": 4.2,
+  "loop": false,
+  "label": "Hô xung trận — đám đông (tổng hợp)",
+  "tags": [
+   "chien-tranh",
+   "dam-dong"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "ken-ket-go": {
+  "file": "sfx/gen/ken-ket-go.mp3",
+  "duration": 2.2,
+  "loop": false,
+  "label": "Gỗ thuyền kẽo kẹt",
+  "tags": [
+   "chien-thuyen"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "kiem-cham-1": {
+  "file": "sfx/gen/kiem-cham-1.mp3",
+  "duration": 1.6,
+  "loop": false,
+  "label": "Kiếm chạm kiếm (keng)",
+  "tags": [
+   "vu-khi",
+   "giao-tranh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "kiem-cham-2": {
+  "file": "sfx/gen/kiem-cham-2.mp3",
+  "duration": 1.6,
+  "loop": false,
+  "label": "Kiếm chạm kiếm (keng)",
+  "tags": [
+   "vu-khi",
+   "giao-tranh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "kiem-cham-3": {
+  "file": "sfx/gen/kiem-cham-3.mp3",
+  "duration": 1.6,
+  "loop": false,
+  "label": "Kiếm chạm kiếm (keng)",
+  "tags": [
+   "vu-khi",
+   "giao-tranh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "kiem-cham-4": {
+  "file": "sfx/gen/kiem-cham-4.mp3",
+  "duration": 1.6,
+  "loop": false,
+  "label": "Kiếm chạm kiếm (keng)",
+  "tags": [
+   "vu-khi",
+   "giao-tranh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "kiem-rut": {
+  "file": "sfx/gen/kiem-rut.mp3",
+  "duration": 1.3,
+  "loop": false,
+  "label": "Rút kiếm khỏi vỏ",
+  "tags": [
+   "vu-khi"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "kiem-vung-1": {
+  "file": "sfx/gen/kiem-vung-1.mp3",
+  "duration": 0.68,
+  "loop": false,
+  "label": "Vung kiếm (vút)",
+  "tags": [
+   "vu-khi",
+   "giao-tranh",
+   "chuyen-canh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "kiem-vung-2": {
+  "file": "sfx/gen/kiem-vung-2.mp3",
+  "duration": 0.72,
+  "loop": false,
+  "label": "Vung kiếm (vút)",
+  "tags": [
+   "vu-khi",
+   "giao-tranh",
+   "chuyen-canh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "kiem-vung-3": {
+  "file": "sfx/gen/kiem-vung-3.mp3",
+  "duration": 0.58,
+  "loop": false,
+  "label": "Vung kiếm (vút)",
+  "tags": [
+   "vu-khi",
+   "giao-tranh",
+   "chuyen-canh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "lua-chay": {
+  "file": "sfx/gen/lua-chay.mp3",
+  "duration": 10,
+  "loop": true,
+  "label": "Lửa cháy lách tách (vòng lặp 10s)",
+  "tags": [
+   "moi-truong",
+   "lua",
+   "pha-huy"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "mua": {
+  "file": "sfx/gen/mua.mp3",
+  "duration": 10,
+  "loop": true,
+  "label": "Mưa (vòng lặp 10s)",
+  "tags": [
+   "moi-truong",
+   "thoi-tiet"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "no": {
+  "file": "sfx/gen/no.mp3",
+  "duration": 3,
+  "loop": false,
+  "label": "Nổ lớn",
+  "tags": [
+   "pha-huy",
+   "hanh-dong"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "pop": {
+  "file": "sfx/gen/pop.mp3",
+  "duration": 0.25,
+  "loop": false,
+  "label": "Bật ra (bong bóng thoại, nhãn)",
+  "tags": [
+   "giao-dien"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "rec-army-viking-parade": {
+  "file": "sfx/rec/rec-army-viking-parade.mp3",
+  "duration": 61.33,
+  "loop": false,
+  "label": "Jorvik Viking Festival March - York, UK, Feb 2025 — Real Jorvik Viking Festival parade (York 2025): shouting, singing, drums, horns, some wind noise. Phone recording outdoors in a modern city - may contain modern crowd/English; check before use.",
+  "tags": [
+   "army ambience",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/loup_sakurafu/sounds/789928/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-arrow-loose-flyby": {
+  "file": "sfx/rec/rec-arrow-loose-flyby.mp3",
+  "duration": 0.64,
+  "loop": false,
+  "label": "Arrow Loose and Flyby — Real longbow arrow release + arrow flying past the mic (Zoom F4 + NTG-3). Very short, clean.",
+  "tags": [
+   "arrows",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/saturdaysoundguy/sounds/394180/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-arrow-wood-impact-1": {
+  "file": "sfx/rec/rec-arrow-wood-impact-1.mp3",
+  "duration": 1.55,
+  "loop": false,
+  "label": "ARROW_WOOD_IMPACT_SINGLE_ARCHERY_01.wav — Real arrow shot from a 40 lb English longbow into a wooden shed (Rode shotgun + Zoom H4N, denoised). Clean, modern.",
+  "tags": [
+   "arrows",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/JoeDinesSound/sounds/534956/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-male-yell-1": {
+  "file": "sfx/rec/rec-male-yell-1.mp3",
+  "duration": 9.95,
+  "loop": false,
+  "label": "Male Yelling out a War Cry 3 - WITHOUT reverb.wav — Single male warrior aggressively yelling a battle cry, dry (no reverb). Voice-acted, clean.",
+  "tags": [
+   "single male yell",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/WelvynZPorterSamples/sounds/621340/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-male-yell-2": {
+  "file": "sfx/rec/rec-male-yell-2.mp3",
+  "duration": 7.72,
+  "loop": false,
+  "label": "Male Yelling out a War Cry 7 - WITHOUT reverb.wav — Single male warrior battle-cry yell #7, dry (no reverb). Voice-acted, clean.",
+  "tags": [
+   "single male yell",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/WelvynZPorterSamples/sounds/621337/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-male-yell-3-kingly": {
+  "file": "sfx/rec/rec-male-yell-3-kingly.mp3",
+  "duration": 5.94,
+  "loop": false,
+  "label": "Kingly Yell - NO reverb.wav — Single male warrior 'kingly' aggressive yell, dry. Clean.",
+  "tags": [
+   "single male yell",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/WelvynZPorterSamples/sounds/623449/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-male-yell-4-ha-kiai": {
+  "file": "sfx/rec/rec-male-yell-4-ha-kiai.mp3",
+  "duration": 2.38,
+  "loop": false,
+  "label": "\"HA!\" - NO reverb.wav — Short sharp male 'HA!' shout, dry - closest thing to a kiai found. Clean.",
+  "tags": [
+   "single male yell",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/WelvynZPorterSamples/sounds/623441/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-male-yell-5-hiyaa-kiai": {
+  "file": "sfx/rec/rec-male-yell-5-hiyaa-kiai.mp3",
+  "duration": 47.16,
+  "loop": false,
+  "label": "Ninja Vocalizations, Several Types.wav — Male 'HI-YAA!' martial-arts/ninja shouts plus other vocalizations (pain, cries) in one file; recorded in a bathroom (small-room reverb). Cut out the kiai you need. A bit hammy.",
+  "tags": [
+   "single male yell",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/WannyManny/sounds/632075/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-men-panic-1": {
+  "file": "sfx/rec/rec-men-panic-1.mp3",
+  "duration": 31.97,
+  "loop": false,
+  "label": "human male scream small crowd panic fear.mp3 — Small crowd of MALE voices screaming in panic/fear. Best match for 'men in panic'.",
+  "tags": [
+   "men in panic",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/JohnsonBrandEditing/sounds/173945/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-men-panic-2": {
+  "file": "sfx/rec/rec-men-panic-2.mp3",
+  "duration": 38.96,
+  "loop": false,
+  "label": "Crowd in panic — Medium crowd yelling and screaming in panic (MIXED male+female, students at a sound-design workshop). Female screams audible.",
+  "tags": [
+   "men in panic",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/IENBA/sounds/491405/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-sword-battle-vikings": {
+  "file": "sfx/rec/rec-sword-battle-vikings.mp3",
+  "duration": 207.79,
+  "loop": false,
+  "label": "Vikings in battle (swords crossing, shields bashing, men yelling) — Real Viking re-enactors' weekly practice in Denmark: swords crossing, shields bashing, men yelling. ~3.5 min. Great authentic melee bed; may include some talking/instructions between bouts.",
+  "tags": [
+   "sword clash",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/DeadVDI/sounds/376646/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-sword-clash-1": {
+  "file": "sfx/rec/rec-sword-clash-1.mp3",
+  "duration": 14.04,
+  "loop": false,
+  "label": "Swords Hitting Each Other: 2 Swords clashing, fighting one another, hitting each other. Recorded with ZoomH6, with rifle microphone, EQ was used to reduce background noise. — Two real swords clashing/clanging in a fight (Zoom H6 + shotgun mic, EQ noise reduction). Clean.",
+  "tags": [
+   "sword clash",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/RileyB711/sounds/708196/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-sword-clash-2-blade-grind": {
+  "file": "sfx/rec/rec-sword-clash-2-blade-grind.mp3",
+  "duration": 11.22,
+  "loop": false,
+  "label": "WEAPSwrd_Sword Blades Grinding_HvD_OwSFX — Real blades of a (cheap) katana and wakizashi dragged/ground along each other - steel on steel scrape, tense standoff. Zoom H6. Clean.",
+  "tags": [
+   "sword clash",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/Hano_van_Dalen/sounds/767323/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-sword-unsheathe-1-katana": {
+  "file": "sfx/rec/rec-sword-unsheathe-1-katana.mp3",
+  "duration": 6,
+  "loop": false,
+  "label": "Katana unsheathing.wav — Real katana being unsheathed (Zoom H6). Clean.",
+  "tags": [
+   "sword unsheathe",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/Scottrex05/sounds/593484/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-sword-unsheathe-2": {
+  "file": "sfx/rec/rec-sword-unsheathe-2.mp3",
+  "duration": 2,
+  "loop": false,
+  "label": "Sword Drawing 1.wav — Sword drawing (medium length), recorded on a construction site; noise-reduced, EQ, compressed.",
+  "tags": [
+   "sword unsheathe",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/paulfabb/sounds/577619/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-sword-unsheathe-3": {
+  "file": "sfx/rec/rec-sword-unsheathe-3.mp3",
+  "duration": 1.83,
+  "loop": false,
+  "label": "Sword drawing — Medium blade (one-arm sword / big knife) taken out of its sheath. Foley-clean.",
+  "tags": [
+   "sword unsheathe",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/xkeril/sounds/666581/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-victory-cheer-1": {
+  "file": "sfx/rec/rec-victory-cheer-1.mp3",
+  "duration": 24.58,
+  "loop": false,
+  "label": "small crowd cheering — ~20 people cheering wildly (recorded for an amateur show; uploader suggests it for battle scenes). Small hall interior, some shouts and clapping. Mixed adults.",
+  "tags": [
+   "victory cheer",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/HowardV/sounds/264377/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-victory-cheer-2-viking-skal": {
+  "file": "sfx/rec/rec-victory-cheer-2-viking-skal.mp3",
+  "duration": 115.94,
+  "loop": false,
+  "label": "skal cheers vikings banquet — Viking/medieval banquet crowd shouting 'Skal!' toasts and cheering (reenactment-style event, Zoom H6). Long (~2 min) - cut the best cheers. May contain some talking.",
+  "tags": [
+   "victory cheer",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/Artiom_Constantinov/sounds/856541/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-victory-cheer-3": {
+  "file": "sfx/rec/rec-victory-cheer-3.mp3",
+  "duration": 14.74,
+  "loop": false,
+  "label": "CRWDCheer_Cheering, Whistling, No Clapping_ShaneVincent_GSC24_MSDEC-MKH435-Spirit.wav — Large crowd cheering, hollering and whistling, NO applause. Mixed male+female voices. Clean studio-ish recording; whistles read a bit modern/sports.",
+  "tags": [
+   "victory cheer",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/ShangusBurger/sounds/764164/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-cry-1": {
+  "file": "sfx/rec/rec-war-cry-1.mp3",
+  "duration": 10.74,
+  "loop": false,
+  "label": "CRWDBatl_Battle Charge, No Words_ShaneVincent_GSC24_MSDEC-MKH435-Spirit.wav — BEST charge yell. Medium crowd (~30 voice actors, MIXED male+female) yelling wordlessly as if charging into battle. Studio-quality MS stereo, some conference-room reverb. No music.",
+  "tags": [
+   "war cry",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/ShangusBurger/sounds/764155/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-cry-2": {
+  "file": "sfx/rec/rec-war-cry-2.mp3",
+  "duration": 2.68,
+  "loop": false,
+  "label": "Middle Ages War Cry 3.wav — Real outdoor army war cry recorded at a Battle of Hastings re-enactment (MS stereo). Very short (~2.7 s), authentic ancient/medieval feel; loop or layer.",
+  "tags": [
+   "war cry",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/joelcarrsound/sounds/521831/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-cry-3": {
+  "file": "sfx/rec/rec-war-cry-3.mp3",
+  "duration": 1.92,
+  "loop": false,
+  "label": "Middle Ages War Cry.wav — Battle of Hastings re-enactment war cry, short (~1.9 s). Authentic outdoor crowd of men.",
+  "tags": [
+   "war cry",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/joelcarrsound/sounds/521830/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-cry-4": {
+  "file": "sfx/rec/rec-war-cry-4.mp3",
+  "duration": 1.06,
+  "loop": false,
+  "label": "Middle Ages War Cry 2.wav — Battle of Hastings re-enactment war cry, very short (~1.1 s) burst. Good layer for start of charge.",
+  "tags": [
+   "war cry",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/joelcarrsound/sounds/521832/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-cry-5": {
+  "file": "sfx/rec/rec-war-cry-5.mp3",
+  "duration": 15.87,
+  "loop": false,
+  "label": "CRWDBatl_Crowd Commotion, Battle, Riot_ShaneVincent_GSC24_MSDEC-MKH435-Spirit.wav — Medium crowd yelling in commotion/confusion (riot or battle). Mixed male+female voices. Good for melee/clash moment rather than the initial charge.",
+  "tags": [
+   "war cry",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/ShangusBurger/sounds/764156/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-cry-6": {
+  "file": "sfx/rec/rec-war-cry-6.mp3",
+  "duration": 15.74,
+  "loop": false,
+  "label": "Rowdy Group Hype Yell 1 - WITH reverb.wav — Group of 'Viking warriors' yelling/hyping before battle, with reverb. Voice-acted for an audio drama; tags mention speech, so may contain shouted words - check before use.",
+  "tags": [
+   "war cry",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/WelvynZPorterSamples/sounds/621374/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-drums-1-taiko": {
+  "file": "sfx/rec/rec-war-drums-1-taiko.mp3",
+  "duration": 123.88,
+  "loop": false,
+  "label": "Taiko drummers short performance.wav — REAL taiko drummers short live performance (~2 min), original Zoom H2 with high-frequency boost. Likely audience noise/applause at edges.",
+  "tags": [
+   "war drums",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/kyles/sounds/629930/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-drums-3-bendir-frame": {
+  "file": "sfx/rec/rec-war-drums-3-bendir-frame.mp3",
+  "duration": 86.19,
+  "loop": false,
+  "label": "BASS BENDIR — Real Turkish bendir (large frame drum) bass loops/grooves (~1.5 min). Rhythmic playing - may read as 'music'.",
+  "tags": [
+   "war drums",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/hadescolossus/sounds/696751/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-drums-4-frame-hit": {
+  "file": "sfx/rec/rec-war-drums-4-frame-hit.mp3",
+  "duration": 2.91,
+  "loop": false,
+  "label": "Frame drum_oneshot_RAW_13.wav — Real frame drum single deep hit (Rode NT5 + Zoom H5). Uploader notes some samples are a little noisy.",
+  "tags": [
+   "war drums",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/cabled_mess/sounds/345636/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-horn-1-conch-horagai": {
+  "file": "sfx/rec/rec-war-horn-1-conch-horagai.mp3",
+  "duration": 53.79,
+  "loop": false,
+  "label": "Snailhorn.wav — REAL conch / snail-horn (horagai/jinkai type) blown, field recording (Tascam HD-P2 + Beyerdynamic MCE82). Perfect for Japanese/Asian battle signal.",
+  "tags": [
+   "war horn",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/Ohrwurm/sounds/64830/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-horn-2-viking": {
+  "file": "sfx/rec/rec-war-horn-2-viking.mp3",
+  "duration": 12.55,
+  "loop": false,
+  "label": "Viking Horn in D.wav — Real Viking-style horn blown, plays a D. Uploader asks (not required by CC0) for credit or a note where used.",
+  "tags": [
+   "war horn",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/roemergruft/sounds/704440/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-horn-3-medieval": {
+  "file": "sfx/rec/rec-war-horn-3-medieval.mp3",
+  "duration": 53.98,
+  "loop": false,
+  "label": "medieval viking horn — Real medieval/Viking horn blown (Sennheiser MKE 600 + Zoom H6), ~54 s of several blasts.",
+  "tags": [
+   "war horn",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/Artiom_Constantinov/sounds/856540/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-war-horn-4-shofar": {
+  "file": "sfx/rec/rec-war-horn-4-shofar.mp3",
+  "duration": 51,
+  "loop": false,
+  "label": "Small Shofar — Real 18-inch ram's-horn shofar, three long blasts from a few feet away, unprocessed (Zoom H4n + Earthworks SR69).",
+  "tags": [
+   "war horn",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/Sauron974/sounds/223368/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-water-splash-1": {
+  "file": "sfx/rec/rec-water-splash-1.mp3",
+  "duration": 2.17,
+  "loop": false,
+  "label": "Big Water Splash — Large water splash made by mixing 4 CC0 real splash recordings (wormer2 x2, roboroo, qubodup). Short, punchy.",
+  "tags": [
+   "large water splash",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/qubodup/sounds/442773/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-water-splash-2-rock": {
+  "file": "sfx/rec/rec-water-splash-2-rock.mp3",
+  "duration": 3.26,
+  "loop": false,
+  "label": "Rock Splash — Real 3-5 kg rock thrown into a small creek: splash, spatter, sloshing (Zoom H4n Pro).",
+  "tags": [
+   "large water splash",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/Fission9/sounds/583348/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-water-splash-3-cannonball": {
+  "file": "sfx/rec/rec-water-splash-3-cannonball.mp3",
+  "duration": 26.05,
+  "loop": false,
+  "label": "Cannonball off dock, splashing, swimming.wav — Real person cannonball-jumping off a wooden dock into water, then swimming (~26 s). Splash is at the start; trim the swimming. Check for voices.",
+  "tags": [
+   "large water splash",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/SpliceSound/sounds/260131/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-wood-break-stress": {
+  "file": "sfx/rec/rec-wood-break-stress.mp3",
+  "duration": 105.02,
+  "loop": false,
+  "label": "Wood-break-stress.wav — Real wood under stress creaking then breaking (Zoom H5 + Sennheiser MK600, ~1:45). Good for hull/mast giving way.",
+  "tags": [
+   "wood",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/audioninja001/sounds/467014/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-wood-crash-2": {
+  "file": "sfx/rec/rec-wood-crash-2.mp3",
+  "duration": 17.43,
+  "loop": false,
+  "label": "Wooden Planks Dropping on Concrete, Breaking Wood — Real wooden planks tossed/dropped on concrete, some breaking wood (NTG-3). Clean; concrete surface is slightly 'modern' sounding.",
+  "tags": [
+   "wood",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/TheLittleCrow/sounds/589866/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-wood-ship-creak-2": {
+  "file": "sfx/rec/rec-wood-ship-creak-2.mp3",
+  "duration": 60.42,
+  "loop": false,
+  "label": "Wood Creaking.wav — Real wood creaking (~1 min), uploader says useful for ships or ghostly effects. Clean, no water.",
+  "tags": [
+   "wood",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/laft2k/sounds/397620/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "rec-wood-ship-creak-3-waves": {
+  "file": "sfx/rec/rec-wood-ship-creak-3-waves.mp3",
+  "duration": 155.01,
+  "loop": false,
+  "label": "LargeWoodenShip.mp3 — Large creaking wooden ship at sea: real creaks recorded in the uploader's wooden house layered with real sea waves (very popular, rating 4.9). Original is 10 min / 14.6 MB, so only the FIRST 155 s were downloaded (HTTP range) and losslessly trimmed (ffmpeg -c copy) to stay under 5 MB. Has waves underneath.",
+  "tags": [
+   "wood",
+   "ghi-am-that"
+  ],
+  "source": "https://freesound.org/people/PimFeijen/sounds/195193/",
+  "license": "CC0 1.0",
+  "credit": null
+ },
+ "reo-ho": {
+  "file": "sfx/gen/reo-ho.mp3",
+  "duration": 5,
+  "loop": false,
+  "label": "Reo hò chiến thắng — đám đông (tổng hợp)",
+  "tags": [
+   "chien-tranh",
+   "dam-dong",
+   "chien-thang"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "sam-set": {
+  "file": "sfx/gen/sam-set.mp3",
+  "duration": 6,
+  "loop": false,
+  "label": "Sấm sét",
+  "tags": [
+   "thoi-tiet",
+   "kinh-di"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "sfx-amb-01": {
+  "file": "sfx/gen/sfx-amb-01.mp3",
+  "duration": 12,
+  "loop": true,
+  "label": "Âm nền khoang thiết bị tàu vũ trụ (vòng lặp 12s, nội bộ)",
+  "tags": [
+   "khoa-hoc",
+   "tau-vu-tru",
+   "moi-truong"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "sfx-hull-01": {
+  "file": "sfx/gen/sfx-hull-01.mp3",
+  "duration": 2.2,
+  "loop": false,
+  "label": "Tiếng giãn nở nhiệt rất trầm trong khung tàu (nội bộ)",
+  "tags": [
+   "khoa-hoc",
+   "tau-vu-tru"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "sfx-instr-01": {
+  "file": "sfx/gen/sfx-instr-01.mp3",
+  "duration": 1.4,
+  "loop": false,
+  "label": "Tín hiệu thiết bị tàu: khoá nét ống kính (nội bộ)",
+  "tags": [
+   "khoa-hoc",
+   "tau-vu-tru",
+   "giao-dien"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "sfx-soni-01": {
+  "file": "sfx/gen/sfx-soni-01.mp3",
+  "duration": 2.2,
+  "loop": false,
+  "label": "Âm thanh hoá dữ liệu sóng hấp dẫn GW150914 (chirp 35->150+ Hz)",
+  "tags": [
+   "khoa-hoc",
+   "sonification"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "sfx-swell-01": {
+  "file": "sfx/gen/sfx-swell-01.mp3",
+  "duration": 3.2,
+  "loop": false,
+  "label": "Âm trầm dâng cao trào (phi thực tế, thiết kế điện ảnh)",
+  "tags": [
+   "khoa-hoc",
+   "cao-trao",
+   "giao-dien"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "song-bien": {
+  "file": "sfx/gen/song-bien.mp3",
+  "duration": 15,
+  "loop": true,
+  "label": "Sóng biển (vòng lặp 15s)",
+  "tags": [
+   "moi-truong",
+   "nuoc"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "song-nuoc": {
+  "file": "sfx/gen/song-nuoc.mp3",
+  "duration": 12,
+  "loop": true,
+  "label": "Sông nước vỗ (vòng lặp 12s)",
+  "tags": [
+   "moi-truong",
+   "nuoc"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "ten-bay": {
+  "file": "sfx/gen/ten-bay.mp3",
+  "duration": 0.7,
+  "loop": false,
+  "label": "Tên bay vút qua",
+  "tags": [
+   "vu-khi",
+   "giao-tranh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "ten-ghim": {
+  "file": "sfx/gen/ten-ghim.mp3",
+  "duration": 0.7,
+  "loop": false,
+  "label": "Tên cắm vào gỗ (phập)",
+  "tags": [
+   "vu-khi",
+   "giao-tranh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "toe-nuoc": {
+  "file": "sfx/gen/toe-nuoc.mp3",
+  "duration": 1.2,
+  "loop": false,
+  "label": "Té nước nhỏ",
+  "tags": [
+   "nuoc"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "toe-nuoc-lon": {
+  "file": "sfx/gen/toe-nuoc-lon.mp3",
+  "duration": 2.2,
+  "loop": false,
+  "label": "Té nước lớn (vật rơi/đâm xuống nước)",
+  "tags": [
+   "nuoc"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "trong-tran-1": {
+  "file": "sfx/gen/trong-tran-1.mp3",
+  "duration": 2.4,
+  "loop": false,
+  "label": "Trống trận (1 tiếng)",
+  "tags": [
+   "chien-tranh",
+   "nhip"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "trong-tran-2": {
+  "file": "sfx/gen/trong-tran-2.mp3",
+  "duration": 2.4,
+  "loop": false,
+  "label": "Trống trận (1 tiếng)",
+  "tags": [
+   "chien-tranh",
+   "nhip"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "trong-tran-3": {
+  "file": "sfx/gen/trong-tran-3.mp3",
+  "duration": 2.4,
+  "loop": false,
+  "label": "Trống trận (1 tiếng)",
+  "tags": [
+   "chien-tranh",
+   "nhip"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "trong-tran-nhip": {
+  "file": "sfx/gen/trong-tran-nhip.mp3",
+  "duration": 10,
+  "loop": true,
+  "label": "Trống trận dồn (vòng lặp 10s, 96 BPM)",
+  "tags": [
+   "chien-tranh",
+   "nhip"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "tu-va": {
+  "file": "sfx/gen/tu-va.mp3",
+  "duration": 4.2,
+  "loop": false,
+  "label": "Tù và / kèn hiệu lệnh",
+  "tags": [
+   "chien-tranh",
+   "hieu-lenh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ },
+ "ve-airlock-seal": {
+  "file": "sfx/gen/ve-airlock-seal.mp3",
+  "duration": 2,
+  "loop": false,
+  "label": "Airlock hatch seal and pressure equalization",
+  "tags": [
+   "spacecraft",
+   "eva"
+  ],
+  "source": "VEYOTRA procedural synth (CC0)",
+  "license": "CC0 (project)",
+  "credit": null
+ },
+ "ve-boot-step": {
+  "file": "sfx/gen/ve-boot-step.mp3",
+  "duration": 0.55,
+  "loop": false,
+  "label": "Suit boot contact on basalt/slate rock",
+  "tags": [
+   "suit",
+   "eva"
+  ],
+  "source": "VEYOTRA procedural synth (CC0)",
+  "license": "CC0 (project)",
+  "credit": null
+ },
+ "ve-cockpit-hvac": {
+  "file": "sfx/gen/ve-cockpit-hvac.mp3",
+  "duration": 12,
+  "loop": true,
+  "label": "Sealed spacecraft cockpit HVAC hum (loop 12s)",
+  "tags": [
+   "spacecraft",
+   "interior"
+  ],
+  "source": "VEYOTRA procedural synth (CC0)",
+  "license": "CC0 (project)",
+  "credit": null
+ },
+ "ve-eva-breathing": {
+  "file": "sfx/gen/ve-eva-breathing.mp3",
+  "duration": 8,
+  "loop": true,
+  "label": "EVA suit calm helmet breathing loop (8s, 2 cycles)",
+  "tags": [
+   "suit",
+   "eva"
+  ],
+  "source": "VEYOTRA procedural synth (CC0)",
+  "license": "CC0 (project)",
+  "credit": null
+ },
+ "ve-instrument-tick": {
+  "file": "sfx/gen/ve-instrument-tick.mp3",
+  "duration": 0.35,
+  "loop": false,
+  "label": "Restrained cockpit console telemetry tick",
+  "tags": [
+   "spacecraft",
+   "ui"
+  ],
+  "source": "VEYOTRA procedural synth (CC0)",
+  "license": "CC0 (project)",
+  "credit": null
+ },
+ "ve-lander-thruster": {
+  "file": "sfx/gen/ve-lander-thruster.mp3",
+  "duration": 6,
+  "loop": true,
+  "label": "On-board cabin landing thruster rumble (loop 6s)",
+  "tags": [
+   "spacecraft",
+   "descent"
+  ],
+  "source": "VEYOTRA procedural synth (CC0)",
+  "license": "CC0 (project)",
+  "credit": null
+ },
+ "ve-proxima-wind": {
+  "file": "sfx/gen/ve-proxima-wind.mp3",
+  "duration": 12,
+  "loop": true,
+  "label": "Thin Proxima b atmospheric air movement (2 m/s, loop 12s)",
+  "tags": [
+   "planet",
+   "proxima"
+  ],
+  "source": "VEYOTRA procedural synth (CC0)",
+  "license": "CC0 (project)",
+  "credit": null
+ },
+ "ve-radio-click": {
+  "file": "sfx/gen/ve-radio-click.mp3",
+  "duration": 0.3,
+  "loop": false,
+  "label": "Radio-filtered suit wrist instrument click",
+  "tags": [
+   "suit",
+   "ui"
+  ],
+  "source": "VEYOTRA procedural synth (CC0)",
+  "license": "CC0 (project)",
+  "credit": null
+ },
+ "ve-sampler-click": {
+  "file": "sfx/gen/ve-sampler-click.mp3",
+  "duration": 0.7,
+  "loop": false,
+  "label": "Microfluidic forearm sampler actuator click",
+  "tags": [
+   "suit",
+   "instrument"
+  ],
+  "source": "VEYOTRA procedural synth (CC0)",
+  "license": "CC0 (project)",
+  "credit": null
+ },
+ "ve-touchdown-thump": {
+  "file": "sfx/gen/ve-touchdown-thump.mp3",
+  "duration": 1.6,
+  "loop": false,
+  "label": "Landing gear touchdown structural thump (cabin)",
+  "tags": [
+   "spacecraft",
+   "descent"
+  ],
+  "source": "VEYOTRA procedural synth (CC0)",
+  "license": "CC0 (project)",
+  "credit": null
+ },
+ "ve-trappist-shore": {
+  "file": "sfx/gen/ve-trappist-shore.mp3",
+  "duration": 12,
+  "loop": true,
+  "label": "TRAPPIST-1 e shallow coastal ripples & mist air (loop 12s)",
+  "tags": [
+   "planet",
+   "trappist"
+  ],
+  "source": "VEYOTRA procedural synth (CC0)",
+  "license": "CC0 (project)",
+  "credit": null
+ },
+ "vut-chuyen-canh": {
+  "file": "sfx/gen/vut-chuyen-canh.mp3",
+  "duration": 0.9,
+  "loop": false,
+  "label": "Vút chuyển cảnh",
+  "tags": [
+   "giao-dien",
+   "chuyen-canh"
+  ],
+  "source": "tổng hợp bằng code (scripts/sfx/synth.mjs)",
+  "license": "CC0 (của dự án)",
+  "credit": null
+ }
+}

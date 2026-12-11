@@ -1,0 +1,717 @@
+{
+  "chuong": "nha-trieu-va-nam-viet",
+  "khung": [
+    {
+      "id": "k101",
+      "canh": "c1-khoi-dau-au-lac",
+      "cue": 0,
+      "tu": 0,
+      "den": 6,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "thanhCoLoa",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "danChung",
+          "viec": "dân chúng Âu Lạc sinh sống tại thành Cổ Loa"
+        }
+      ],
+      "props": {
+        "name": "Nước Âu Lạc",
+        "sub": "Thành Cổ Loa kiên cố",
+        "nameAt": 0.8,
+        "walkers": [
+          {
+            "who": "danChung",
+            "from": "trai",
+            "at": 0.5
+          }
+        ],
+        "particles": "dust"
+      },
+      "lyDo": "Toàn cảnh mở đầu video với thành Cổ Loa kiên cố của nước Âu Lạc, đặt câu hỏi lớn về thời khắc khởi đầu nghìn năm Bắc thuộc",
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.35",
+        "pop@0.8:0.3"
+      ]
+    },
+    {
+      "id": "k102",
+      "canh": "c1-khoi-dau-au-lac",
+      "cue": 1,
+      "tu": 6,
+      "den": 12.5,
+      "mau": "Artifact",
+      "co": "dacTa",
+      "diaDiem": "khongGianToi",
+      "may": "keo-ra",
+      "nhanVat": [],
+      "props": {
+        "object": "trong-dong",
+        "title": "Nước Âu Lạc",
+        "sub": "Theo truyền thuyết",
+        "notes": [
+          {
+            "at": 1.5,
+            "text": "Truyền thuyết nỏ thần"
+          }
+        ],
+        "bg": "toi",
+        "spin": true
+      },
+      "lyDo": "Đặc tả trống đồng Đông Sơn xoay dưới đèn rọi, gợi nhắc truyền thuyết nỏ thần và toan tính sáp nhập của thế lực phương Bắc",
+      "sfx": [
+        "ten-bay@1.2:0.3",
+        "pop@1.5:0.25"
+      ]
+    },
+    {
+      "id": "k103",
+      "canh": "c1-khoi-dau-au-lac",
+      "cue": 2,
+      "tu": 12.5,
+      "den": 18.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "thanhCoLoa",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "anDuongVuong",
+          "viec": "An Dương Vương ngự trị uy nghiêm"
+        }
+      ],
+      "props": {
+        "who": "anDuongVuong",
+        "name": "An Dương Vương",
+        "role": "Vua Thục Phán nước Âu Lạc",
+        "nameAt": 2.5,
+        "side": "left",
+        "co": "can",
+        "face": "Solemn",
+        "faces": [
+          {
+            "at": 3,
+            "face": "Driven"
+          }
+        ],
+        "raiseAt": 3.2
+      },
+      "lyDo": "Cận cảnh vua Thục Phán An Dương Vương với vương miện uy nghiêm, khẳng định chủ quyền nước Âu Lạc độc lập tại thành Cổ Loa",
+      "sfx": [
+        "pop@2.5:0.3"
+      ]
+    },
+    {
+      "id": "k104",
+      "canh": "c1-khoi-dau-au-lac",
+      "cue": 2,
+      "tu": 18.5,
+      "den": 24.5,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "thanhCoLoa",
+      "may": "lia-phai",
+      "nhanVat": [
+        {
+          "id": "anDuongVuong",
+          "viec": "đứng đầu quân dân Âu Lạc"
+        },
+        {
+          "id": "danChung",
+          "viec": "dân chúng Âu Lạc"
+        },
+        {
+          "id": "lacTuong",
+          "viec": "Lạc tướng hộ vệ"
+        }
+      ],
+      "props": {
+        "people": [
+          "danChung",
+          "lacTuong"
+        ],
+        "leader": {
+          "who": "anDuongVuong",
+          "name": "An Dương Vương",
+          "role": "Vua Thục Phán nước Âu Lạc",
+          "face": "Solemn",
+          "raiseAt": 1.2
+        },
+        "action": "dung",
+        "actionAt": 0.8,
+        "density": "vua",
+        "title": "Thành Cổ Loa kiên cố"
+      },
+      "lyDo": "Toàn cảnh ba tầng quân dân Âu Lạc tề tựu quanh An Dương Vương tại thành Cổ Loa kiên cố",
+      "sfx": [
+        "kiem-cham@1.2:0.35",
+        "trong-tran-1@2.0:0.35"
+      ]
+    },
+    {
+      "id": "k105",
+      "canh": "c1-khoi-dau-au-lac",
+      "cue": 3,
+      "tu": 24.5,
+      "den": 33.87,
+      "mau": "Portrait",
+      "co": "trung",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trieuDa",
+          "viec": "nhòm ngó vùng đất phì nhiêu của người Việt"
+        }
+      ],
+      "props": {
+        "who": "trieuDa",
+        "name": "Triệu Đà",
+        "role": "Quan úy quận Nam Hải",
+        "nameAt": 0.8,
+        "side": "right",
+        "co": "trung",
+        "face": "Serious",
+        "faces": [
+          {
+            "at": 3.5,
+            "face": "Driven"
+          }
+        ],
+        "raiseAt": 2.5
+      },
+      "lyDo": "Trung cảnh Triệu Đà trong trang phục quý tộc phương Bắc, ánh mắt nhòm ngó vùng đất phì nhiêu màu mỡ của người Việt",
+      "sfx": [
+        "dong-dau@1.2:0.35"
+      ]
+    },
+    {
+      "id": "k106",
+      "canh": "c1-nam-viet-trieu-da",
+      "cue": 0,
+      "tu": 0,
+      "den": 8,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "chienDiaXungTran",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trieuDa",
+          "viec": "xua quân thôn tính nước Âu Lạc"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "quân lính theo lệnh"
+        }
+      ],
+      "props": {
+        "who": "trieuDa",
+        "name": "Triệu Đà",
+        "role": "Xua quân thôn tính nước Âu Lạc",
+        "nameAt": 1.8,
+        "side": "left",
+        "co": "can",
+        "face": "Driven",
+        "faces": [
+          {
+            "at": 3,
+            "face": "Serious"
+          }
+        ],
+        "raiseAt": 3.2,
+        "others": [
+          {
+            "who": "quanLinhHan",
+            "face": "Driven"
+          }
+        ]
+      },
+      "lyDo": "Cận cảnh Triệu Đà quyết liệt xua quân thôn tính nước Âu Lạc, sáp nhập lãnh thổ vào nước Nam Việt",
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.35",
+        "pop@1.5:0.3"
+      ]
+    },
+    {
+      "id": "k107",
+      "canh": "c1-nam-viet-trieu-da",
+      "cue": 1,
+      "tu": 8,
+      "den": 14.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "quanLinhHan",
+          "viec": "canh giữ kinh đô Phiên Ngung"
+        }
+      ],
+      "props": {
+        "name": "Phiên Ngung",
+        "sub": "Kinh đô nước Nam Việt",
+        "nameAt": 2.8,
+        "walkers": [
+          {
+            "who": "quanLinhHan",
+            "from": "trai",
+            "at": 0.5
+          }
+        ],
+        "particles": "dust"
+      },
+      "lyDo": "Toàn cảnh kinh đô Phiên Ngung tráng lệ của nước Nam Việt, nơi Triệu Đà xưng Triệu Vũ Đế",
+      "sfx": [
+        "pop@1.0:0.3"
+      ]
+    },
+    {
+      "id": "k108",
+      "canh": "c1-nam-viet-trieu-da",
+      "cue": 1,
+      "tu": 14.5,
+      "den": 21.5,
+      "mau": "Crowd",
+      "co": "trung",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trieuDa",
+          "viec": "xưng Triệu Vũ Đế tại kinh đô Phiên Ngung"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "quân lính bái phục"
+        }
+      ],
+      "props": {
+        "people": [
+          "quanLinhHan"
+        ],
+        "leader": {
+          "who": "trieuDa",
+          "name": "Triệu Đà",
+          "role": "Triệu Vũ Đế",
+          "face": "Solemn",
+          "raiseAt": 1.2
+        },
+        "action": "cui",
+        "actionAt": 1.5,
+        "density": "vua",
+        "title": "Kinh đô Phiên Ngung"
+      },
+      "lyDo": "Triều đình Nam Việt bái phục Triệu Đà khi xưng Triệu Vũ Đế tại kinh đô Phiên Ngung",
+      "sfx": [
+        "reo-ho@1.2:0.35"
+      ]
+    },
+    {
+      "id": "k109",
+      "canh": "c1-nam-viet-trieu-da",
+      "cue": 2,
+      "tu": 21.5,
+      "den": 30.93,
+      "mau": "MapShot",
+      "co": "toan",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "bbox": [
+          [
+            102,
+            16
+          ],
+          [
+            116,
+            26
+          ]
+        ],
+        "title": "Lãnh thổ nước Nam Việt",
+        "note": "Theo sử cũ",
+        "markers": [
+          {
+            "at": 1.5,
+            "lonlat": [
+              113.3,
+              23.1
+            ],
+            "label": "Nam Hải",
+            "side": "tren"
+          },
+          {
+            "at": 2.3,
+            "lonlat": [
+              110.3,
+              24.8
+            ],
+            "label": "Quế Lâm",
+            "side": "trai"
+          },
+          {
+            "at": 3.1,
+            "lonlat": [
+              108.5,
+              22.8
+            ],
+            "label": "Tượng quận",
+            "side": "trai"
+          },
+          {
+            "at": 4,
+            "lonlat": [
+              105.8,
+              21
+            ],
+            "label": "Âu Lạc",
+            "side": "duoi"
+          }
+        ],
+        "focus": [
+          109,
+          22
+        ]
+      },
+      "lyDo": "Bản đồ thể hiện cương vực nước Nam Việt thời bấy giờ gồm Nam Hải, Quế Lâm, Tượng quận cùng dải đất Âu Lạc",
+      "sfx": [
+        "pop@1.0:0.25",
+        "pop@2.0:0.25"
+      ]
+    },
+    {
+      "id": "k110",
+      "canh": "c1-tranh-cai-su-hoc",
+      "cue": 0,
+      "tu": 0,
+      "den": 8.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trieuDa",
+          "viec": "nhà Triệu và đề tài tranh luận lớn trong sử học"
+        }
+      ],
+      "props": {
+        "who": "trieuDa",
+        "name": "Triệu Đà",
+        "role": "Nhà Triệu nước Nam Việt",
+        "nameAt": 1.5,
+        "side": "left",
+        "co": "can",
+        "face": "Solemn",
+        "faces": [
+          {
+            "at": 3,
+            "face": "Serious"
+          }
+        ]
+      },
+      "lyDo": "Cận cảnh Triệu Đà trầm ngâm trước câu hỏi lớn của sử học Việt Nam về tính chính thống của nhà Triệu",
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.35",
+        "pop@1.0:0.3"
+      ]
+    },
+    {
+      "id": "k111",
+      "canh": "c1-tranh-cai-su-hoc",
+      "cue": 1,
+      "tu": 8.5,
+      "den": 17,
+      "anhAt": 0.75,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trieuDa",
+          "viec": "từng được xem là triều đại chính thống dựng nước"
+        },
+        {
+          "id": "anDuongVuong",
+          "viec": "vua nước Âu Lạc"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "trieuDa",
+            "name": "Triệu Đà",
+            "role": "Triều đại chính thống theo sử cũ",
+            "appearAt": 0.8,
+            "face": "Solemn"
+          },
+          {
+            "slot": 2,
+            "who": "anDuongVuong",
+            "name": "An Dương Vương",
+            "role": "Vua nước Âu Lạc",
+            "appearAt": 1.8,
+            "face": "Driven"
+          }
+        ],
+        "stamps": [
+          {
+            "at": 3.2,
+            "text": "CHÍNH THỐNG",
+            "sub": "Theo sử cũ",
+            "x": 960,
+            "y": 480
+          }
+        ],
+        "corner": {
+          "text": "SỬ HỌC VIỆT NAM",
+          "at": 0.4
+        },
+        "bg": "giay"
+      },
+      "lyDo": "Thẻ so sánh quan điểm sử học phong kiến từng coi nhà Triệu là một triều đại chính thống dựng nước",
+      "sfx": [
+        "pop@0.5:0.3",
+        "pop@2.5:0.3"
+      ]
+    },
+    {
+      "id": "k112",
+      "canh": "c1-tranh-cai-su-hoc",
+      "cue": 2,
+      "tu": 17,
+      "den": 24.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "chienDiaXungTran",
+      "may": "lia-trai",
+      "nhanVat": [
+        {
+          "id": "quanLinhHan",
+          "viec": "quân lính chiếm đóng"
+        }
+      ],
+      "props": {
+        "name": "Thời kỳ mất độc lập tự chủ",
+        "sub": "Xâm lược phương Bắc",
+        "nameAt": 1.2,
+        "walkers": [
+          {
+            "who": "quanLinhHan",
+            "from": "trai",
+            "at": 0.4
+          }
+        ],
+        "particles": "dust"
+      },
+      "lyDo": "Toàn cảnh chiến địa âm u đánh dấu bước ngoặt mở đầu cho thời kỳ mất độc lập tự chủ",
+      "sfx": [
+        "pop@1.0:0.3"
+      ]
+    },
+    {
+      "id": "k113",
+      "canh": "c1-tranh-cai-su-hoc",
+      "cue": 2,
+      "tu": 24.5,
+      "den": 33,
+      "mau": "Portrait",
+      "co": "dacTa",
+      "diaDiem": "khongGianToi",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trieuDa",
+          "viec": "kẻ xâm lược gốc phương Bắc"
+        }
+      ],
+      "props": {
+        "who": "trieuDa",
+        "name": "Triệu Đà",
+        "role": "Kẻ xâm lược phương Bắc",
+        "nameAt": 0.8,
+        "side": "left",
+        "co": "dacTa",
+        "face": "Serious",
+        "faces": [
+          {
+            "at": 2,
+            "face": "Driven"
+          }
+        ],
+        "raiseAt": 2.5
+      },
+      "lyDo": "Đặc tả gương mặt nghiêm khắc của Triệu Đà dưới ánh sáng tối, khẳng định bản chất kẻ xâm lược gốc phương Bắc",
+      "sfx": [
+        "pop@1.0:0.3"
+      ]
+    },
+    {
+      "id": "k114",
+      "canh": "c1-thoa-hiep-lac-tuong",
+      "cue": 0,
+      "tu": 0,
+      "den": 8.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "langQueLacViet",
+      "may": "lia-phai",
+      "nhanVat": [
+        {
+          "id": "danChung",
+          "viec": "dân chúng sinh sống tại làng bản người Việt"
+        }
+      ],
+      "props": {
+        "name": "Làng bản người Việt",
+        "sub": "Cấu trúc xã hội truyền thống",
+        "nameAt": 1.2,
+        "walkers": [
+          {
+            "who": "danChung",
+            "from": "phai",
+            "at": 0.4
+          }
+        ],
+        "particles": "leaf"
+      },
+      "lyDo": "Toàn cảnh làng bản bình yên của người Việt, nơi chính quyền Nam Việt chưa thể can thiệp sâu vào cấu trúc xã hội truyền thống",
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.35",
+        "pop@1.2:0.3"
+      ]
+    },
+    {
+      "id": "k115",
+      "canh": "c1-thoa-hiep-lac-tuong",
+      "cue": 1,
+      "tu": 8.5,
+      "den": 17.5,
+      "mau": "Crowd",
+      "co": "trung",
+      "diaDiem": "nhaSanLacTuong",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "lacTuong",
+          "viec": "Lạc tướng tự cai quản dân chúng và thu nộp cống vật"
+        },
+        {
+          "id": "danChung",
+          "viec": "dân chúng bản địa"
+        }
+      ],
+      "props": {
+        "people": [
+          "danChung"
+        ],
+        "leader": {
+          "who": "lacTuong",
+          "name": "Lạc tướng",
+          "role": "Thủ lĩnh bản địa tự cai quản dân chúng",
+          "face": "Driven",
+          "raiseAt": 1.5
+        },
+        "action": "dung",
+        "actionAt": 1,
+        "density": "vua",
+        "title": "Chế độ Lạc tướng"
+      },
+      "lyDo": "Ba tầng dân chúng tập hợp quanh Lạc tướng bên nhà sàn, thể hiện chế độ thủ lĩnh bản địa tự quản cha truyền con nối",
+      "sfx": [
+        "trong-tran-2@1.2:0.35"
+      ]
+    },
+    {
+      "id": "k116",
+      "canh": "c1-thoa-hiep-lac-tuong",
+      "cue": 2,
+      "tu": 17.5,
+      "den": 25,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trieuDa",
+          "viec": "Triệu Đà ban ấn tín ngầm cài cắm quan lại giám sát"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "quan lại giám sát"
+        }
+      ],
+      "props": {
+        "who": "trieuDa",
+        "name": "Triệu Đà",
+        "role": "Ban ấn tín ngầm giám sát",
+        "nameAt": 4.5,
+        "side": "left",
+        "co": "can",
+        "face": "Solemn",
+        "faces": [
+          {
+            "at": 3,
+            "face": "Serious"
+          }
+        ],
+        "raiseAt": 3.2,
+        "others": [
+          {
+            "who": "quanLinhHan",
+            "face": "Serious"
+          }
+        ]
+      },
+      "lyDo": "Khoảnh khắc đắt giá: Cận cảnh Triệu Đà ban ấn tín phong chức nhưng ngầm cài cắm quan lại giám sát các Lạc tướng",
+      "sfx": [
+        "dong-dau@4.3:0.35",
+        "pop@4.5:0.3"
+      ]
+    },
+    {
+      "id": "k117",
+      "canh": "c1-thoa-hiep-lac-tuong",
+      "cue": 2,
+      "tu": 25,
+      "den": 31.9,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "nhaSanLacTuong",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "lacTuong",
+          "viec": "Lạc tướng kiên nghị chuẩn bị trước những biến động lớn"
+        }
+      ],
+      "props": {
+        "who": "lacTuong",
+        "name": "Lạc tướng",
+        "role": "Thủ lĩnh Lạc Việt",
+        "nameAt": 0.8,
+        "side": "right",
+        "co": "can",
+        "face": "Serious",
+        "faces": [
+          {
+            "at": 2.5,
+            "face": "Driven"
+          }
+        ],
+        "raiseAt": 3
+      },
+      "lyDo": "Cận cảnh Lạc tướng với ánh mắt kiên nghị hướng về tương lai, chuẩn bị cho những biến động lịch sử lớn hơn sắp tới",
+      "sfx": [
+        "trong-tran-1@0.5:0.35"
+      ]
+    }
+  ]
+}

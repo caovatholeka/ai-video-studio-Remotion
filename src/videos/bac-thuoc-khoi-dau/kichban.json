@@ -1,0 +1,5874 @@
+{
+  "title": "1.000 Năm Bắc Thuộc Bắt Đầu Như Thế Nào?",
+  "genre": "lich-su",
+  "suThat": true,
+  "mucTieuGiay": 450,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "transitionFrames": 15,
+  "transition": "fade",
+  "credits": [
+    "Nhân vật: Open Peeps (Pablo Stanley, CC0) qua react-peeps (MIT)",
+    "Bản đồ: Natural Earth (Public Domain)",
+    "Tư liệu: Đại Việt sử ký toàn thư, Hán thư, Sử ký Tư Mã Thiên"
+  ],
+  "scenes": [
+    {
+      "id": "c1-khoi-dau-au-lac",
+      "phase": "nha-trieu-va-nam-viet",
+      "title": "Chương 1: Nhà Triệu và nước Nam Việt",
+      "durationInFrames": 1016,
+      "notes": "Âu Lạc, thành Cổ Loa kiên cố, nỏ thần và sự xâm lược của Triệu Đà",
+      "cues": [
+        {
+          "from": 1,
+          "to": 5.47,
+          "text": "Hơn một nghìn năm chịu ách đô hộ của phong kiến phương Bắc thực sự bắt đầu từ thời khắc nào?",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/142a6aff890e.mp3",
+            "duration": 4.22,
+            "words": [
+              {
+                "text": "Hơn",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "1",
+                "start": 0.14,
+                "end": 0.3
+              },
+              {
+                "text": ".500",
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "text": "triệu",
+                "start": 0.6,
+                "end": 0.82
+              },
+              {
+                "text": "ách",
+                "start": 0.82,
+                "end": 0.98
+              },
+              {
+                "text": "đô",
+                "start": 0.98,
+                "end": 1.14
+              },
+              {
+                "text": "hộ",
+                "start": 1.14,
+                "end": 1.36
+              },
+              {
+                "text": "của",
+                "start": 1.36,
+                "end": 1.6
+              },
+              {
+                "text": "phong",
+                "start": 1.6,
+                "end": 1.82
+              },
+              {
+                "text": "kiến",
+                "start": 1.82,
+                "end": 2.02
+              },
+              {
+                "text": "phương",
+                "start": 2.02,
+                "end": 2.24
+              },
+              {
+                "text": "Bắc",
+                "start": 2.24,
+                "end": 2.44
+              },
+              {
+                "text": "thực",
+                "start": 2.44,
+                "end": 2.66
+              },
+              {
+                "text": "sự",
+                "start": 2.66,
+                "end": 2.88
+              },
+              {
+                "text": "bắt",
+                "start": 2.88,
+                "end": 3.12
+              },
+              {
+                "text": "đầu",
+                "start": 3.12,
+                "end": 3.28
+              },
+              {
+                "text": "từ",
+                "start": 3.28,
+                "end": 3.46
+              },
+              {
+                "text": "thời",
+                "start": 3.46,
+                "end": 3.66
+              },
+              {
+                "text": "khắc",
+                "start": 3.66,
+                "end": 3.86
+              },
+              {
+                "text": "nào.",
+                "start": 3.86,
+                "end": 4.2
+              }
+            ],
+            "cer": 0.077
+          }
+        },
+        {
+          "from": 6,
+          "to": 12.26,
+          "text": "Phải chăng khởi đầu từ truyền thuyết nỏ thần bị đánh tráo, hay một toan tính sáp nhập tàn bạo của các thế lực phương Bắc cổ đại?",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/3bc37ef50ad4.mp3",
+            "duration": 6.006,
+            "words": [
+              {
+                "text": "Phải",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "trăng",
+                "start": 0.16,
+                "end": 0.36
+              },
+              {
+                "text": "khởi",
+                "start": 0.36,
+                "end": 0.62
+              },
+              {
+                "text": "đầu",
+                "start": 0.62,
+                "end": 0.78
+              },
+              {
+                "text": "từ",
+                "start": 0.78,
+                "end": 0.98
+              },
+              {
+                "text": "truyền",
+                "start": 0.98,
+                "end": 1.24
+              },
+              {
+                "text": "thuyết",
+                "start": 1.24,
+                "end": 1.42
+              },
+              {
+                "text": "nỏ",
+                "start": 1.42,
+                "end": 1.64
+              },
+              {
+                "text": "thần",
+                "start": 1.64,
+                "end": 1.86
+              },
+              {
+                "text": "bị",
+                "start": 1.86,
+                "end": 2.08
+              },
+              {
+                "text": "đánh",
+                "start": 2.08,
+                "end": 2.26
+              },
+              {
+                "text": "cháo",
+                "start": 2.26,
+                "end": 2.56
+              },
+              {
+                "text": "Hay",
+                "start": 2.86,
+                "end": 3.08
+              },
+              {
+                "text": "một",
+                "start": 3.08,
+                "end": 3.24
+              },
+              {
+                "text": "toan",
+                "start": 3.24,
+                "end": 3.44
+              },
+              {
+                "text": "tính",
+                "start": 3.44,
+                "end": 3.6
+              },
+              {
+                "text": "sáp",
+                "start": 3.6,
+                "end": 3.8
+              },
+              {
+                "text": "nhập",
+                "start": 3.8,
+                "end": 4
+              },
+              {
+                "text": "tàn",
+                "start": 4,
+                "end": 4.24
+              },
+              {
+                "text": "bạo",
+                "start": 4.24,
+                "end": 4.48
+              },
+              {
+                "text": "của",
+                "start": 4.48,
+                "end": 4.68
+              },
+              {
+                "text": "các",
+                "start": 4.68,
+                "end": 4.84
+              },
+              {
+                "text": "thế",
+                "start": 4.84,
+                "end": 4.98
+              },
+              {
+                "text": "lực",
+                "start": 4.98,
+                "end": 5.16
+              },
+              {
+                "text": "phương",
+                "start": 5.16,
+                "end": 5.36
+              },
+              {
+                "text": "Bắc",
+                "start": 5.36,
+                "end": 5.56
+              },
+              {
+                "text": "Cổ",
+                "start": 5.56,
+                "end": 5.72
+              },
+              {
+                "text": "Đại",
+                "start": 5.72,
+                "end": 5.94
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 15.2,
+          "to": 21.84,
+          "text": "Theo sử sách ghi chép, thế kỷ thứ ba trước Công nguyên, Thục Phán An Dương Vương đã lập nên nước Âu Lạc kiên cố tại thành Cổ Loa.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/aaf1d8125206.mp3",
+            "duration": 6.387,
+            "words": [
+              {
+                "text": "Kheo",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "sử",
+                "start": 0.18,
+                "end": 0.36
+              },
+              {
+                "text": "sách",
+                "start": 0.36,
+                "end": 0.56
+              },
+              {
+                "text": "ghi",
+                "start": 0.56,
+                "end": 0.76
+              },
+              {
+                "text": "chép,",
+                "start": 0.76,
+                "end": 1.32
+              },
+              {
+                "text": "thế",
+                "start": 1.32,
+                "end": 1.5
+              },
+              {
+                "text": "kỷ",
+                "start": 1.5,
+                "end": 1.7
+              },
+              {
+                "text": "thứ",
+                "start": 1.7,
+                "end": 1.86
+              },
+              {
+                "text": "ba",
+                "start": 1.86,
+                "end": 2.02
+              },
+              {
+                "text": "trước",
+                "start": 2.02,
+                "end": 2.24
+              },
+              {
+                "text": "công",
+                "start": 2.24,
+                "end": 2.4
+              },
+              {
+                "text": "nguyên",
+                "start": 2.4,
+                "end": 2.66
+              },
+              {
+                "text": "thuộc",
+                "start": 2.66,
+                "end": 2.98
+              },
+              {
+                "text": "phán",
+                "start": 2.98,
+                "end": 3.18
+              },
+              {
+                "text": "An",
+                "start": 3.18,
+                "end": 3.34
+              },
+              {
+                "text": "Dương",
+                "start": 3.34,
+                "end": 3.52
+              },
+              {
+                "text": "Vương",
+                "start": 3.52,
+                "end": 3.76
+              },
+              {
+                "text": "đã",
+                "start": 3.76,
+                "end": 3.96
+              },
+              {
+                "text": "lập",
+                "start": 3.96,
+                "end": 4.16
+              },
+              {
+                "text": "nên",
+                "start": 4.16,
+                "end": 4.34
+              },
+              {
+                "text": "nước",
+                "start": 4.34,
+                "end": 4.56
+              },
+              {
+                "text": "Âu",
+                "start": 4.56,
+                "end": 4.74
+              },
+              {
+                "text": "Lạc",
+                "start": 4.74,
+                "end": 4.98
+              },
+              {
+                "text": "kiên",
+                "start": 4.98,
+                "end": 5.16
+              },
+              {
+                "text": "cố",
+                "start": 5.16,
+                "end": 5.38
+              },
+              {
+                "text": "tại",
+                "start": 5.38,
+                "end": 5.64
+              },
+              {
+                "text": "thành",
+                "start": 5.64,
+                "end": 5.78
+              },
+              {
+                "text": "Cổ",
+                "start": 5.78,
+                "end": 6.02
+              },
+              {
+                "text": "Loa.",
+                "start": 6.02,
+                "end": 6.38
+              }
+            ],
+            "cer": 0.024
+          }
+        },
+        {
+          "from": 24.2,
+          "to": 30.35,
+          "text": "Nhưng ở phương Bắc, Triệu Đà, viên quan úy quận Nam Hải của nhà Tần, đã nhòm ngó vùng đất phì nhiêu màu mỡ của người Việt.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/5f96d1be4f06.mp3",
+            "duration": 5.899,
+            "words": [
+              {
+                "text": "Nhưng",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "ở",
+                "start": 0.2,
+                "end": 0.36
+              },
+              {
+                "text": "phương",
+                "start": 0.36,
+                "end": 0.54
+              },
+              {
+                "text": "Bắc",
+                "start": 0.54,
+                "end": 0.76
+              },
+              {
+                "text": "Triệu",
+                "start": 0.76,
+                "end": 1.02
+              },
+              {
+                "text": "Đà,",
+                "start": 1.02,
+                "end": 1.54
+              },
+              {
+                "text": "viên",
+                "start": 1.54,
+                "end": 1.68
+              },
+              {
+                "text": "quan",
+                "start": 1.68,
+                "end": 1.86
+              },
+              {
+                "text": "úy",
+                "start": 1.86,
+                "end": 2.04
+              },
+              {
+                "text": "quận",
+                "start": 2.04,
+                "end": 2.26
+              },
+              {
+                "text": "Nam",
+                "start": 2.26,
+                "end": 2.4
+              },
+              {
+                "text": "Hải",
+                "start": 2.4,
+                "end": 2.62
+              },
+              {
+                "text": "của",
+                "start": 2.62,
+                "end": 2.8
+              },
+              {
+                "text": "nhà",
+                "start": 2.8,
+                "end": 2.96
+              },
+              {
+                "text": "Tân",
+                "start": 2.96,
+                "end": 3.2
+              },
+              {
+                "text": "đã",
+                "start": 3.2,
+                "end": 3.64
+              },
+              {
+                "text": "nhỏ",
+                "start": 3.64,
+                "end": 3.84
+              },
+              {
+                "text": "ngó",
+                "start": 3.84,
+                "end": 4.02
+              },
+              {
+                "text": "vùng",
+                "start": 4.02,
+                "end": 4.24
+              },
+              {
+                "text": "đất",
+                "start": 4.24,
+                "end": 4.44
+              },
+              {
+                "text": "phì",
+                "start": 4.44,
+                "end": 4.68
+              },
+              {
+                "text": "nhiêu",
+                "start": 4.68,
+                "end": 4.88
+              },
+              {
+                "text": "màu",
+                "start": 4.88,
+                "end": 5.06
+              },
+              {
+                "text": "mỡ",
+                "start": 5.06,
+                "end": 5.26
+              },
+              {
+                "text": "của",
+                "start": 5.26,
+                "end": 5.46
+              },
+              {
+                "text": "người",
+                "start": 5.46,
+                "end": 5.62
+              },
+              {
+                "text": "Việt.",
+                "start": 5.62,
+                "end": 6.22
+              }
+            ],
+            "cer": 0.025
+          }
+        }
+      ],
+      "music": "a-dong-asianoriental2"
+    },
+    {
+      "id": "c1-nam-viet-trieu-da",
+      "phase": "nha-trieu-va-nam-viet",
+      "title": "Chương 1: Nhà Triệu và nước Nam Việt",
+      "durationInFrames": 928,
+      "notes": "Triệu Đà lập nước Nam Việt, đóng đô tại Phiên Ngung",
+      "cues": [
+        {
+          "from": 1,
+          "to": 7.72,
+          "text": "Sử cũ chép rằng Triệu Đà đã dùng mưu kế ly gián, rồi xua quân thôn tính nước Âu Lạc, sáp nhập lãnh thổ vào nước Nam Việt.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/272f7e60c050.mp3",
+            "duration": 6.468,
+            "words": [
+              {
+                "text": "Sử",
+                "start": 0,
+                "end": 0.24
+              },
+              {
+                "text": "cũ",
+                "start": 0.24,
+                "end": 0.42
+              },
+              {
+                "text": "chép",
+                "start": 0.42,
+                "end": 0.64
+              },
+              {
+                "text": "rằng",
+                "start": 0.64,
+                "end": 0.88
+              },
+              {
+                "text": "Triệu",
+                "start": 0.88,
+                "end": 1.24
+              },
+              {
+                "text": "Đà",
+                "start": 1.24,
+                "end": 1.46
+              },
+              {
+                "text": "đã",
+                "start": 1.46,
+                "end": 1.66
+              },
+              {
+                "text": "dùng",
+                "start": 1.66,
+                "end": 1.86
+              },
+              {
+                "text": "mưu",
+                "start": 1.86,
+                "end": 2.1
+              },
+              {
+                "text": "kế",
+                "start": 2.1,
+                "end": 2.3
+              },
+              {
+                "text": "ly",
+                "start": 2.3,
+                "end": 2.48
+              },
+              {
+                "text": "rán",
+                "start": 2.48,
+                "end": 2.74
+              },
+              {
+                "text": "rồi",
+                "start": 2.74,
+                "end": 3.24
+              },
+              {
+                "text": "xua",
+                "start": 3.24,
+                "end": 3.46
+              },
+              {
+                "text": "quân",
+                "start": 3.46,
+                "end": 3.68
+              },
+              {
+                "text": "thôn",
+                "start": 3.68,
+                "end": 3.86
+              },
+              {
+                "text": "tính",
+                "start": 3.86,
+                "end": 4.04
+              },
+              {
+                "text": "nước",
+                "start": 4.04,
+                "end": 4.2
+              },
+              {
+                "text": "Âu",
+                "start": 4.2,
+                "end": 4.38
+              },
+              {
+                "text": "Lạc",
+                "start": 4.38,
+                "end": 4.64
+              },
+              {
+                "text": "sáp",
+                "start": 4.64,
+                "end": 5
+              },
+              {
+                "text": "nhập",
+                "start": 5,
+                "end": 5.2
+              },
+              {
+                "text": "lãnh",
+                "start": 5.2,
+                "end": 5.42
+              },
+              {
+                "text": "thổ",
+                "start": 5.42,
+                "end": 5.62
+              },
+              {
+                "text": "vào",
+                "start": 5.62,
+                "end": 5.78
+              },
+              {
+                "text": "nước",
+                "start": 5.78,
+                "end": 5.98
+              },
+              {
+                "text": "Nam",
+                "start": 5.98,
+                "end": 6.18
+              },
+              {
+                "text": "Việt.",
+                "start": 6.18,
+                "end": 6.44
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 10.8,
+          "to": 16.62,
+          "text": "Triệu Đà xưng làm Triệu Vũ Đế, xây dựng kinh đô tại Phiên Ngung, nay thuộc thành phố Quảng Châu của Trung Quốc.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/fd9929055a64.mp3",
+            "duration": 5.571,
+            "words": [
+              {
+                "text": "Triệu",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "Đà",
+                "start": 0.16,
+                "end": 0.36
+              },
+              {
+                "text": "Sưng",
+                "start": 0.36,
+                "end": 0.54
+              },
+              {
+                "text": "làm",
+                "start": 0.54,
+                "end": 0.76
+              },
+              {
+                "text": "triệu",
+                "start": 0.76,
+                "end": 1.02
+              },
+              {
+                "text": "vũ",
+                "start": 1.02,
+                "end": 1.22
+              },
+              {
+                "text": "đế,",
+                "start": 1.22,
+                "end": 1.66
+              },
+              {
+                "text": "xây",
+                "start": 1.66,
+                "end": 1.94
+              },
+              {
+                "text": "dựng",
+                "start": 1.94,
+                "end": 2.14
+              },
+              {
+                "text": "kinh",
+                "start": 2.14,
+                "end": 2.36
+              },
+              {
+                "text": "đô",
+                "start": 2.36,
+                "end": 2.54
+              },
+              {
+                "text": "tại",
+                "start": 2.54,
+                "end": 2.8
+              },
+              {
+                "text": "phiên",
+                "start": 2.8,
+                "end": 3.04
+              },
+              {
+                "text": "ngung,",
+                "start": 3.04,
+                "end": 3.62
+              },
+              {
+                "text": "nay",
+                "start": 3.62,
+                "end": 3.76
+              },
+              {
+                "text": "thuộc",
+                "start": 3.76,
+                "end": 4
+              },
+              {
+                "text": "thành",
+                "start": 4,
+                "end": 4.18
+              },
+              {
+                "text": "phố",
+                "start": 4.18,
+                "end": 4.38
+              },
+              {
+                "text": "Quảng",
+                "start": 4.38,
+                "end": 4.62
+              },
+              {
+                "text": "Châu",
+                "start": 4.62,
+                "end": 4.84
+              },
+              {
+                "text": "của",
+                "start": 4.84,
+                "end": 5.06
+              },
+              {
+                "text": "Trung",
+                "start": 5.06,
+                "end": 5.24
+              },
+              {
+                "text": "Quốc",
+                "start": 5.24,
+                "end": 5.48
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 20.8,
+          "to": 27.41,
+          "text": "Nước Nam Việt thời bấy giờ bao gồm các vùng đất Nam Hải, Quế Lâm, Tượng quận cùng dải đất Âu Lạc cổ kính của người Lạc Việt.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/d0db2f4aab46.mp3",
+            "duration": 6.359,
+            "words": [
+              {
+                "text": "Nước",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "Nam",
+                "start": 0.18,
+                "end": 0.36
+              },
+              {
+                "text": "Việt",
+                "start": 0.36,
+                "end": 0.56
+              },
+              {
+                "text": "thời",
+                "start": 0.56,
+                "end": 0.76
+              },
+              {
+                "text": "bấy",
+                "start": 0.76,
+                "end": 0.98
+              },
+              {
+                "text": "giờ",
+                "start": 0.98,
+                "end": 1.18
+              },
+              {
+                "text": "bao",
+                "start": 1.18,
+                "end": 1.44
+              },
+              {
+                "text": "gồm",
+                "start": 1.44,
+                "end": 1.66
+              },
+              {
+                "text": "các",
+                "start": 1.66,
+                "end": 1.84
+              },
+              {
+                "text": "vùng",
+                "start": 1.84,
+                "end": 2.02
+              },
+              {
+                "text": "đất",
+                "start": 2.02,
+                "end": 2.2
+              },
+              {
+                "text": "Nam",
+                "start": 2.2,
+                "end": 2.36
+              },
+              {
+                "text": "Hải,",
+                "start": 2.36,
+                "end": 2.92
+              },
+              {
+                "text": "Quế",
+                "start": 2.92,
+                "end": 3.08
+              },
+              {
+                "text": "Lâm,",
+                "start": 3.08,
+                "end": 3.62
+              },
+              {
+                "text": "tượng",
+                "start": 3.62,
+                "end": 3.76
+              },
+              {
+                "text": "quận",
+                "start": 3.76,
+                "end": 4
+              },
+              {
+                "text": "cùng",
+                "start": 4,
+                "end": 4.22
+              },
+              {
+                "text": "giải",
+                "start": 4.22,
+                "end": 4.42
+              },
+              {
+                "text": "đất",
+                "start": 4.42,
+                "end": 4.62
+              },
+              {
+                "text": "Âu",
+                "start": 4.62,
+                "end": 4.82
+              },
+              {
+                "text": "Lạc",
+                "start": 4.82,
+                "end": 5.04
+              },
+              {
+                "text": "Cổ",
+                "start": 5.04,
+                "end": 5.22
+              },
+              {
+                "text": "Kính",
+                "start": 5.22,
+                "end": 5.48
+              },
+              {
+                "text": "của",
+                "start": 5.48,
+                "end": 5.72
+              },
+              {
+                "text": "người",
+                "start": 5.72,
+                "end": 5.9
+              },
+              {
+                "text": "Lạc",
+                "start": 5.9,
+                "end": 6.1
+              },
+              {
+                "text": "Việt.",
+                "start": 6.1,
+                "end": 6.72
+              }
+            ],
+            "cer": 0
+          }
+        }
+      ],
+      "music": "a-dong-asianoriental2"
+    },
+    {
+      "id": "c1-tranh-cai-su-hoc",
+      "phase": "nha-trieu-va-nam-viet",
+      "title": "Chương 1: Nhà Triệu và nước Nam Việt",
+      "durationInFrames": 990,
+      "notes": "Tranh luận về tính chính thống của nhà Triệu trong lịch sử",
+      "cues": [
+        {
+          "from": 1,
+          "to": 6.96,
+          "text": "Suốt nhiều thế kỷ, tính chính thống của nhà Triệu đã trở thành một đề tài tranh luận lớn trong giới sử học Việt Nam.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/5bc33261645b.mp3",
+            "duration": 5.708,
+            "words": [
+              {
+                "text": "Suốt",
+                "start": 0,
+                "end": 0.24
+              },
+              {
+                "text": "nhiều",
+                "start": 0.24,
+                "end": 0.42
+              },
+              {
+                "text": "thế",
+                "start": 0.42,
+                "end": 0.58
+              },
+              {
+                "text": "kỷ,",
+                "start": 0.58,
+                "end": 1.1
+              },
+              {
+                "text": "tính",
+                "start": 1.1,
+                "end": 1.3
+              },
+              {
+                "text": "chính",
+                "start": 1.3,
+                "end": 1.46
+              },
+              {
+                "text": "thống",
+                "start": 1.46,
+                "end": 1.7
+              },
+              {
+                "text": "của",
+                "start": 1.7,
+                "end": 1.88
+              },
+              {
+                "text": "nhà",
+                "start": 1.88,
+                "end": 2.02
+              },
+              {
+                "text": "Triệu",
+                "start": 2.02,
+                "end": 2.28
+              },
+              {
+                "text": "đã",
+                "start": 2.28,
+                "end": 2.48
+              },
+              {
+                "text": "trở",
+                "start": 2.48,
+                "end": 2.68
+              },
+              {
+                "text": "thành",
+                "start": 2.68,
+                "end": 2.86
+              },
+              {
+                "text": "một",
+                "start": 2.86,
+                "end": 3.02
+              },
+              {
+                "text": "đề",
+                "start": 3.02,
+                "end": 3.2
+              },
+              {
+                "text": "tài",
+                "start": 3.2,
+                "end": 3.4
+              },
+              {
+                "text": "tranh",
+                "start": 3.4,
+                "end": 3.64
+              },
+              {
+                "text": "luận",
+                "start": 3.64,
+                "end": 3.84
+              },
+              {
+                "text": "lớn",
+                "start": 3.84,
+                "end": 4.16
+              },
+              {
+                "text": "trong",
+                "start": 4.16,
+                "end": 4.48
+              },
+              {
+                "text": "giới",
+                "start": 4.48,
+                "end": 4.7
+              },
+              {
+                "text": "sử",
+                "start": 4.7,
+                "end": 4.9
+              },
+              {
+                "text": "học",
+                "start": 4.9,
+                "end": 5.12
+              },
+              {
+                "text": "Việt",
+                "start": 5.12,
+                "end": 5.3
+              },
+              {
+                "text": "Nam.",
+                "start": 5.3,
+                "end": 5.74
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 12.2,
+          "to": 17.96,
+          "text": "Các sử gia thời phong kiến như Lê Văn Hưu hay Ngô Sĩ Liên từng xem nhà Triệu là một triều đại chính thống dựng nước.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/8ae7948bcb17.mp3",
+            "duration": 5.512,
+            "words": [
+              {
+                "text": "Các",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "sử",
+                "start": 0.14,
+                "end": 0.28
+              },
+              {
+                "text": "gia",
+                "start": 0.28,
+                "end": 0.46
+              },
+              {
+                "text": "thời",
+                "start": 0.46,
+                "end": 0.66
+              },
+              {
+                "text": "phong",
+                "start": 0.66,
+                "end": 0.88
+              },
+              {
+                "text": "kiến",
+                "start": 0.88,
+                "end": 1.12
+              },
+              {
+                "text": "như",
+                "start": 1.12,
+                "end": 1.36
+              },
+              {
+                "text": "Lê",
+                "start": 1.36,
+                "end": 1.56
+              },
+              {
+                "text": "Văn",
+                "start": 1.56,
+                "end": 1.7
+              },
+              {
+                "text": "Hiu",
+                "start": 1.7,
+                "end": 1.9
+              },
+              {
+                "text": "hay",
+                "start": 1.9,
+                "end": 2.08
+              },
+              {
+                "text": "Ngô",
+                "start": 2.08,
+                "end": 2.28
+              },
+              {
+                "text": "Sĩ",
+                "start": 2.28,
+                "end": 2.44
+              },
+              {
+                "text": "Liên",
+                "start": 2.44,
+                "end": 2.68
+              },
+              {
+                "text": "từng",
+                "start": 2.68,
+                "end": 2.92
+              },
+              {
+                "text": "xem",
+                "start": 2.92,
+                "end": 3.1
+              },
+              {
+                "text": "nhà",
+                "start": 3.1,
+                "end": 3.26
+              },
+              {
+                "text": "triệu",
+                "start": 3.26,
+                "end": 3.54
+              },
+              {
+                "text": "là",
+                "start": 3.54,
+                "end": 3.98
+              },
+              {
+                "text": "một",
+                "start": 3.98,
+                "end": 4.12
+              },
+              {
+                "text": "triều",
+                "start": 4.12,
+                "end": 4.3
+              },
+              {
+                "text": "đại",
+                "start": 4.3,
+                "end": 4.48
+              },
+              {
+                "text": "chính",
+                "start": 4.48,
+                "end": 4.66
+              },
+              {
+                "text": "thống",
+                "start": 4.66,
+                "end": 4.96
+              },
+              {
+                "text": "dựng",
+                "start": 4.96,
+                "end": 5.28
+              },
+              {
+                "text": "nước.",
+                "start": 5.28,
+                "end": 6
+              }
+            ],
+            "cer": 0.009
+          }
+        },
+        {
+          "from": 22.8,
+          "to": 29.49,
+          "text": "Tuy nhiên, các nhà nghiên cứu hiện đại khẳng định Triệu Đà là kẻ xâm lược gốc phương Bắc, mở đầu cho thời kỳ mất độc lập tự chủ.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/e3927769f8a8.mp3",
+            "duration": 6.442,
+            "words": [
+              {
+                "text": "Tuy",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "nhiên,",
+                "start": 0.16,
+                "end": 0.62
+              },
+              {
+                "text": "các",
+                "start": 0.62,
+                "end": 0.9
+              },
+              {
+                "text": "nhà",
+                "start": 0.9,
+                "end": 1.06
+              },
+              {
+                "text": "nghiên",
+                "start": 1.06,
+                "end": 1.26
+              },
+              {
+                "text": "cứu",
+                "start": 1.26,
+                "end": 1.46
+              },
+              {
+                "text": "hiện",
+                "start": 1.46,
+                "end": 1.64
+              },
+              {
+                "text": "đại",
+                "start": 1.64,
+                "end": 1.82
+              },
+              {
+                "text": "khẳng",
+                "start": 1.82,
+                "end": 2.1
+              },
+              {
+                "text": "định",
+                "start": 2.1,
+                "end": 2.26
+              },
+              {
+                "text": "Triệu",
+                "start": 2.26,
+                "end": 2.48
+              },
+              {
+                "text": "Đà",
+                "start": 2.48,
+                "end": 2.7
+              },
+              {
+                "text": "là",
+                "start": 2.7,
+                "end": 2.92
+              },
+              {
+                "text": "kẻ",
+                "start": 2.92,
+                "end": 3.14
+              },
+              {
+                "text": "xâm",
+                "start": 3.14,
+                "end": 3.32
+              },
+              {
+                "text": "lược",
+                "start": 3.32,
+                "end": 3.5
+              },
+              {
+                "text": "gốc",
+                "start": 3.5,
+                "end": 3.68
+              },
+              {
+                "text": "phương",
+                "start": 3.68,
+                "end": 3.88
+              },
+              {
+                "text": "Bắc",
+                "start": 3.88,
+                "end": 4.1
+              },
+              {
+                "text": "mở",
+                "start": 4.1,
+                "end": 4.4
+              },
+              {
+                "text": "đầu",
+                "start": 4.4,
+                "end": 4.6
+              },
+              {
+                "text": "cho",
+                "start": 4.6,
+                "end": 4.8
+              },
+              {
+                "text": "thời",
+                "start": 4.8,
+                "end": 4.96
+              },
+              {
+                "text": "kỳ",
+                "start": 4.96,
+                "end": 5.18
+              },
+              {
+                "text": "mất",
+                "start": 5.18,
+                "end": 5.42
+              },
+              {
+                "text": "độc",
+                "start": 5.42,
+                "end": 5.6
+              },
+              {
+                "text": "lập",
+                "start": 5.6,
+                "end": 5.8
+              },
+              {
+                "text": "tự",
+                "start": 5.8,
+                "end": 6.08
+              },
+              {
+                "text": "chủ.",
+                "start": 6.08,
+                "end": 6.72
+              }
+            ],
+            "cer": 0
+          }
+        }
+      ],
+      "music": "a-dong-asianoriental2"
+    },
+    {
+      "id": "c1-thoa-hiep-lac-tuong",
+      "phase": "nha-trieu-va-nam-viet",
+      "title": "Chương 1: Nhà Triệu và nước Nam Việt",
+      "durationInFrames": 957,
+      "notes": "Chính sách duy trì Lạc tướng của nhà Triệu",
+      "cues": [
+        {
+          "from": 1,
+          "to": 6.57,
+          "text": "Dưới thời nhà Triệu, chính quyền Nam Việt chưa thể can thiệp sâu vào cấu trúc xã hội truyền thống của làng bản người Việt.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/ba79073f8e3f.mp3",
+            "duration": 5.317,
+            "words": [
+              {
+                "text": "Dưới",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "thời",
+                "start": 0.18,
+                "end": 0.34
+              },
+              {
+                "text": "nhà",
+                "start": 0.34,
+                "end": 0.5
+              },
+              {
+                "text": "Triệu,",
+                "start": 0.5,
+                "end": 1.02
+              },
+              {
+                "text": "chính",
+                "start": 1.02,
+                "end": 1.12
+              },
+              {
+                "text": "quyền",
+                "start": 1.12,
+                "end": 1.34
+              },
+              {
+                "text": "Nam",
+                "start": 1.34,
+                "end": 1.5
+              },
+              {
+                "text": "Việt",
+                "start": 1.5,
+                "end": 1.68
+              },
+              {
+                "text": "chưa",
+                "start": 1.68,
+                "end": 2
+              },
+              {
+                "text": "thể",
+                "start": 2,
+                "end": 2.22
+              },
+              {
+                "text": "can",
+                "start": 2.22,
+                "end": 2.38
+              },
+              {
+                "text": "thiệp",
+                "start": 2.38,
+                "end": 2.62
+              },
+              {
+                "text": "sâu",
+                "start": 2.62,
+                "end": 2.88
+              },
+              {
+                "text": "vào",
+                "start": 2.88,
+                "end": 3.04
+              },
+              {
+                "text": "cấu",
+                "start": 3.04,
+                "end": 3.26
+              },
+              {
+                "text": "trúc",
+                "start": 3.26,
+                "end": 3.42
+              },
+              {
+                "text": "xã",
+                "start": 3.42,
+                "end": 3.62
+              },
+              {
+                "text": "hội",
+                "start": 3.62,
+                "end": 3.78
+              },
+              {
+                "text": "truyền",
+                "start": 3.78,
+                "end": 4.06
+              },
+              {
+                "text": "thống",
+                "start": 4.06,
+                "end": 4.26
+              },
+              {
+                "text": "của",
+                "start": 4.26,
+                "end": 4.48
+              },
+              {
+                "text": "làng",
+                "start": 4.48,
+                "end": 4.68
+              },
+              {
+                "text": "bản",
+                "start": 4.68,
+                "end": 4.8
+              },
+              {
+                "text": "người",
+                "start": 4.8,
+                "end": 5
+              },
+              {
+                "text": "Việt.",
+                "start": 5,
+                "end": 5.8
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 11.2,
+          "to": 17.92,
+          "text": "Họ vẫn cho duy trì chế độ Lạc tướng cha truyền con nối, để các thủ lĩnh bản địa tự cai quản dân chúng và thu nộp cống vật.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/2010adaf50e1.mp3",
+            "duration": 6.469,
+            "words": [
+              {
+                "text": "Họ",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "vẫn",
+                "start": 0.2,
+                "end": 0.4
+              },
+              {
+                "text": "cho",
+                "start": 0.4,
+                "end": 0.56
+              },
+              {
+                "text": "duy",
+                "start": 0.56,
+                "end": 0.72
+              },
+              {
+                "text": "trì",
+                "start": 0.72,
+                "end": 0.96
+              },
+              {
+                "text": "chế",
+                "start": 0.96,
+                "end": 1.16
+              },
+              {
+                "text": "độ",
+                "start": 1.16,
+                "end": 1.28
+              },
+              {
+                "text": "lạc",
+                "start": 1.28,
+                "end": 1.58
+              },
+              {
+                "text": "tướng",
+                "start": 1.58,
+                "end": 1.76
+              },
+              {
+                "text": "tra",
+                "start": 1.76,
+                "end": 1.9
+              },
+              {
+                "text": "truyền",
+                "start": 1.9,
+                "end": 2.2
+              },
+              {
+                "text": "con",
+                "start": 2.2,
+                "end": 2.38
+              },
+              {
+                "text": "nối",
+                "start": 2.38,
+                "end": 2.62
+              },
+              {
+                "text": "Để",
+                "start": 3,
+                "end": 3.2
+              },
+              {
+                "text": "các",
+                "start": 3.2,
+                "end": 3.34
+              },
+              {
+                "text": "thủ",
+                "start": 3.34,
+                "end": 3.52
+              },
+              {
+                "text": "lĩnh",
+                "start": 3.52,
+                "end": 3.74
+              },
+              {
+                "text": "bản",
+                "start": 3.74,
+                "end": 3.96
+              },
+              {
+                "text": "địa",
+                "start": 3.96,
+                "end": 4.2
+              },
+              {
+                "text": "tự",
+                "start": 4.2,
+                "end": 4.38
+              },
+              {
+                "text": "cai",
+                "start": 4.38,
+                "end": 4.6
+              },
+              {
+                "text": "quản",
+                "start": 4.6,
+                "end": 4.84
+              },
+              {
+                "text": "dân",
+                "start": 4.84,
+                "end": 5.04
+              },
+              {
+                "text": "chúng",
+                "start": 5.04,
+                "end": 5.24
+              },
+              {
+                "text": "và",
+                "start": 5.24,
+                "end": 5.6
+              },
+              {
+                "text": "thu",
+                "start": 5.6,
+                "end": 5.8
+              },
+              {
+                "text": "nộp",
+                "start": 5.8,
+                "end": 6.02
+              },
+              {
+                "text": "cống",
+                "start": 6.02,
+                "end": 6.18
+              },
+              {
+                "text": "vật",
+                "start": 6.18,
+                "end": 6.4
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 21.8,
+          "to": 28.38,
+          "text": "Sử sách ghi nhận Triệu Đà ban ấn tín phong chức nhưng ngầm cài cắm quan lại giám sát, chuẩn bị cho những biến động lớn hơn.",
+          "khoanhKhac": {
+            "ten": "Triệu Đà khống chế Lạc tướng",
+            "truoc": "Các Lạc tướng nắm quyền độc lập tự chủ tại các bộ",
+            "sau": "Triệu Đà ban ấn tín ngầm cài cắm quan lại giám sát"
+          },
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/591dfe07bdfd.mp3",
+            "duration": 6.329,
+            "words": [
+              {
+                "text": "Sử",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "sách",
+                "start": 0.2,
+                "end": 0.38
+              },
+              {
+                "text": "ghi",
+                "start": 0.38,
+                "end": 0.58
+              },
+              {
+                "text": "nhận",
+                "start": 0.58,
+                "end": 0.78
+              },
+              {
+                "text": "triệu",
+                "start": 0.78,
+                "end": 1.02
+              },
+              {
+                "text": "đà",
+                "start": 1.02,
+                "end": 1.16
+              },
+              {
+                "text": "ban",
+                "start": 1.16,
+                "end": 1.34
+              },
+              {
+                "text": "ấn",
+                "start": 1.34,
+                "end": 1.48
+              },
+              {
+                "text": "tín",
+                "start": 1.48,
+                "end": 1.74
+              },
+              {
+                "text": "phong",
+                "start": 1.74,
+                "end": 1.96
+              },
+              {
+                "text": "trức,",
+                "start": 1.96,
+                "end": 2.36
+              },
+              {
+                "text": "nhưng",
+                "start": 2.36,
+                "end": 2.62
+              },
+              {
+                "text": "ngầm",
+                "start": 2.62,
+                "end": 2.86
+              },
+              {
+                "text": "cải",
+                "start": 2.86,
+                "end": 3.1
+              },
+              {
+                "text": "cám",
+                "start": 3.1,
+                "end": 3.36
+              },
+              {
+                "text": "quan",
+                "start": 3.36,
+                "end": 3.56
+              },
+              {
+                "text": "lại",
+                "start": 3.56,
+                "end": 3.78
+              },
+              {
+                "text": "giám",
+                "start": 3.78,
+                "end": 3.98
+              },
+              {
+                "text": "sát,",
+                "start": 3.98,
+                "end": 4.56
+              },
+              {
+                "text": "chuẩn",
+                "start": 4.56,
+                "end": 4.76
+              },
+              {
+                "text": "bị",
+                "start": 4.76,
+                "end": 4.88
+              },
+              {
+                "text": "cho",
+                "start": 4.88,
+                "end": 5.06
+              },
+              {
+                "text": "những",
+                "start": 5.06,
+                "end": 5.22
+              },
+              {
+                "text": "biến",
+                "start": 5.22,
+                "end": 5.4
+              },
+              {
+                "text": "động",
+                "start": 5.4,
+                "end": 5.58
+              },
+              {
+                "text": "lớn",
+                "start": 5.58,
+                "end": 5.92
+              },
+              {
+                "text": "hơn.",
+                "start": 5.92,
+                "end": 6.3
+              }
+            ],
+            "cer": 0.017
+          }
+        }
+      ],
+      "music": "a-dong-asianoriental2"
+    },
+    {
+      "id": "c2-de-che-han-vu-de",
+      "phase": "nha-han-thon-tinh",
+      "title": "Chương 2: Nhà Hán thôn tính",
+      "durationInFrames": 984,
+      "notes": "Hán Vũ Đế lên ngôi và tham vọng bành trướng về phương Nam",
+      "cues": [
+        {
+          "from": 1,
+          "to": 7.39,
+          "text": "Ở phương Bắc, đế chế Tây Hán bước vào thời kỳ cực thịnh dưới sự trị vì của Hán Vũ Đế Lưu Triệt đầy tham vọng bành trướng.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/8e39fed14fb3.mp3",
+            "duration": 6.139,
+            "words": [
+              {
+                "text": "Ở",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "phương",
+                "start": 0.16,
+                "end": 0.36
+              },
+              {
+                "text": "Bắc,",
+                "start": 0.36,
+                "end": 0.7
+              },
+              {
+                "text": "đế",
+                "start": 0.7,
+                "end": 0.82
+              },
+              {
+                "text": "chế",
+                "start": 0.82,
+                "end": 1
+              },
+              {
+                "text": "Tây",
+                "start": 1,
+                "end": 1.16
+              },
+              {
+                "text": "Hán",
+                "start": 1.16,
+                "end": 1.38
+              },
+              {
+                "text": "bước",
+                "start": 1.38,
+                "end": 1.62
+              },
+              {
+                "text": "vào",
+                "start": 1.62,
+                "end": 1.74
+              },
+              {
+                "text": "thời",
+                "start": 1.74,
+                "end": 1.9
+              },
+              {
+                "text": "kỳ",
+                "start": 1.9,
+                "end": 2.08
+              },
+              {
+                "text": "cực",
+                "start": 2.08,
+                "end": 2.32
+              },
+              {
+                "text": "thịnh",
+                "start": 2.32,
+                "end": 2.54
+              },
+              {
+                "text": "dưới",
+                "start": 2.54,
+                "end": 2.74
+              },
+              {
+                "text": "sự",
+                "start": 2.74,
+                "end": 2.92
+              },
+              {
+                "text": "trị",
+                "start": 2.92,
+                "end": 3.14
+              },
+              {
+                "text": "vì",
+                "start": 3.14,
+                "end": 3.44
+              },
+              {
+                "text": "của",
+                "start": 3.44,
+                "end": 3.66
+              },
+              {
+                "text": "Hán",
+                "start": 3.66,
+                "end": 3.86
+              },
+              {
+                "text": "vũ",
+                "start": 3.86,
+                "end": 4.08
+              },
+              {
+                "text": "đế",
+                "start": 4.08,
+                "end": 4.26
+              },
+              {
+                "text": "lưu",
+                "start": 4.26,
+                "end": 4.6
+              },
+              {
+                "text": "triệt",
+                "start": 4.6,
+                "end": 4.78
+              },
+              {
+                "text": "đầy",
+                "start": 4.78,
+                "end": 5.04
+              },
+              {
+                "text": "tham",
+                "start": 5.04,
+                "end": 5.28
+              },
+              {
+                "text": "vọng",
+                "start": 5.28,
+                "end": 5.48
+              },
+              {
+                "text": "bành",
+                "start": 5.48,
+                "end": 5.68
+              },
+              {
+                "text": "trướng.",
+                "start": 5.68,
+                "end": 6.42
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 12.2,
+          "to": 18.66,
+          "text": "Sau khi bình định nhiều vùng đất biên cương, hoàng đế nhà Hán chuyển hướng dòm ngó xuống phương Nam, quyết tâm thôn tính Nam Việt.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/5b6878eb7e7c.mp3",
+            "duration": 6.212,
+            "words": [
+              {
+                "text": "Sau",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "khi",
+                "start": 0.18,
+                "end": 0.4
+              },
+              {
+                "text": "bình",
+                "start": 0.4,
+                "end": 0.64
+              },
+              {
+                "text": "định",
+                "start": 0.64,
+                "end": 0.84
+              },
+              {
+                "text": "nhiều",
+                "start": 0.84,
+                "end": 1.04
+              },
+              {
+                "text": "vùng",
+                "start": 1.04,
+                "end": 1.22
+              },
+              {
+                "text": "đất",
+                "start": 1.22,
+                "end": 1.4
+              },
+              {
+                "text": "biên",
+                "start": 1.4,
+                "end": 1.58
+              },
+              {
+                "text": "cương",
+                "start": 1.58,
+                "end": 1.82
+              },
+              {
+                "text": "Hoàng",
+                "start": 2.14,
+                "end": 2.38
+              },
+              {
+                "text": "đế",
+                "start": 2.38,
+                "end": 2.56
+              },
+              {
+                "text": "nhà",
+                "start": 2.56,
+                "end": 2.78
+              },
+              {
+                "text": "Hán",
+                "start": 2.78,
+                "end": 2.96
+              },
+              {
+                "text": "chuyển",
+                "start": 2.96,
+                "end": 3.22
+              },
+              {
+                "text": "hướng",
+                "start": 3.22,
+                "end": 3.44
+              },
+              {
+                "text": "dòm",
+                "start": 3.44,
+                "end": 3.74
+              },
+              {
+                "text": "ngó",
+                "start": 3.74,
+                "end": 3.88
+              },
+              {
+                "text": "xuống",
+                "start": 3.88,
+                "end": 4.14
+              },
+              {
+                "text": "phương",
+                "start": 4.14,
+                "end": 4.32
+              },
+              {
+                "text": "Nam",
+                "start": 4.32,
+                "end": 4.52
+              },
+              {
+                "text": "Quyết",
+                "start": 4.84,
+                "end": 5.1
+              },
+              {
+                "text": "tâm",
+                "start": 5.1,
+                "end": 5.3
+              },
+              {
+                "text": "thôn",
+                "start": 5.3,
+                "end": 5.54
+              },
+              {
+                "text": "tính",
+                "start": 5.54,
+                "end": 5.72
+              },
+              {
+                "text": "Nam",
+                "start": 5.72,
+                "end": 5.92
+              },
+              {
+                "text": "Việt",
+                "start": 5.92,
+                "end": 6.1
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 22.8,
+          "to": 29.28,
+          "text": "Triều đình nhà Hán liên tục gây áp lực ngoại giao, buộc các đời vua Triệu phải xưng thần và sang kinh đô Trường An triều kiến.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/39249090233f.mp3",
+            "duration": 6.229,
+            "words": [
+              {
+                "text": "Triều",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "đình",
+                "start": 0.18,
+                "end": 0.34
+              },
+              {
+                "text": "nhà",
+                "start": 0.34,
+                "end": 0.5
+              },
+              {
+                "text": "Hán",
+                "start": 0.5,
+                "end": 0.68
+              },
+              {
+                "text": "liên",
+                "start": 0.68,
+                "end": 0.94
+              },
+              {
+                "text": "tục",
+                "start": 0.94,
+                "end": 1.12
+              },
+              {
+                "text": "gây",
+                "start": 1.12,
+                "end": 1.36
+              },
+              {
+                "text": "áp",
+                "start": 1.36,
+                "end": 1.56
+              },
+              {
+                "text": "lực",
+                "start": 1.56,
+                "end": 1.72
+              },
+              {
+                "text": "ngoại",
+                "start": 1.72,
+                "end": 1.94
+              },
+              {
+                "text": "giao,",
+                "start": 1.94,
+                "end": 2.5
+              },
+              {
+                "text": "buộc",
+                "start": 2.5,
+                "end": 2.74
+              },
+              {
+                "text": "các",
+                "start": 2.74,
+                "end": 2.9
+              },
+              {
+                "text": "đời",
+                "start": 2.9,
+                "end": 3.1
+              },
+              {
+                "text": "vua",
+                "start": 3.1,
+                "end": 3.34
+              },
+              {
+                "text": "triệu",
+                "start": 3.34,
+                "end": 3.6
+              },
+              {
+                "text": "phải",
+                "start": 3.6,
+                "end": 3.82
+              },
+              {
+                "text": "xưng",
+                "start": 3.82,
+                "end": 4.06
+              },
+              {
+                "text": "thần",
+                "start": 4.06,
+                "end": 4.32
+              },
+              {
+                "text": "và",
+                "start": 4.32,
+                "end": 4.58
+              },
+              {
+                "text": "sang",
+                "start": 4.58,
+                "end": 4.78
+              },
+              {
+                "text": "kinh",
+                "start": 4.78,
+                "end": 5
+              },
+              {
+                "text": "đô",
+                "start": 5,
+                "end": 5.18
+              },
+              {
+                "text": "trường",
+                "start": 5.18,
+                "end": 5.4
+              },
+              {
+                "text": "An",
+                "start": 5.4,
+                "end": 5.6
+              },
+              {
+                "text": "Triều",
+                "start": 5.6,
+                "end": 5.82
+              },
+              {
+                "text": "Kiến.",
+                "start": 5.82,
+                "end": 6.62
+              }
+            ],
+            "cer": 0
+          }
+        }
+      ],
+      "music": "cang-thang-tension"
+    },
+    {
+      "id": "c2-loan-cung-dinh-nam-viet",
+      "phase": "nha-han-thon-tinh",
+      "title": "Chương 2: Nhà Hán thôn tính",
+      "durationInFrames": 1003,
+      "notes": "Cung đình Nam Việt khủng hoảng, Cù Thái hậu và Thừa tướng Lữ Gia",
+      "cues": [
+        {
+          "from": 1,
+          "to": 7.27,
+          "text": "Nội bộ cung đình Nam Việt rơi vào khủng hoảng sâu sắc khi Triệu Minh Vương qua đời, để lại vua nhỏ Triệu Hưng mới nối ngôi.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/2d24b3457bde.mp3",
+            "duration": 6.02,
+            "words": [
+              {
+                "text": "Nội",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "bộ",
+                "start": 0.2,
+                "end": 0.36
+              },
+              {
+                "text": "cung",
+                "start": 0.36,
+                "end": 0.54
+              },
+              {
+                "text": "đình",
+                "start": 0.54,
+                "end": 0.7
+              },
+              {
+                "text": "Nam",
+                "start": 0.7,
+                "end": 0.9
+              },
+              {
+                "text": "Việt",
+                "start": 0.9,
+                "end": 1.08
+              },
+              {
+                "text": "rơi",
+                "start": 1.08,
+                "end": 1.54
+              },
+              {
+                "text": "vào",
+                "start": 1.54,
+                "end": 1.66
+              },
+              {
+                "text": "khủng",
+                "start": 1.66,
+                "end": 1.88
+              },
+              {
+                "text": "hoảng",
+                "start": 1.88,
+                "end": 2.06
+              },
+              {
+                "text": "sâu",
+                "start": 2.06,
+                "end": 2.28
+              },
+              {
+                "text": "sắc",
+                "start": 2.28,
+                "end": 2.5
+              },
+              {
+                "text": "khi",
+                "start": 2.5,
+                "end": 2.74
+              },
+              {
+                "text": "Triệu",
+                "start": 2.74,
+                "end": 2.94
+              },
+              {
+                "text": "Minh",
+                "start": 2.94,
+                "end": 3.12
+              },
+              {
+                "text": "Vương",
+                "start": 3.12,
+                "end": 3.32
+              },
+              {
+                "text": "qua",
+                "start": 3.32,
+                "end": 3.5
+              },
+              {
+                "text": "đời,",
+                "start": 3.5,
+                "end": 3.94
+              },
+              {
+                "text": "để",
+                "start": 3.94,
+                "end": 4.16
+              },
+              {
+                "text": "lại",
+                "start": 4.16,
+                "end": 4.34
+              },
+              {
+                "text": "vua",
+                "start": 4.34,
+                "end": 4.54
+              },
+              {
+                "text": "nhỏ",
+                "start": 4.54,
+                "end": 4.76
+              },
+              {
+                "text": "Triệu",
+                "start": 4.76,
+                "end": 5
+              },
+              {
+                "text": "Hưng",
+                "start": 5,
+                "end": 5.16
+              },
+              {
+                "text": "mới",
+                "start": 5.16,
+                "end": 5.42
+              },
+              {
+                "text": "núi",
+                "start": 5.42,
+                "end": 5.64
+              },
+              {
+                "text": "ngôi.",
+                "start": 5.64,
+                "end": 6.5
+              }
+            ],
+            "cer": 0.008
+          }
+        },
+        {
+          "from": 11.8,
+          "to": 18.77,
+          "text": "Cù Thái hậu vốn là người Hán, lại tư thông với sứ giả nhà Hán là An Quốc Thiếu Quý, nung nấu ý định dâng nước Nam Việt cho Hán triều.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/fe07e1bb9fcf.mp3",
+            "duration": 6.719,
+            "words": [
+              {
+                "text": "Của",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "Thái",
+                "start": 0.14,
+                "end": 0.34
+              },
+              {
+                "text": "Hậu",
+                "start": 0.34,
+                "end": 0.52
+              },
+              {
+                "text": "vốn",
+                "start": 0.52,
+                "end": 0.76
+              },
+              {
+                "text": "là",
+                "start": 0.76,
+                "end": 0.9
+              },
+              {
+                "text": "người",
+                "start": 0.9,
+                "end": 1.06
+              },
+              {
+                "text": "Hán,",
+                "start": 1.06,
+                "end": 1.46
+              },
+              {
+                "text": "lại",
+                "start": 1.46,
+                "end": 1.64
+              },
+              {
+                "text": "tư",
+                "start": 1.64,
+                "end": 1.82
+              },
+              {
+                "text": "thông",
+                "start": 1.82,
+                "end": 2.04
+              },
+              {
+                "text": "với",
+                "start": 2.04,
+                "end": 2.26
+              },
+              {
+                "text": "sứ",
+                "start": 2.26,
+                "end": 2.46
+              },
+              {
+                "text": "giả",
+                "start": 2.46,
+                "end": 2.66
+              },
+              {
+                "text": "nhà",
+                "start": 2.66,
+                "end": 2.8
+              },
+              {
+                "text": "Hán",
+                "start": 2.8,
+                "end": 3.06
+              },
+              {
+                "text": "là",
+                "start": 3.06,
+                "end": 3.3
+              },
+              {
+                "text": "An",
+                "start": 3.3,
+                "end": 3.48
+              },
+              {
+                "text": "Quốc",
+                "start": 3.48,
+                "end": 3.68
+              },
+              {
+                "text": "Thiếu",
+                "start": 3.68,
+                "end": 3.94
+              },
+              {
+                "text": "Quý,",
+                "start": 3.94,
+                "end": 4.48
+              },
+              {
+                "text": "nung",
+                "start": 4.48,
+                "end": 4.6
+              },
+              {
+                "text": "nấu",
+                "start": 4.6,
+                "end": 4.8
+              },
+              {
+                "text": "ý",
+                "start": 4.8,
+                "end": 4.96
+              },
+              {
+                "text": "định",
+                "start": 4.96,
+                "end": 5.12
+              },
+              {
+                "text": "dân",
+                "start": 5.12,
+                "end": 5.34
+              },
+              {
+                "text": "nước",
+                "start": 5.34,
+                "end": 5.5
+              },
+              {
+                "text": "Nam",
+                "start": 5.5,
+                "end": 5.66
+              },
+              {
+                "text": "Việt",
+                "start": 5.66,
+                "end": 5.84
+              },
+              {
+                "text": "cho",
+                "start": 5.84,
+                "end": 6.12
+              },
+              {
+                "text": "Hán",
+                "start": 6.12,
+                "end": 6.3
+              },
+              {
+                "text": "Triều.",
+                "start": 6.3,
+                "end": 6.94
+              }
+            ],
+            "cer": 0.023
+          }
+        },
+        {
+          "from": 23.2,
+          "to": 29.93,
+          "text": "Hành động phản trắc này vấp phải sự chống cự quyết liệt của Thừa tướng Lữ Gia, một đại thần kiên quyết bảo vệ nền tự chủ phương Nam.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/2f525b9f1b65.mp3",
+            "duration": 6.484,
+            "words": [
+              {
+                "text": "Hành",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "động",
+                "start": 0.2,
+                "end": 0.36
+              },
+              {
+                "text": "phản",
+                "start": 0.36,
+                "end": 0.56
+              },
+              {
+                "text": "chắc",
+                "start": 0.56,
+                "end": 0.74
+              },
+              {
+                "text": "này",
+                "start": 0.74,
+                "end": 0.92
+              },
+              {
+                "text": "vấp",
+                "start": 0.92,
+                "end": 1.16
+              },
+              {
+                "text": "phải",
+                "start": 1.16,
+                "end": 1.32
+              },
+              {
+                "text": "sự",
+                "start": 1.32,
+                "end": 1.5
+              },
+              {
+                "text": "chống",
+                "start": 1.5,
+                "end": 1.68
+              },
+              {
+                "text": "cự",
+                "start": 1.68,
+                "end": 1.86
+              },
+              {
+                "text": "quyết",
+                "start": 1.86,
+                "end": 2.1
+              },
+              {
+                "text": "liệt",
+                "start": 2.1,
+                "end": 2.3
+              },
+              {
+                "text": "của",
+                "start": 2.3,
+                "end": 2.52
+              },
+              {
+                "text": "Thừa",
+                "start": 2.52,
+                "end": 2.74
+              },
+              {
+                "text": "tướng",
+                "start": 2.74,
+                "end": 3
+              },
+              {
+                "text": "Lữ",
+                "start": 3,
+                "end": 3.18
+              },
+              {
+                "text": "Gia,",
+                "start": 3.18,
+                "end": 3.7
+              },
+              {
+                "text": "một",
+                "start": 3.7,
+                "end": 3.98
+              },
+              {
+                "text": "đại",
+                "start": 3.98,
+                "end": 4.16
+              },
+              {
+                "text": "thần",
+                "start": 4.16,
+                "end": 4.36
+              },
+              {
+                "text": "kiên",
+                "start": 4.36,
+                "end": 4.62
+              },
+              {
+                "text": "quyết",
+                "start": 4.62,
+                "end": 4.84
+              },
+              {
+                "text": "bảo",
+                "start": 4.84,
+                "end": 5.08
+              },
+              {
+                "text": "vệ",
+                "start": 5.08,
+                "end": 5.3
+              },
+              {
+                "text": "nền",
+                "start": 5.3,
+                "end": 5.52
+              },
+              {
+                "text": "tự",
+                "start": 5.52,
+                "end": 5.7
+              },
+              {
+                "text": "chủ",
+                "start": 5.7,
+                "end": 5.9
+              },
+              {
+                "text": "phương",
+                "start": 5.9,
+                "end": 6.14
+              },
+              {
+                "text": "Nam.",
+                "start": 6.14,
+                "end": 6.8
+              }
+            ],
+            "cer": 0
+          }
+        }
+      ],
+      "music": "cang-thang-tension"
+    },
+    {
+      "id": "c2-chien-hoa-nam-111-tcn",
+      "phase": "nha-han-thon-tinh",
+      "title": "Chương 2: Nhà Hán thôn tính",
+      "durationInFrames": 983,
+      "notes": "Đại chiến năm 111 TCN, Phiên Ngung thất thủ",
+      "cues": [
+        {
+          "from": 1,
+          "to": 8.25,
+          "text": "Lấy cớ Lữ Gia phế truất Cù Thái hậu, mùa đông năm 111 trước Công nguyên, Hán Vũ Đế đã phát động cuộc chiến tranh xâm lược quy mô lớn.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/dd7dd35ac41c.mp3",
+            "duration": 7,
+            "words": [
+              {
+                "text": "Lấy",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "cớ",
+                "start": 0.18,
+                "end": 0.34
+              },
+              {
+                "text": "lữ",
+                "start": 0.34,
+                "end": 0.5
+              },
+              {
+                "text": "ra",
+                "start": 0.5,
+                "end": 0.7
+              },
+              {
+                "text": "phía",
+                "start": 0.7,
+                "end": 0.92
+              },
+              {
+                "text": "chốt",
+                "start": 0.92,
+                "end": 1.1
+              },
+              {
+                "text": "cụ",
+                "start": 1.1,
+                "end": 1.28
+              },
+              {
+                "text": "Thái",
+                "start": 1.28,
+                "end": 1.52
+              },
+              {
+                "text": "Hậu,",
+                "start": 1.52,
+                "end": 1.9
+              },
+              {
+                "text": "mùa",
+                "start": 1.9,
+                "end": 2.14
+              },
+              {
+                "text": "đông",
+                "start": 2.14,
+                "end": 2.3
+              },
+              {
+                "text": "năm",
+                "start": 2.3,
+                "end": 2.46
+              },
+              {
+                "text": "111",
+                "start": 2.46,
+                "end": 3.12
+              },
+              {
+                "text": "trước",
+                "start": 3.12,
+                "end": 3.36
+              },
+              {
+                "text": "công",
+                "start": 3.36,
+                "end": 3.54
+              },
+              {
+                "text": "nguyên,",
+                "start": 3.54,
+                "end": 3.98
+              },
+              {
+                "text": "Hán",
+                "start": 3.98,
+                "end": 4.18
+              },
+              {
+                "text": "Vũ",
+                "start": 4.18,
+                "end": 4.38
+              },
+              {
+                "text": "Đế",
+                "start": 4.38,
+                "end": 4.58
+              },
+              {
+                "text": "đã",
+                "start": 4.58,
+                "end": 4.8
+              },
+              {
+                "text": "phát",
+                "start": 4.8,
+                "end": 5.04
+              },
+              {
+                "text": "động",
+                "start": 5.04,
+                "end": 5.18
+              },
+              {
+                "text": "cuộc",
+                "start": 5.18,
+                "end": 5.4
+              },
+              {
+                "text": "chiến",
+                "start": 5.4,
+                "end": 5.6
+              },
+              {
+                "text": "tranh",
+                "start": 5.6,
+                "end": 5.78
+              },
+              {
+                "text": "xâm",
+                "start": 5.78,
+                "end": 5.98
+              },
+              {
+                "text": "lược",
+                "start": 5.98,
+                "end": 6.18
+              },
+              {
+                "text": "quy",
+                "start": 6.18,
+                "end": 6.38
+              },
+              {
+                "text": "mô",
+                "start": 6.38,
+                "end": 6.6
+              },
+              {
+                "text": "lớn.",
+                "start": 6.6,
+                "end": 7.24
+              }
+            ],
+            "cer": 0.035
+          }
+        },
+        {
+          "from": 11.2,
+          "to": 17.37,
+          "text": "Các danh tướng nhà Hán là Lộ Bác Đức và Dương Bộc chỉ huy mười vạn đại quân thủy bộ đồng loạt tiến công thẳng vào Nam Việt.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/6fe3b6465b86.mp3",
+            "duration": 5.917,
+            "words": [
+              {
+                "text": "Các",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "danh",
+                "start": 0.14,
+                "end": 0.32
+              },
+              {
+                "text": "tướng",
+                "start": 0.32,
+                "end": 0.5
+              },
+              {
+                "text": "nhà",
+                "start": 0.5,
+                "end": 0.68
+              },
+              {
+                "text": "Hán",
+                "start": 0.68,
+                "end": 0.94
+              },
+              {
+                "text": "là",
+                "start": 0.94,
+                "end": 1.34
+              },
+              {
+                "text": "Lộ",
+                "start": 1.34,
+                "end": 1.52
+              },
+              {
+                "text": "Bắc",
+                "start": 1.52,
+                "end": 1.72
+              },
+              {
+                "text": "Đức",
+                "start": 1.72,
+                "end": 1.92
+              },
+              {
+                "text": "và",
+                "start": 1.92,
+                "end": 2.12
+              },
+              {
+                "text": "Dương",
+                "start": 2.12,
+                "end": 2.36
+              },
+              {
+                "text": "Bộc",
+                "start": 2.36,
+                "end": 2.56
+              },
+              {
+                "text": "chỉ",
+                "start": 2.56,
+                "end": 2.8
+              },
+              {
+                "text": "huy",
+                "start": 2.8,
+                "end": 3.04
+              },
+              {
+                "text": "10",
+                "start": 3.04,
+                "end": 3.24
+              },
+              {
+                "text": "vạn",
+                "start": 3.24,
+                "end": 3.44
+              },
+              {
+                "text": "đại",
+                "start": 3.44,
+                "end": 3.62
+              },
+              {
+                "text": "quân",
+                "start": 3.62,
+                "end": 3.82
+              },
+              {
+                "text": "thủy",
+                "start": 3.82,
+                "end": 4.04
+              },
+              {
+                "text": "bộ",
+                "start": 4.04,
+                "end": 4.22
+              },
+              {
+                "text": "đồng",
+                "start": 4.22,
+                "end": 4.42
+              },
+              {
+                "text": "loạt",
+                "start": 4.42,
+                "end": 4.64
+              },
+              {
+                "text": "tiến",
+                "start": 4.64,
+                "end": 4.86
+              },
+              {
+                "text": "công",
+                "start": 4.86,
+                "end": 5.04
+              },
+              {
+                "text": "thẳng",
+                "start": 5.04,
+                "end": 5.3
+              },
+              {
+                "text": "vào",
+                "start": 5.3,
+                "end": 5.48
+              },
+              {
+                "text": "Nam",
+                "start": 5.48,
+                "end": 5.64
+              },
+              {
+                "text": "Việt.",
+                "start": 5.64,
+                "end": 6.26
+              }
+            ],
+            "cer": 0.008
+          }
+        },
+        {
+          "from": 21.8,
+          "to": 29.25,
+          "text": "Quân Hán phóng hỏa thiêu rụi kinh thành Phiên Ngung, bắt sống Lữ Gia cùng Triệu Kiến Đức, chính thức xóa sổ triều đại nhà Triệu sau gần một thế kỷ.",
+          "khoanhKhac": {
+            "ten": "Kinh thành Phiên Ngung thất thủ",
+            "truoc": "Quân Nam Việt tử thủ bảo vệ vương triều nhà Triệu",
+            "sau": "Phiên Ngung chìm trong biển lửa, triều Triệu cáo chung"
+          },
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/c2408b564f95.mp3",
+            "duration": 7.204,
+            "words": [
+              {
+                "text": "Quân",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "Hán",
+                "start": 0.16,
+                "end": 0.34
+              },
+              {
+                "text": "phóng",
+                "start": 0.34,
+                "end": 0.58
+              },
+              {
+                "text": "hỏa",
+                "start": 0.58,
+                "end": 0.8
+              },
+              {
+                "text": "theo",
+                "start": 0.8,
+                "end": 0.94
+              },
+              {
+                "text": "dụi",
+                "start": 0.94,
+                "end": 1.2
+              },
+              {
+                "text": "kinh",
+                "start": 1.2,
+                "end": 1.42
+              },
+              {
+                "text": "thành",
+                "start": 1.42,
+                "end": 1.56
+              },
+              {
+                "text": "phiên",
+                "start": 1.56,
+                "end": 1.84
+              },
+              {
+                "text": "mung,",
+                "start": 1.84,
+                "end": 2.28
+              },
+              {
+                "text": "bắt",
+                "start": 2.28,
+                "end": 2.6
+              },
+              {
+                "text": "sống",
+                "start": 2.6,
+                "end": 2.8
+              },
+              {
+                "text": "lữ",
+                "start": 2.8,
+                "end": 2.98
+              },
+              {
+                "text": "gia",
+                "start": 2.98,
+                "end": 3.18
+              },
+              {
+                "text": "cùng",
+                "start": 3.18,
+                "end": 3.44
+              },
+              {
+                "text": "Triệu",
+                "start": 3.44,
+                "end": 3.68
+              },
+              {
+                "text": "Kiến",
+                "start": 3.68,
+                "end": 3.86
+              },
+              {
+                "text": "Đức,",
+                "start": 3.86,
+                "end": 4.22
+              },
+              {
+                "text": "chính",
+                "start": 4.22,
+                "end": 4.38
+              },
+              {
+                "text": "thức",
+                "start": 4.38,
+                "end": 4.58
+              },
+              {
+                "text": "xóa",
+                "start": 4.58,
+                "end": 4.84
+              },
+              {
+                "text": "sổ",
+                "start": 4.84,
+                "end": 5.04
+              },
+              {
+                "text": "triều",
+                "start": 5.04,
+                "end": 5.3
+              },
+              {
+                "text": "đại",
+                "start": 5.3,
+                "end": 5.5
+              },
+              {
+                "text": "nhà",
+                "start": 5.5,
+                "end": 5.66
+              },
+              {
+                "text": "Triệu",
+                "start": 5.66,
+                "end": 5.96
+              },
+              {
+                "text": "sau",
+                "start": 5.96,
+                "end": 6.3
+              },
+              {
+                "text": "gần",
+                "start": 6.3,
+                "end": 6.52
+              },
+              {
+                "text": "một",
+                "start": 6.52,
+                "end": 6.7
+              },
+              {
+                "text": "thế",
+                "start": 6.7,
+                "end": 6.84
+              },
+              {
+                "text": "kỷ.",
+                "start": 6.84,
+                "end": 7.18
+              }
+            ],
+            "cer": 0.035
+          }
+        }
+      ],
+      "music": "hung-trang-battle-theme-a"
+    },
+    {
+      "id": "c2-chia-dat-chin-quan",
+      "phase": "nha-han-thon-tinh",
+      "title": "Chương 2: Nhà Hán thôn tính",
+      "durationInFrames": 997,
+      "notes": "Nhà Hán chia đất thành 9 quận, mở màn Bắc thuộc lần 1",
+      "cues": [
+        {
+          "from": 1,
+          "to": 7.71,
+          "text": "Sau khi đánh chiếm Nam Việt vào năm 111 trước Công nguyên, nhà Hán đã chia toàn bộ vùng đất này thành chín quận để cai trị.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/d319c5516870.mp3",
+            "duration": 6.46,
+            "words": [
+              {
+                "text": "Sau",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "khi",
+                "start": 0.16,
+                "end": 0.38
+              },
+              {
+                "text": "đánh",
+                "start": 0.38,
+                "end": 0.56
+              },
+              {
+                "text": "chiếm",
+                "start": 0.56,
+                "end": 0.78
+              },
+              {
+                "text": "Nam",
+                "start": 0.78,
+                "end": 0.96
+              },
+              {
+                "text": "Việt",
+                "start": 0.96,
+                "end": 1.14
+              },
+              {
+                "text": "vào",
+                "start": 1.14,
+                "end": 1.34
+              },
+              {
+                "text": "năm",
+                "start": 1.34,
+                "end": 1.52
+              },
+              {
+                "text": "111",
+                "start": 1.52,
+                "end": 2.2
+              },
+              {
+                "text": "trước",
+                "start": 2.2,
+                "end": 2.4
+              },
+              {
+                "text": "công",
+                "start": 2.4,
+                "end": 2.6
+              },
+              {
+                "text": "nguyên,",
+                "start": 2.6,
+                "end": 3.22
+              },
+              {
+                "text": "nhà",
+                "start": 3.22,
+                "end": 3.36
+              },
+              {
+                "text": "Hán",
+                "start": 3.36,
+                "end": 3.54
+              },
+              {
+                "text": "đã",
+                "start": 3.54,
+                "end": 3.68
+              },
+              {
+                "text": "chia",
+                "start": 3.68,
+                "end": 3.86
+              },
+              {
+                "text": "toàn",
+                "start": 3.86,
+                "end": 4.14
+              },
+              {
+                "text": "bộ",
+                "start": 4.14,
+                "end": 4.34
+              },
+              {
+                "text": "vùng",
+                "start": 4.34,
+                "end": 4.54
+              },
+              {
+                "text": "đất",
+                "start": 4.54,
+                "end": 4.72
+              },
+              {
+                "text": "này",
+                "start": 4.72,
+                "end": 4.88
+              },
+              {
+                "text": "thành",
+                "start": 4.88,
+                "end": 5.16
+              },
+              {
+                "text": "9",
+                "start": 5.16,
+                "end": 5.36
+              },
+              {
+                "text": "quận",
+                "start": 5.36,
+                "end": 5.68
+              },
+              {
+                "text": "để",
+                "start": 5.68,
+                "end": 5.92
+              },
+              {
+                "text": "cai",
+                "start": 5.92,
+                "end": 6.12
+              },
+              {
+                "text": "trị.",
+                "start": 6.12,
+                "end": 6.72
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 12.2,
+          "to": 18.37,
+          "text": "Lãnh thổ của người Lạc Việt xưa bị sát nhập và phân thành ba quận trực thuộc gồm Giao Chỉ, Cửu Chân và quận Nhật Nam.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/7e4cef8668a9.mp3",
+            "duration": 5.919,
+            "words": [
+              {
+                "text": "Lãnh",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "thổ",
+                "start": 0.18,
+                "end": 0.38
+              },
+              {
+                "text": "của",
+                "start": 0.38,
+                "end": 0.56
+              },
+              {
+                "text": "người",
+                "start": 0.56,
+                "end": 0.68
+              },
+              {
+                "text": "Lạc",
+                "start": 0.68,
+                "end": 0.92
+              },
+              {
+                "text": "Việt",
+                "start": 0.92,
+                "end": 1.06
+              },
+              {
+                "text": "xưa",
+                "start": 1.06,
+                "end": 1.3
+              },
+              {
+                "text": "bị",
+                "start": 1.3,
+                "end": 1.48
+              },
+              {
+                "text": "sát",
+                "start": 1.48,
+                "end": 1.68
+              },
+              {
+                "text": "nhập",
+                "start": 1.68,
+                "end": 1.88
+              },
+              {
+                "text": "và",
+                "start": 1.88,
+                "end": 2.06
+              },
+              {
+                "text": "phân",
+                "start": 2.06,
+                "end": 2.26
+              },
+              {
+                "text": "thành",
+                "start": 2.26,
+                "end": 2.46
+              },
+              {
+                "text": "3",
+                "start": 2.46,
+                "end": 2.7
+              },
+              {
+                "text": "quận",
+                "start": 2.7,
+                "end": 2.9
+              },
+              {
+                "text": "trực",
+                "start": 2.9,
+                "end": 3.1
+              },
+              {
+                "text": "thuộc",
+                "start": 3.1,
+                "end": 3.34
+              },
+              {
+                "text": "gồm",
+                "start": 3.34,
+                "end": 3.7
+              },
+              {
+                "text": "Giao",
+                "start": 3.7,
+                "end": 3.88
+              },
+              {
+                "text": "Chỉ,",
+                "start": 3.88,
+                "end": 4.42
+              },
+              {
+                "text": "Kiểu",
+                "start": 4.42,
+                "end": 4.6
+              },
+              {
+                "text": "Trân",
+                "start": 4.6,
+                "end": 4.88
+              },
+              {
+                "text": "và",
+                "start": 4.88,
+                "end": 5.12
+              },
+              {
+                "text": "quận",
+                "start": 5.12,
+                "end": 5.32
+              },
+              {
+                "text": "Nhật",
+                "start": 5.32,
+                "end": 5.52
+              },
+              {
+                "text": "Nam.",
+                "start": 5.52,
+                "end": 6.22
+              }
+            ],
+            "cer": 0.026
+          }
+        },
+        {
+          "from": 22.8,
+          "to": 29.72,
+          "text": "Dấu mốc năm 111 trước Công nguyên chính thức mở đầu cho thời kỳ Bắc thuộc lần thứ nhất kéo dài hơn một thế kỷ đầy gian truân.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/ffdf429c7670.mp3",
+            "duration": 6.673,
+            "words": [
+              {
+                "text": "Dấu",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "mốc",
+                "start": 0.2,
+                "end": 0.4
+              },
+              {
+                "text": "năm",
+                "start": 0.4,
+                "end": 0.74
+              },
+              {
+                "text": "111",
+                "start": 0.74,
+                "end": 1.34
+              },
+              {
+                "text": "trước",
+                "start": 1.34,
+                "end": 1.56
+              },
+              {
+                "text": "công",
+                "start": 1.56,
+                "end": 1.74
+              },
+              {
+                "text": "nguyên",
+                "start": 1.74,
+                "end": 2
+              },
+              {
+                "text": "chính",
+                "start": 2,
+                "end": 2.18
+              },
+              {
+                "text": "thức",
+                "start": 2.18,
+                "end": 2.38
+              },
+              {
+                "text": "mở",
+                "start": 2.38,
+                "end": 2.58
+              },
+              {
+                "text": "đầu",
+                "start": 2.58,
+                "end": 2.8
+              },
+              {
+                "text": "cho",
+                "start": 2.8,
+                "end": 3.1
+              },
+              {
+                "text": "thời",
+                "start": 3.1,
+                "end": 3.28
+              },
+              {
+                "text": "kỳ",
+                "start": 3.28,
+                "end": 3.5
+              },
+              {
+                "text": "Bắc",
+                "start": 3.5,
+                "end": 3.7
+              },
+              {
+                "text": "thuộc",
+                "start": 3.7,
+                "end": 3.92
+              },
+              {
+                "text": "lần",
+                "start": 3.92,
+                "end": 4.14
+              },
+              {
+                "text": "thứ",
+                "start": 4.14,
+                "end": 4.28
+              },
+              {
+                "text": "nhất",
+                "start": 4.28,
+                "end": 4.48
+              },
+              {
+                "text": "kéo",
+                "start": 4.48,
+                "end": 4.8
+              },
+              {
+                "text": "dài",
+                "start": 4.8,
+                "end": 5.02
+              },
+              {
+                "text": "hơn",
+                "start": 5.02,
+                "end": 5.22
+              },
+              {
+                "text": "một",
+                "start": 5.22,
+                "end": 5.38
+              },
+              {
+                "text": "thế",
+                "start": 5.38,
+                "end": 5.54
+              },
+              {
+                "text": "kỷ",
+                "start": 5.54,
+                "end": 5.8
+              },
+              {
+                "text": "đầy",
+                "start": 5.8,
+                "end": 6.08
+              },
+              {
+                "text": "gian",
+                "start": 6.08,
+                "end": 6.24
+              },
+              {
+                "text": "chuân.",
+                "start": 6.24,
+                "end": 6.92
+              }
+            ],
+            "cer": 0
+          }
+        }
+      ],
+      "music": "bi-trang-sad-orchestral-theme"
+    },
+    {
+      "id": "c3-thiet-che-do-ho",
+      "phase": "chinh-sach-cai-tri",
+      "title": "Chương 3: Chính sách cai trị",
+      "durationInFrames": 1041,
+      "notes": "Bộ máy Thứ sử Luy Lâu, Thái thú các quận",
+      "cues": [
+        {
+          "from": 1,
+          "to": 8.84,
+          "text": "Để siết chặt quyền kiểm soát, năm 106 trước Công nguyên, Hán Vũ Đế đặt ra chức Thứ sử cai quản bộ Giao Chỉ, đặt trị sở tại Luy Lâu.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/5d5106d51706.mp3",
+            "duration": 7.593,
+            "words": [
+              {
+                "text": "Để",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "xiết",
+                "start": 0.22,
+                "end": 0.38
+              },
+              {
+                "text": "chặt",
+                "start": 0.38,
+                "end": 0.58
+              },
+              {
+                "text": "quyền",
+                "start": 0.58,
+                "end": 0.82
+              },
+              {
+                "text": "kiểm",
+                "start": 0.82,
+                "end": 1.04
+              },
+              {
+                "text": "soát,",
+                "start": 1.04,
+                "end": 1.64
+              },
+              {
+                "text": "năm",
+                "start": 1.64,
+                "end": 1.78
+              },
+              {
+                "text": "106",
+                "start": 1.78,
+                "end": 2.44
+              },
+              {
+                "text": "trước",
+                "start": 2.44,
+                "end": 2.64
+              },
+              {
+                "text": "công",
+                "start": 2.64,
+                "end": 2.82
+              },
+              {
+                "text": "nguyên,",
+                "start": 2.82,
+                "end": 3.32
+              },
+              {
+                "text": "Hán",
+                "start": 3.32,
+                "end": 3.48
+              },
+              {
+                "text": "Vũ",
+                "start": 3.48,
+                "end": 3.68
+              },
+              {
+                "text": "Đế",
+                "start": 3.68,
+                "end": 3.9
+              },
+              {
+                "text": "đặt",
+                "start": 3.9,
+                "end": 4.12
+              },
+              {
+                "text": "ra",
+                "start": 4.12,
+                "end": 4.24
+              },
+              {
+                "text": "chức",
+                "start": 4.24,
+                "end": 4.44
+              },
+              {
+                "text": "thứ",
+                "start": 4.44,
+                "end": 4.62
+              },
+              {
+                "text": "xử",
+                "start": 4.62,
+                "end": 4.86
+              },
+              {
+                "text": "khai",
+                "start": 4.86,
+                "end": 5.08
+              },
+              {
+                "text": "quản",
+                "start": 5.08,
+                "end": 5.32
+              },
+              {
+                "text": "bộ",
+                "start": 5.32,
+                "end": 5.52
+              },
+              {
+                "text": "giao",
+                "start": 5.52,
+                "end": 5.7
+              },
+              {
+                "text": "chỉ,",
+                "start": 5.7,
+                "end": 6.12
+              },
+              {
+                "text": "đặt",
+                "start": 6.12,
+                "end": 6.32
+              },
+              {
+                "text": "trị",
+                "start": 6.32,
+                "end": 6.5
+              },
+              {
+                "text": "sở",
+                "start": 6.5,
+                "end": 6.74
+              },
+              {
+                "text": "tại",
+                "start": 6.74,
+                "end": 6.98
+              },
+              {
+                "text": "Luy",
+                "start": 6.98,
+                "end": 7.24
+              },
+              {
+                "text": "Lâu.",
+                "start": 7.24,
+                "end": 7.58
+              }
+            ],
+            "cer": 0.014
+          }
+        },
+        {
+          "from": 12.8,
+          "to": 19.48,
+          "text": "Đứng đầu mỗi quận là một viên Thái thú người Hán, bên cạnh viên Đô úy nắm giữ toàn bộ quyền chỉ huy lực lượng quân sự đàn áp.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/e1c71b50d914.mp3",
+            "duration": 6.431,
+            "words": [
+              {
+                "text": "Đứng",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "đầu",
+                "start": 0.18,
+                "end": 0.36
+              },
+              {
+                "text": "mỗi",
+                "start": 0.36,
+                "end": 0.58
+              },
+              {
+                "text": "quận",
+                "start": 0.58,
+                "end": 0.8
+              },
+              {
+                "text": "là",
+                "start": 0.8,
+                "end": 1.08
+              },
+              {
+                "text": "một",
+                "start": 1.08,
+                "end": 1.26
+              },
+              {
+                "text": "viên",
+                "start": 1.26,
+                "end": 1.44
+              },
+              {
+                "text": "thái",
+                "start": 1.44,
+                "end": 1.6
+              },
+              {
+                "text": "thú",
+                "start": 1.6,
+                "end": 1.8
+              },
+              {
+                "text": "người",
+                "start": 1.8,
+                "end": 2
+              },
+              {
+                "text": "Hán",
+                "start": 2,
+                "end": 2.26
+              },
+              {
+                "text": "bên",
+                "start": 2.26,
+                "end": 2.64
+              },
+              {
+                "text": "cạnh",
+                "start": 2.64,
+                "end": 2.84
+              },
+              {
+                "text": "viên",
+                "start": 2.84,
+                "end": 3.04
+              },
+              {
+                "text": "đô",
+                "start": 3.04,
+                "end": 3.24
+              },
+              {
+                "text": "ý",
+                "start": 3.24,
+                "end": 3.4
+              },
+              {
+                "text": "nắm",
+                "start": 3.4,
+                "end": 3.9
+              },
+              {
+                "text": "giữ",
+                "start": 3.9,
+                "end": 4.08
+              },
+              {
+                "text": "toàn",
+                "start": 4.08,
+                "end": 4.32
+              },
+              {
+                "text": "bộ",
+                "start": 4.32,
+                "end": 4.5
+              },
+              {
+                "text": "quyền",
+                "start": 4.5,
+                "end": 4.74
+              },
+              {
+                "text": "chỉ",
+                "start": 4.74,
+                "end": 4.88
+              },
+              {
+                "text": "huy",
+                "start": 4.88,
+                "end": 5.08
+              },
+              {
+                "text": "lực",
+                "start": 5.08,
+                "end": 5.3
+              },
+              {
+                "text": "lượng",
+                "start": 5.3,
+                "end": 5.46
+              },
+              {
+                "text": "quân",
+                "start": 5.46,
+                "end": 5.66
+              },
+              {
+                "text": "sự",
+                "start": 5.66,
+                "end": 5.84
+              },
+              {
+                "text": "đàn",
+                "start": 5.84,
+                "end": 6.14
+              },
+              {
+                "text": "áp.",
+                "start": 6.14,
+                "end": 6.92
+              }
+            ],
+            "cer": 0.016
+          }
+        },
+        {
+          "from": 24.2,
+          "to": 31.2,
+          "text": "Theo Hán thư, riêng hai quận Giao Chỉ và Cửu Chân bấy giờ đã có tới hơn một trăm hai mươi tám nghìn hộ với hơn chín mươi vạn nhân khẩu.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/ad58f3135d33.mp3",
+            "duration": 6.752,
+            "words": [
+              {
+                "text": "Theo",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "hán",
+                "start": 0.16,
+                "end": 0.38
+              },
+              {
+                "text": "thư,",
+                "start": 0.38,
+                "end": 1.04
+              },
+              {
+                "text": "riêng",
+                "start": 1.04,
+                "end": 1.22
+              },
+              {
+                "text": "hai",
+                "start": 1.22,
+                "end": 1.36
+              },
+              {
+                "text": "quận",
+                "start": 1.36,
+                "end": 1.56
+              },
+              {
+                "text": "Giao",
+                "start": 1.56,
+                "end": 1.76
+              },
+              {
+                "text": "Trị",
+                "start": 1.76,
+                "end": 2
+              },
+              {
+                "text": "và",
+                "start": 2,
+                "end": 2.2
+              },
+              {
+                "text": "Cửu",
+                "start": 2.2,
+                "end": 2.48
+              },
+              {
+                "text": "Trân",
+                "start": 2.48,
+                "end": 2.62
+              },
+              {
+                "text": "bấy",
+                "start": 2.62,
+                "end": 2.86
+              },
+              {
+                "text": "giờ",
+                "start": 2.86,
+                "end": 3.02
+              },
+              {
+                "text": "đã",
+                "start": 3.02,
+                "end": 3.2
+              },
+              {
+                "text": "có",
+                "start": 3.2,
+                "end": 3.4
+              },
+              {
+                "text": "tới",
+                "start": 3.4,
+                "end": 3.56
+              },
+              {
+                "text": "hơn",
+                "start": 3.56,
+                "end": 3.82
+              },
+              {
+                "text": "128",
+                "start": 3.82,
+                "end": 4.34
+              },
+              {
+                "text": ".000",
+                "start": 4.34,
+                "end": 4.78
+              },
+              {
+                "text": "hộ",
+                "start": 4.78,
+                "end": 5.06
+              },
+              {
+                "text": "với",
+                "start": 5.06,
+                "end": 5.44
+              },
+              {
+                "text": "hơn",
+                "start": 5.44,
+                "end": 5.66
+              },
+              {
+                "text": "90",
+                "start": 5.66,
+                "end": 6
+              },
+              {
+                "text": "vạn",
+                "start": 6,
+                "end": 6.24
+              },
+              {
+                "text": "nhân",
+                "start": 6.24,
+                "end": 6.38
+              },
+              {
+                "text": "khẩu.",
+                "start": 6.38,
+                "end": 6.74
+              }
+            ],
+            "cer": 0.008
+          }
+        }
+      ],
+      "music": "bi-trang-sad-orchestral-theme"
+    },
+    {
+      "id": "c3-boc-lot-va-cong-nap",
+      "phase": "chinh-sach-cai-tri",
+      "title": "Chương 3: Chính sách cai trị",
+      "durationInFrames": 1066,
+      "notes": "Chính sách cống nạp thổ sản quý và độc quyền muối sắt",
+      "cues": [
+        {
+          "from": 1,
+          "to": 7.66,
+          "text": "Chính quyền đô hộ nhà Hán đã thi hành chính sách bóc lột kinh tế tàn nhẫn, vơ vét kiệt quệ tài nguyên của vùng đất nhiệt đới màu mỡ.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/f6b0c2649f84.mp3",
+            "duration": 6.411,
+            "words": [
+              {
+                "text": "Chính",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "quyền",
+                "start": 0.14,
+                "end": 0.34
+              },
+              {
+                "text": "đô",
+                "start": 0.34,
+                "end": 0.54
+              },
+              {
+                "text": "hộ",
+                "start": 0.54,
+                "end": 0.68
+              },
+              {
+                "text": "nhà",
+                "start": 0.68,
+                "end": 0.84
+              },
+              {
+                "text": "Hán",
+                "start": 0.84,
+                "end": 1.08
+              },
+              {
+                "text": "đã",
+                "start": 1.08,
+                "end": 1.32
+              },
+              {
+                "text": "thi",
+                "start": 1.32,
+                "end": 1.48
+              },
+              {
+                "text": "hành",
+                "start": 1.48,
+                "end": 1.68
+              },
+              {
+                "text": "chính",
+                "start": 1.68,
+                "end": 1.82
+              },
+              {
+                "text": "sách",
+                "start": 1.82,
+                "end": 2.06
+              },
+              {
+                "text": "bóc",
+                "start": 2.06,
+                "end": 2.26
+              },
+              {
+                "text": "lột",
+                "start": 2.26,
+                "end": 2.44
+              },
+              {
+                "text": "kinh",
+                "start": 2.44,
+                "end": 2.68
+              },
+              {
+                "text": "tế",
+                "start": 2.68,
+                "end": 2.86
+              },
+              {
+                "text": "tàn",
+                "start": 2.86,
+                "end": 3.1
+              },
+              {
+                "text": "nhẫn,",
+                "start": 3.1,
+                "end": 3.58
+              },
+              {
+                "text": "vơ",
+                "start": 3.58,
+                "end": 3.88
+              },
+              {
+                "text": "vét",
+                "start": 3.88,
+                "end": 4.08
+              },
+              {
+                "text": "kiệt",
+                "start": 4.08,
+                "end": 4.3
+              },
+              {
+                "text": "quệ",
+                "start": 4.3,
+                "end": 4.5
+              },
+              {
+                "text": "tài",
+                "start": 4.5,
+                "end": 4.7
+              },
+              {
+                "text": "nguyên",
+                "start": 4.7,
+                "end": 4.94
+              },
+              {
+                "text": "của",
+                "start": 4.94,
+                "end": 5.1
+              },
+              {
+                "text": "vùng",
+                "start": 5.1,
+                "end": 5.3
+              },
+              {
+                "text": "đất",
+                "start": 5.3,
+                "end": 5.46
+              },
+              {
+                "text": "nhiệt",
+                "start": 5.46,
+                "end": 5.64
+              },
+              {
+                "text": "đới",
+                "start": 5.64,
+                "end": 5.84
+              },
+              {
+                "text": "màu",
+                "start": 5.84,
+                "end": 6.06
+              },
+              {
+                "text": "mỡ.",
+                "start": 6.06,
+                "end": 6.4
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 12.8,
+          "to": 20.22,
+          "text": "Người dân bản địa bị ép phải cống nạp những sản vật quý giá và nguy hiểm như ngọc trai, đồi mồi, sừng tê giác, ngà voi và vải cát bá.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/37809913d975.mp3",
+            "duration": 7.17,
+            "words": [
+              {
+                "text": "Người",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "dân",
+                "start": 0.14,
+                "end": 0.32
+              },
+              {
+                "text": "bản",
+                "start": 0.32,
+                "end": 0.48
+              },
+              {
+                "text": "địa",
+                "start": 0.48,
+                "end": 0.68
+              },
+              {
+                "text": "bị",
+                "start": 0.68,
+                "end": 0.84
+              },
+              {
+                "text": "ép",
+                "start": 0.84,
+                "end": 1.02
+              },
+              {
+                "text": "phải",
+                "start": 1.02,
+                "end": 1.26
+              },
+              {
+                "text": "cống",
+                "start": 1.26,
+                "end": 1.48
+              },
+              {
+                "text": "nạp",
+                "start": 1.48,
+                "end": 1.7
+              },
+              {
+                "text": "những",
+                "start": 1.7,
+                "end": 1.86
+              },
+              {
+                "text": "sản",
+                "start": 1.86,
+                "end": 2.04
+              },
+              {
+                "text": "vật",
+                "start": 2.04,
+                "end": 2.2
+              },
+              {
+                "text": "quý",
+                "start": 2.2,
+                "end": 2.42
+              },
+              {
+                "text": "giá",
+                "start": 2.42,
+                "end": 2.68
+              },
+              {
+                "text": "và",
+                "start": 2.68,
+                "end": 2.94
+              },
+              {
+                "text": "nguy",
+                "start": 2.94,
+                "end": 3.16
+              },
+              {
+                "text": "hiểm",
+                "start": 3.16,
+                "end": 3.4
+              },
+              {
+                "text": "như",
+                "start": 3.4,
+                "end": 3.6
+              },
+              {
+                "text": "ngọc",
+                "start": 3.6,
+                "end": 3.8
+              },
+              {
+                "text": "chai,",
+                "start": 3.8,
+                "end": 4.3
+              },
+              {
+                "text": "đồi",
+                "start": 4.3,
+                "end": 4.48
+              },
+              {
+                "text": "mồi,",
+                "start": 4.48,
+                "end": 5
+              },
+              {
+                "text": "sừng",
+                "start": 5,
+                "end": 5.18
+              },
+              {
+                "text": "tê",
+                "start": 5.18,
+                "end": 5.42
+              },
+              {
+                "text": "giác,",
+                "start": 5.42,
+                "end": 5.82
+              },
+              {
+                "text": "ngà",
+                "start": 5.82,
+                "end": 5.98
+              },
+              {
+                "text": "voi",
+                "start": 5.98,
+                "end": 6.2
+              },
+              {
+                "text": "và",
+                "start": 6.2,
+                "end": 6.4
+              },
+              {
+                "text": "vải",
+                "start": 6.4,
+                "end": 6.6
+              },
+              {
+                "text": "cát",
+                "start": 6.6,
+                "end": 6.82
+              },
+              {
+                "text": "bá.",
+                "start": 6.82,
+                "end": 7.4
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 24.8,
+          "to": 32.02,
+          "text": "Nhà Hán còn thẳng tay độc quyền khai thác muối và sắt, vừa thu lợi nhuận kếch xù vừa ngăn chặn người Việt đúc nông cụ và rèn vũ khí khởi nghĩa.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/dc38792e3e7a.mp3",
+            "duration": 6.971,
+            "words": [
+              {
+                "text": "Nhà",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "Hán",
+                "start": 0.22,
+                "end": 0.38
+              },
+              {
+                "text": "còn",
+                "start": 0.38,
+                "end": 0.6
+              },
+              {
+                "text": "khẳng",
+                "start": 0.6,
+                "end": 0.8
+              },
+              {
+                "text": "tay",
+                "start": 0.8,
+                "end": 0.98
+              },
+              {
+                "text": "độc",
+                "start": 0.98,
+                "end": 1.2
+              },
+              {
+                "text": "quyền",
+                "start": 1.2,
+                "end": 1.38
+              },
+              {
+                "text": "khai",
+                "start": 1.38,
+                "end": 1.58
+              },
+              {
+                "text": "thác",
+                "start": 1.58,
+                "end": 1.76
+              },
+              {
+                "text": "muối",
+                "start": 1.76,
+                "end": 1.98
+              },
+              {
+                "text": "và",
+                "start": 1.98,
+                "end": 2.14
+              },
+              {
+                "text": "sắt,",
+                "start": 2.14,
+                "end": 2.62
+              },
+              {
+                "text": "vừa",
+                "start": 2.62,
+                "end": 2.94
+              },
+              {
+                "text": "thu",
+                "start": 2.94,
+                "end": 3.1
+              },
+              {
+                "text": "lợi",
+                "start": 3.1,
+                "end": 3.28
+              },
+              {
+                "text": "nhuận",
+                "start": 3.28,
+                "end": 3.46
+              },
+              {
+                "text": "kích",
+                "start": 3.46,
+                "end": 3.66
+              },
+              {
+                "text": "xủ",
+                "start": 3.66,
+                "end": 3.88
+              },
+              {
+                "text": "vừa",
+                "start": 3.88,
+                "end": 4.08
+              },
+              {
+                "text": "ngăn",
+                "start": 4.08,
+                "end": 4.24
+              },
+              {
+                "text": "chặn",
+                "start": 4.24,
+                "end": 4.42
+              },
+              {
+                "text": "người",
+                "start": 4.42,
+                "end": 4.6
+              },
+              {
+                "text": "Việt",
+                "start": 4.6,
+                "end": 4.8
+              },
+              {
+                "text": "đúc",
+                "start": 4.8,
+                "end": 5
+              },
+              {
+                "text": "nông",
+                "start": 5,
+                "end": 5.22
+              },
+              {
+                "text": "cụ",
+                "start": 5.22,
+                "end": 5.44
+              },
+              {
+                "text": "và",
+                "start": 5.44,
+                "end": 5.74
+              },
+              {
+                "text": "rèn",
+                "start": 5.74,
+                "end": 5.96
+              },
+              {
+                "text": "vũ",
+                "start": 5.96,
+                "end": 6.16
+              },
+              {
+                "text": "khí",
+                "start": 6.16,
+                "end": 6.34
+              },
+              {
+                "text": "khởi",
+                "start": 6.34,
+                "end": 6.62
+              },
+              {
+                "text": "nghĩa.",
+                "start": 6.62,
+                "end": 6.98
+              }
+            ],
+            "cer": 0.021
+          }
+        }
+      ],
+      "music": "bi-trang-sad-orchestral-theme"
+    },
+    {
+      "id": "c3-am-muu-dong-hoa",
+      "phase": "chinh-sach-cai-tri",
+      "title": "Chương 3: Chính sách cai trị",
+      "durationInFrames": 1079,
+      "notes": "Âm mưu Hán hóa của Tích Quang, Nhâm Diên và sức sống văn hóa Đông Sơn",
+      "cues": [
+        {
+          "from": 1,
+          "to": 7.94,
+          "text": "Không chỉ bóc lột về của cải, nhà Hán còn ráo riết thực thi chính sách đồng hóa văn hóa nhằm xóa bỏ bản sắc nghìn đời của dân tộc Việt.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/6ba5d329c8d9.mp3",
+            "duration": 6.691,
+            "words": [
+              {
+                "text": "Không",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "chỉ",
+                "start": 0.16,
+                "end": 0.32
+              },
+              {
+                "text": "bóc",
+                "start": 0.32,
+                "end": 0.52
+              },
+              {
+                "text": "rột",
+                "start": 0.52,
+                "end": 0.72
+              },
+              {
+                "text": "về",
+                "start": 0.72,
+                "end": 0.92
+              },
+              {
+                "text": "của",
+                "start": 0.92,
+                "end": 1.12
+              },
+              {
+                "text": "cải,",
+                "start": 1.12,
+                "end": 1.7
+              },
+              {
+                "text": "nhà",
+                "start": 1.7,
+                "end": 1.84
+              },
+              {
+                "text": "Hán",
+                "start": 1.84,
+                "end": 2.04
+              },
+              {
+                "text": "còn",
+                "start": 2.04,
+                "end": 2.26
+              },
+              {
+                "text": "giáo",
+                "start": 2.26,
+                "end": 2.48
+              },
+              {
+                "text": "riết",
+                "start": 2.48,
+                "end": 2.68
+              },
+              {
+                "text": "thực",
+                "start": 2.68,
+                "end": 2.86
+              },
+              {
+                "text": "thi",
+                "start": 2.86,
+                "end": 3.06
+              },
+              {
+                "text": "chính",
+                "start": 3.06,
+                "end": 3.24
+              },
+              {
+                "text": "sách",
+                "start": 3.24,
+                "end": 3.46
+              },
+              {
+                "text": "đồng",
+                "start": 3.46,
+                "end": 3.64
+              },
+              {
+                "text": "hóa",
+                "start": 3.64,
+                "end": 3.84
+              },
+              {
+                "text": "văn",
+                "start": 3.84,
+                "end": 4.02
+              },
+              {
+                "text": "hóa",
+                "start": 4.02,
+                "end": 4.3
+              },
+              {
+                "text": "nhằm",
+                "start": 4.3,
+                "end": 4.6
+              },
+              {
+                "text": "xóa",
+                "start": 4.6,
+                "end": 4.86
+              },
+              {
+                "text": "bỏ",
+                "start": 4.86,
+                "end": 5.04
+              },
+              {
+                "text": "bản",
+                "start": 5.04,
+                "end": 5.24
+              },
+              {
+                "text": "sắc",
+                "start": 5.24,
+                "end": 5.46
+              },
+              {
+                "text": "nghìn",
+                "start": 5.46,
+                "end": 5.64
+              },
+              {
+                "text": "đời",
+                "start": 5.64,
+                "end": 5.86
+              },
+              {
+                "text": "của",
+                "start": 5.86,
+                "end": 6.02
+              },
+              {
+                "text": "dân",
+                "start": 6.02,
+                "end": 6.22
+              },
+              {
+                "text": "tộc",
+                "start": 6.22,
+                "end": 6.42
+              },
+              {
+                "text": "Việt.",
+                "start": 6.42,
+                "end": 6.96
+              }
+            ],
+            "cer": 0.008
+          }
+        },
+        {
+          "from": 12.8,
+          "to": 20.56,
+          "text": "Các viên Thái thú như Tích Quang ở Giao Chỉ hay Nhâm Diên ở Cửu Chân đã cưỡng ép người dân bản địa tuân theo lễ giáo và hôn nhân phong kiến phương Bắc.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/bd63012b014c.mp3",
+            "duration": 7.508,
+            "words": [
+              {
+                "text": "Các",
+                "start": 0,
+                "end": 0.12
+              },
+              {
+                "text": "viên",
+                "start": 0.12,
+                "end": 0.3
+              },
+              {
+                "text": "thái",
+                "start": 0.3,
+                "end": 0.46
+              },
+              {
+                "text": "thú",
+                "start": 0.46,
+                "end": 0.68
+              },
+              {
+                "text": "như",
+                "start": 0.68,
+                "end": 0.92
+              },
+              {
+                "text": "Tích",
+                "start": 0.92,
+                "end": 1.12
+              },
+              {
+                "text": "Quang",
+                "start": 1.12,
+                "end": 1.38
+              },
+              {
+                "text": "ở",
+                "start": 1.38,
+                "end": 1.54
+              },
+              {
+                "text": "Giao",
+                "start": 1.54,
+                "end": 1.74
+              },
+              {
+                "text": "Trị",
+                "start": 1.74,
+                "end": 2
+              },
+              {
+                "text": "hay",
+                "start": 2,
+                "end": 2.24
+              },
+              {
+                "text": "Nhâm",
+                "start": 2.24,
+                "end": 2.48
+              },
+              {
+                "text": "Diên",
+                "start": 2.48,
+                "end": 2.74
+              },
+              {
+                "text": "ở",
+                "start": 2.74,
+                "end": 2.98
+              },
+              {
+                "text": "Kiều",
+                "start": 2.98,
+                "end": 3.18
+              },
+              {
+                "text": "Trân",
+                "start": 3.18,
+                "end": 3.44
+              },
+              {
+                "text": "đã",
+                "start": 3.44,
+                "end": 3.82
+              },
+              {
+                "text": "cưỡng",
+                "start": 3.82,
+                "end": 4.1
+              },
+              {
+                "text": "ép",
+                "start": 4.1,
+                "end": 4.24
+              },
+              {
+                "text": "người",
+                "start": 4.24,
+                "end": 4.42
+              },
+              {
+                "text": "dân",
+                "start": 4.42,
+                "end": 4.62
+              },
+              {
+                "text": "bản",
+                "start": 4.62,
+                "end": 4.8
+              },
+              {
+                "text": "địa",
+                "start": 4.8,
+                "end": 5
+              },
+              {
+                "text": "tuân",
+                "start": 5,
+                "end": 5.22
+              },
+              {
+                "text": "theo",
+                "start": 5.22,
+                "end": 5.36
+              },
+              {
+                "text": "lễ",
+                "start": 5.36,
+                "end": 5.56
+              },
+              {
+                "text": "giáo",
+                "start": 5.56,
+                "end": 5.84
+              },
+              {
+                "text": "và",
+                "start": 5.84,
+                "end": 6.18
+              },
+              {
+                "text": "hôn",
+                "start": 6.18,
+                "end": 6.4
+              },
+              {
+                "text": "nhân",
+                "start": 6.4,
+                "end": 6.56
+              },
+              {
+                "text": "phong",
+                "start": 6.56,
+                "end": 6.8
+              },
+              {
+                "text": "kiến",
+                "start": 6.8,
+                "end": 7.02
+              },
+              {
+                "text": "phương",
+                "start": 7.02,
+                "end": 7.24
+              },
+              {
+                "text": "Bắc.",
+                "start": 7.24,
+                "end": 7.98
+              }
+            ],
+            "cer": 0.027
+          }
+        },
+        {
+          "from": 25.2,
+          "to": 32.46,
+          "text": "Thế nhưng, các cuộc khai quật khảo cổ học đã chứng minh sức sống mãnh liệt của nền văn minh Đông Sơn vẫn âm thầm cuộn chảy trong lòng dân gian.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/162d3713c8b4.mp3",
+            "duration": 7.014,
+            "words": [
+              {
+                "text": "Thế",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "nhưng,",
+                "start": 0.18,
+                "end": 0.6
+              },
+              {
+                "text": "các",
+                "start": 0.6,
+                "end": 0.92
+              },
+              {
+                "text": "cuộc",
+                "start": 0.92,
+                "end": 1.08
+              },
+              {
+                "text": "khai",
+                "start": 1.08,
+                "end": 1.26
+              },
+              {
+                "text": "quật",
+                "start": 1.26,
+                "end": 1.44
+              },
+              {
+                "text": "khảo",
+                "start": 1.44,
+                "end": 1.66
+              },
+              {
+                "text": "cổ",
+                "start": 1.66,
+                "end": 1.88
+              },
+              {
+                "text": "học",
+                "start": 1.88,
+                "end": 2.06
+              },
+              {
+                "text": "đã",
+                "start": 2.06,
+                "end": 2.28
+              },
+              {
+                "text": "chứng",
+                "start": 2.28,
+                "end": 2.48
+              },
+              {
+                "text": "minh",
+                "start": 2.48,
+                "end": 2.66
+              },
+              {
+                "text": "sức",
+                "start": 2.66,
+                "end": 2.88
+              },
+              {
+                "text": "sống",
+                "start": 2.88,
+                "end": 3.06
+              },
+              {
+                "text": "mãnh",
+                "start": 3.06,
+                "end": 3.26
+              },
+              {
+                "text": "liệt",
+                "start": 3.26,
+                "end": 3.48
+              },
+              {
+                "text": "của",
+                "start": 3.48,
+                "end": 3.68
+              },
+              {
+                "text": "nền",
+                "start": 3.68,
+                "end": 3.9
+              },
+              {
+                "text": "văn",
+                "start": 3.9,
+                "end": 4.1
+              },
+              {
+                "text": "minh",
+                "start": 4.1,
+                "end": 4.28
+              },
+              {
+                "text": "Đông",
+                "start": 4.28,
+                "end": 4.46
+              },
+              {
+                "text": "Sơn",
+                "start": 4.46,
+                "end": 4.66
+              },
+              {
+                "text": "vẫn",
+                "start": 4.66,
+                "end": 5.12
+              },
+              {
+                "text": "âm",
+                "start": 5.12,
+                "end": 5.36
+              },
+              {
+                "text": "thầm",
+                "start": 5.36,
+                "end": 5.56
+              },
+              {
+                "text": "cuộn",
+                "start": 5.56,
+                "end": 5.8
+              },
+              {
+                "text": "trẻ",
+                "start": 5.8,
+                "end": 6.02
+              },
+              {
+                "text": "trong",
+                "start": 6.02,
+                "end": 6.22
+              },
+              {
+                "text": "lòng",
+                "start": 6.22,
+                "end": 6.4
+              },
+              {
+                "text": "dân",
+                "start": 6.4,
+                "end": 6.62
+              },
+              {
+                "text": "gian.",
+                "start": 6.62,
+                "end": 6.98
+              }
+            ],
+            "cer": 0.014
+          }
+        }
+      ],
+      "music": "a-dong-solemn-asian-string-melody-l"
+    },
+    {
+      "id": "c3-ngon-lua-hai-ba-trung",
+      "phase": "chinh-sach-cai-tri",
+      "title": "Chương 3: Chính sách cai trị",
+      "durationInFrames": 1077,
+      "notes": "Thái thú Tô Định tàn bạo, Hai Bà Trưng phất cờ khởi nghĩa năm 40",
+      "cues": [
+        {
+          "from": 1,
+          "to": 7.98,
+          "text": "Sự áp bức hà khắc lên đến đỉnh điểm dưới thời Thái thú Tô Định tham lam tàn bạo, dẫn đến cái chết oan khuất của Lạc tướng Thi Sách.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/7e802de00793.mp3",
+            "duration": 6.726,
+            "words": [
+              {
+                "text": "Sự",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "áp",
+                "start": 0.22,
+                "end": 0.4
+              },
+              {
+                "text": "bức",
+                "start": 0.4,
+                "end": 0.52
+              },
+              {
+                "text": "hạ",
+                "start": 0.52,
+                "end": 0.68
+              },
+              {
+                "text": "khắc",
+                "start": 0.68,
+                "end": 0.9
+              },
+              {
+                "text": "lên",
+                "start": 0.9,
+                "end": 1.18
+              },
+              {
+                "text": "đến",
+                "start": 1.18,
+                "end": 1.38
+              },
+              {
+                "text": "đỉnh",
+                "start": 1.38,
+                "end": 1.6
+              },
+              {
+                "text": "điểm",
+                "start": 1.6,
+                "end": 1.84
+              },
+              {
+                "text": "dưới",
+                "start": 1.84,
+                "end": 2.24
+              },
+              {
+                "text": "thời",
+                "start": 2.24,
+                "end": 2.4
+              },
+              {
+                "text": "thái",
+                "start": 2.4,
+                "end": 2.6
+              },
+              {
+                "text": "thú",
+                "start": 2.6,
+                "end": 2.78
+              },
+              {
+                "text": "tô",
+                "start": 2.78,
+                "end": 2.98
+              },
+              {
+                "text": "định",
+                "start": 2.98,
+                "end": 3.26
+              },
+              {
+                "text": "tham",
+                "start": 3.26,
+                "end": 3.46
+              },
+              {
+                "text": "lam",
+                "start": 3.46,
+                "end": 3.62
+              },
+              {
+                "text": "tàn",
+                "start": 3.62,
+                "end": 3.9
+              },
+              {
+                "text": "bạo",
+                "start": 3.9,
+                "end": 4.16
+              },
+              {
+                "text": "dẫn",
+                "start": 4.16,
+                "end": 4.58
+              },
+              {
+                "text": "đến",
+                "start": 4.58,
+                "end": 4.76
+              },
+              {
+                "text": "cái",
+                "start": 4.76,
+                "end": 4.94
+              },
+              {
+                "text": "chết",
+                "start": 4.94,
+                "end": 5.16
+              },
+              {
+                "text": "oan",
+                "start": 5.16,
+                "end": 5.4
+              },
+              {
+                "text": "khuất",
+                "start": 5.4,
+                "end": 5.62
+              },
+              {
+                "text": "của",
+                "start": 5.62,
+                "end": 5.82
+              },
+              {
+                "text": "lạc",
+                "start": 5.82,
+                "end": 6.06
+              },
+              {
+                "text": "tướng",
+                "start": 6.06,
+                "end": 6.26
+              },
+              {
+                "text": "thi",
+                "start": 6.26,
+                "end": 6.4
+              },
+              {
+                "text": "sách.",
+                "start": 6.4,
+                "end": 7.2
+              }
+            ],
+            "cer": 0.008
+          }
+        },
+        {
+          "from": 12.2,
+          "to": 20.03,
+          "text": "Năm 40 sau Công nguyên, Trưng Trắc cùng em gái là Trưng Nhị đã phất cờ khởi nghĩa tại cửa sông Hát Môn, hiệu triệu toàn thể non sông đứng lên phục thù.",
+          "khoanhKhac": {
+            "ten": "Hai Bà Trưng tế cờ khởi nghĩa",
+            "truoc": "Nhân dân Giao Chỉ chìm trong uất hận lầm than",
+            "sau": "Tiếng trống đồng Mê Linh vang dội, cờ nghĩa phất cao"
+          },
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/565a3fabc949.mp3",
+            "duration": 7.576,
+            "words": [
+              {
+                "text": "Năm",
+                "start": 0,
+                "end": 0.24
+              },
+              {
+                "text": "46",
+                "start": 0.24,
+                "end": 0.56
+              },
+              {
+                "text": "công",
+                "start": 0.56,
+                "end": 0.9
+              },
+              {
+                "text": "nguyên,",
+                "start": 0.9,
+                "end": 1.46
+              },
+              {
+                "text": "Trừng",
+                "start": 1.46,
+                "end": 1.66
+              },
+              {
+                "text": "Chắc",
+                "start": 1.66,
+                "end": 1.84
+              },
+              {
+                "text": "cùng",
+                "start": 1.84,
+                "end": 2.02
+              },
+              {
+                "text": "em",
+                "start": 2.02,
+                "end": 2.22
+              },
+              {
+                "text": "gái",
+                "start": 2.22,
+                "end": 2.44
+              },
+              {
+                "text": "là",
+                "start": 2.44,
+                "end": 2.6
+              },
+              {
+                "text": "Trưng",
+                "start": 2.6,
+                "end": 2.84
+              },
+              {
+                "text": "Nhị",
+                "start": 2.84,
+                "end": 3.06
+              },
+              {
+                "text": "đã",
+                "start": 3.06,
+                "end": 3.26
+              },
+              {
+                "text": "phất",
+                "start": 3.26,
+                "end": 3.44
+              },
+              {
+                "text": "cờ",
+                "start": 3.44,
+                "end": 3.58
+              },
+              {
+                "text": "khởi",
+                "start": 3.58,
+                "end": 3.82
+              },
+              {
+                "text": "nghĩa",
+                "start": 3.82,
+                "end": 4.08
+              },
+              {
+                "text": "tại",
+                "start": 4.08,
+                "end": 4.24
+              },
+              {
+                "text": "cửa",
+                "start": 4.24,
+                "end": 4.48
+              },
+              {
+                "text": "sông",
+                "start": 4.48,
+                "end": 4.66
+              },
+              {
+                "text": "Hát",
+                "start": 4.66,
+                "end": 4.86
+              },
+              {
+                "text": "Môn,",
+                "start": 4.86,
+                "end": 5.4
+              },
+              {
+                "text": "hiệu",
+                "start": 5.4,
+                "end": 5.56
+              },
+              {
+                "text": "triệu",
+                "start": 5.56,
+                "end": 5.76
+              },
+              {
+                "text": "toàn",
+                "start": 5.76,
+                "end": 6
+              },
+              {
+                "text": "thể",
+                "start": 6,
+                "end": 6.16
+              },
+              {
+                "text": "non",
+                "start": 6.16,
+                "end": 6.36
+              },
+              {
+                "text": "sông",
+                "start": 6.36,
+                "end": 6.62
+              },
+              {
+                "text": "đứng",
+                "start": 6.62,
+                "end": 6.88
+              },
+              {
+                "text": "lên",
+                "start": 6.88,
+                "end": 7.04
+              },
+              {
+                "text": "phục",
+                "start": 7.04,
+                "end": 7.2
+              },
+              {
+                "text": "thủ.",
+                "start": 7.2,
+                "end": 7.56
+              }
+            ],
+            "cer": 0.019
+          }
+        },
+        {
+          "from": 24.2,
+          "to": 32.4,
+          "text": "Ngọn lửa quật khởi Hai Bà Trưng đã quét sạch quan quân đô hộ, đánh đuổi Tô Định, chấm dứt thời kỳ Bắc thuộc lần thứ nhất và khẳng định ý chí độc lập bất diệt.",
+          "voice": {
+            "file": "voice/bac-thuoc-khoi-dau/6729a1ea19fa.mp3",
+            "duration": 7.951,
+            "words": [
+              {
+                "text": "Ngọn",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "lửa",
+                "start": 0.16,
+                "end": 0.4
+              },
+              {
+                "text": "quật",
+                "start": 0.4,
+                "end": 0.56
+              },
+              {
+                "text": "khởi",
+                "start": 0.56,
+                "end": 0.78
+              },
+              {
+                "text": "hai",
+                "start": 0.78,
+                "end": 0.92
+              },
+              {
+                "text": "bà",
+                "start": 0.92,
+                "end": 1.08
+              },
+              {
+                "text": "Trưng",
+                "start": 1.08,
+                "end": 1.32
+              },
+              {
+                "text": "đã",
+                "start": 1.32,
+                "end": 1.68
+              },
+              {
+                "text": "quét",
+                "start": 1.68,
+                "end": 1.9
+              },
+              {
+                "text": "sạch",
+                "start": 1.9,
+                "end": 2.14
+              },
+              {
+                "text": "quan",
+                "start": 2.14,
+                "end": 2.36
+              },
+              {
+                "text": "quân",
+                "start": 2.36,
+                "end": 2.6
+              },
+              {
+                "text": "đua",
+                "start": 2.6,
+                "end": 2.78
+              },
+              {
+                "text": "hộ,",
+                "start": 2.78,
+                "end": 3.28
+              },
+              {
+                "text": "đánh",
+                "start": 3.28,
+                "end": 3.4
+              },
+              {
+                "text": "đuổi",
+                "start": 3.4,
+                "end": 3.62
+              },
+              {
+                "text": "Tô",
+                "start": 3.62,
+                "end": 3.82
+              },
+              {
+                "text": "Định,",
+                "start": 3.82,
+                "end": 4.24
+              },
+              {
+                "text": "chấm",
+                "start": 4.24,
+                "end": 4.36
+              },
+              {
+                "text": "dứt",
+                "start": 4.36,
+                "end": 4.54
+              },
+              {
+                "text": "thời",
+                "start": 4.54,
+                "end": 4.7
+              },
+              {
+                "text": "kỳ",
+                "start": 4.7,
+                "end": 4.9
+              },
+              {
+                "text": "Bắc",
+                "start": 4.9,
+                "end": 5.12
+              },
+              {
+                "text": "thuộc",
+                "start": 5.12,
+                "end": 5.36
+              },
+              {
+                "text": "lần",
+                "start": 5.36,
+                "end": 5.52
+              },
+              {
+                "text": "thứ",
+                "start": 5.52,
+                "end": 5.7
+              },
+              {
+                "text": "nhất",
+                "start": 5.7,
+                "end": 5.88
+              },
+              {
+                "text": "và",
+                "start": 5.88,
+                "end": 6.18
+              },
+              {
+                "text": "khẳng",
+                "start": 6.18,
+                "end": 6.42
+              },
+              {
+                "text": "định",
+                "start": 6.42,
+                "end": 6.6
+              },
+              {
+                "text": "ý",
+                "start": 6.6,
+                "end": 6.84
+              },
+              {
+                "text": "chí",
+                "start": 6.84,
+                "end": 7.08
+              },
+              {
+                "text": "độc",
+                "start": 7.08,
+                "end": 7.32
+              },
+              {
+                "text": "lập",
+                "start": 7.32,
+                "end": 7.46
+              },
+              {
+                "text": "bất",
+                "start": 7.46,
+                "end": 7.66
+              },
+              {
+                "text": "diệt.",
+                "start": 7.66,
+                "end": 8.22
+              }
+            ],
+            "cer": 0.013
+          }
+        }
+      ],
+      "music": "chien-thang-a-legend-will-rise-orchestra"
+    }
+  ],
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Thiện Minh",
+    "speed": 1,
+    "tailKeepSec": 3
+  },
+  "music": "a-dong-asianoriental2"
+}

@@ -1,0 +1,11 @@
+— Nguồn tài nguyên —
+Nhân vật: Open Peeps (Pablo Stanley, CC0) qua react-peeps (MIT)
+Bản đồ: Natural Earth (public domain)
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Thiện Minh (Apache-2.0) — github.com/pnnbao97/VieNeu-TTS
+Nhạc: Karst mountains — neolein (CC0 1.0)
+Nhạc: Solemn Asian String Melody Loop (Wind, Water, Wood) — CVLTIV8R (CC0 1.0)
+Nhạc: "Samurai Nights" by Majadroid (https://opengameart.org/content/samurai-nights), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Nhạc: Battle Theme A — cynicmusic (CC0 1.0)
+Nhạc: A Legend Will Rise (Orchestral) — CodeManu (CC0 1.0)
+Hiệu ứng âm thanh tổng hợp: Video Studio (CC0).
+Dựng bằng Remotion (remotion.dev).

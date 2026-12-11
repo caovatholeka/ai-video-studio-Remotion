@@ -1,0 +1,5639 @@
+{
+  "title": "Điều gì sẽ xảy ra nếu con người rơi xuống đáy đại dương?",
+  "genre": "giai-thich",
+  "motif": "giai-thich",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "transitionFrames": 15,
+  "transition": "fade",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Minh Đức",
+    "speed": 1.05
+  },
+  "credits": [
+    "Dữ liệu hải dương học: Wikipedia, NOAA, GEBCO",
+    "Nhạc nền: Freesound (CC0 và CC-BY)",
+    "Đồ họa: Video Studio 2D Remotion Engine"
+  ],
+  "scenes": [
+    {
+      "id": "intro-chao",
+      "title": "Lời chào & Giới thiệu",
+      "phase": "chao",
+      "durationInFrames": 900,
+      "music": "vien-tuong-another-space-background-tra",
+      "notes": "Host bacSi chào và mở đầu chủ đề",
+      "cues": [
+        {
+          "from": 1,
+          "to": 12.16,
+          "text": "Xin chào các bạn, rất vui được gặp lại các bạn. Bạn có bao giờ thắc mắc điều gì sẽ xảy ra nếu một con người rơi xuống đáy đại dương mà không có bất kỳ thiết bị bảo hộ nào không?",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/82bca6e32867.mp3",
+            "duration": 10.905,
+            "words": [
+              {
+                "text": "Xin",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "chào",
+                "start": 0.2,
+                "end": 0.4
+              },
+              {
+                "text": "các",
+                "start": 0.4,
+                "end": 0.54
+              },
+              {
+                "text": "bạn,",
+                "start": 0.54,
+                "end": 1.16
+              },
+              {
+                "text": "rất",
+                "start": 1.16,
+                "end": 1.32
+              },
+              {
+                "text": "vui",
+                "start": 1.32,
+                "end": 1.58
+              },
+              {
+                "text": "được",
+                "start": 1.58,
+                "end": 1.74
+              },
+              {
+                "text": "gặp",
+                "start": 1.74,
+                "end": 1.92
+              },
+              {
+                "text": "lại",
+                "start": 1.92,
+                "end": 2.06
+              },
+              {
+                "text": "các",
+                "start": 2.06,
+                "end": 2.22
+              },
+              {
+                "text": "bạn.",
+                "start": 2.22,
+                "end": 2.66
+              },
+              {
+                "text": "Bạn",
+                "start": 2.94,
+                "end": 3.18
+              },
+              {
+                "text": "có",
+                "start": 3.18,
+                "end": 3.3
+              },
+              {
+                "text": "bao",
+                "start": 3.3,
+                "end": 3.48
+              },
+              {
+                "text": "giờ",
+                "start": 3.48,
+                "end": 3.72
+              },
+              {
+                "text": "thắc",
+                "start": 3.72,
+                "end": 3.96
+              },
+              {
+                "text": "mắc",
+                "start": 3.96,
+                "end": 4.1
+              },
+              {
+                "text": "điều",
+                "start": 4.1,
+                "end": 4.28
+              },
+              {
+                "text": "gì",
+                "start": 4.28,
+                "end": 4.56
+              },
+              {
+                "text": "sẽ",
+                "start": 4.56,
+                "end": 5.06
+              },
+              {
+                "text": "xảy",
+                "start": 5.06,
+                "end": 5.34
+              },
+              {
+                "text": "ra",
+                "start": 5.34,
+                "end": 5.58
+              },
+              {
+                "text": "nếu",
+                "start": 5.58,
+                "end": 6.18
+              },
+              {
+                "text": "một",
+                "start": 6.18,
+                "end": 6.36
+              },
+              {
+                "text": "con",
+                "start": 6.36,
+                "end": 6.54
+              },
+              {
+                "text": "người",
+                "start": 6.54,
+                "end": 6.76
+              },
+              {
+                "text": "rơi",
+                "start": 6.76,
+                "end": 7.4
+              },
+              {
+                "text": "xuống",
+                "start": 7.4,
+                "end": 7.64
+              },
+              {
+                "text": "đáy",
+                "start": 7.64,
+                "end": 7.82
+              },
+              {
+                "text": "đại",
+                "start": 7.82,
+                "end": 8.06
+              },
+              {
+                "text": "dương",
+                "start": 8.06,
+                "end": 8.26
+              },
+              {
+                "text": "mà",
+                "start": 8.26,
+                "end": 8.78
+              },
+              {
+                "text": "không",
+                "start": 8.78,
+                "end": 9.04
+              },
+              {
+                "text": "có",
+                "start": 9.04,
+                "end": 9.2
+              },
+              {
+                "text": "bất",
+                "start": 9.2,
+                "end": 9.36
+              },
+              {
+                "text": "kỳ",
+                "start": 9.36,
+                "end": 9.56
+              },
+              {
+                "text": "thiết",
+                "start": 9.56,
+                "end": 9.78
+              },
+              {
+                "text": "bị",
+                "start": 9.78,
+                "end": 9.94
+              },
+              {
+                "text": "bảo",
+                "start": 9.94,
+                "end": 10.18
+              },
+              {
+                "text": "hộ",
+                "start": 10.18,
+                "end": 10.34
+              },
+              {
+                "text": "nào",
+                "start": 10.34,
+                "end": 10.5
+              },
+              {
+                "text": "không?",
+                "start": 10.5,
+                "end": 10.88
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 12.21,
+          "to": 17.5,
+          "text": "Hôm nay, chúng ta sẽ cùng nhau giải mã hành trình rơi tự do kỳ bí và nghẹt thở này.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/d8dd85904a23.mp3",
+            "duration": 5.048,
+            "words": [
+              {
+                "text": "Hôm",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "nay,",
+                "start": 0.2,
+                "end": 0.6
+              },
+              {
+                "text": "chúng",
+                "start": 0.6,
+                "end": 1.12
+              },
+              {
+                "text": "ta",
+                "start": 1.12,
+                "end": 1.32
+              },
+              {
+                "text": "sẽ",
+                "start": 1.32,
+                "end": 1.54
+              },
+              {
+                "text": "cùng",
+                "start": 1.54,
+                "end": 1.7
+              },
+              {
+                "text": "nhau",
+                "start": 1.7,
+                "end": 1.92
+              },
+              {
+                "text": "giải",
+                "start": 1.92,
+                "end": 2.12
+              },
+              {
+                "text": "mã",
+                "start": 2.12,
+                "end": 2.28
+              },
+              {
+                "text": "hành",
+                "start": 2.28,
+                "end": 2.52
+              },
+              {
+                "text": "trình",
+                "start": 2.52,
+                "end": 2.8
+              },
+              {
+                "text": "rơi",
+                "start": 2.8,
+                "end": 3.24
+              },
+              {
+                "text": "tự",
+                "start": 3.24,
+                "end": 3.42
+              },
+              {
+                "text": "do",
+                "start": 3.42,
+                "end": 3.62
+              },
+              {
+                "text": "kỳ",
+                "start": 3.62,
+                "end": 3.82
+              },
+              {
+                "text": "bí",
+                "start": 3.82,
+                "end": 4.04
+              },
+              {
+                "text": "và",
+                "start": 4.04,
+                "end": 4.38
+              },
+              {
+                "text": "nghẹt",
+                "start": 4.38,
+                "end": 4.58
+              },
+              {
+                "text": "thở",
+                "start": 4.58,
+                "end": 4.7
+              },
+              {
+                "text": "này.",
+                "start": 4.7,
+                "end": 5.06
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cau-hoi-mo-dau",
+      "title": "Điều gì sẽ giết bạn đầu tiên?",
+      "phase": "cau-hoi",
+      "durationInFrames": 960,
+      "music": "bi-an-mysterious-ambience-song21",
+      "notes": "Người rơi tự do từ mặt nước chìm dần vào vực sâu",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 6.8,
+          "text": "Hãy tưởng tượng bạn đang rơi tự do từ mặt biển xuống một vùng vực thẳm đen kịt không một bóng người.",
+          "khoanhKhac": {
+            "ten": "chìm vào bóng tối",
+            "truoc": "mặt nước sáng rực rỡ",
+            "sau": "người chìm dần vào làn nước sâu"
+          },
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/690a4c265cc0.mp3",
+            "duration": 5.748,
+            "words": [
+              {
+                "text": "Hãy",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "tưởng",
+                "start": 0.14,
+                "end": 0.34
+              },
+              {
+                "text": "tượng",
+                "start": 0.34,
+                "end": 0.6
+              },
+              {
+                "text": "bạn",
+                "start": 0.6,
+                "end": 0.94
+              },
+              {
+                "text": "đang",
+                "start": 0.94,
+                "end": 1.2
+              },
+              {
+                "text": "rơi",
+                "start": 1.2,
+                "end": 1.4
+              },
+              {
+                "text": "tự",
+                "start": 1.4,
+                "end": 1.58
+              },
+              {
+                "text": "do,",
+                "start": 1.58,
+                "end": 1.98
+              },
+              {
+                "text": "từ",
+                "start": 1.98,
+                "end": 2.38
+              },
+              {
+                "text": "mặt",
+                "start": 2.38,
+                "end": 2.58
+              },
+              {
+                "text": "biển",
+                "start": 2.58,
+                "end": 2.84
+              },
+              {
+                "text": "xuống",
+                "start": 2.84,
+                "end": 3.36
+              },
+              {
+                "text": "một",
+                "start": 3.36,
+                "end": 3.56
+              },
+              {
+                "text": "vùng",
+                "start": 3.56,
+                "end": 3.72
+              },
+              {
+                "text": "vực",
+                "start": 3.72,
+                "end": 3.92
+              },
+              {
+                "text": "thẳm",
+                "start": 3.92,
+                "end": 4.24
+              },
+              {
+                "text": "đen",
+                "start": 4.24,
+                "end": 4.44
+              },
+              {
+                "text": "kịt",
+                "start": 4.44,
+                "end": 4.72
+              },
+              {
+                "text": "không",
+                "start": 4.72,
+                "end": 4.96
+              },
+              {
+                "text": "một",
+                "start": 4.96,
+                "end": 5.14
+              },
+              {
+                "text": "bóng",
+                "start": 5.14,
+                "end": 5.34
+              },
+              {
+                "text": "người.",
+                "start": 5.34,
+                "end": 5.72
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 9,
+          "to": 16.93,
+          "text": "Giữa áp suất khổng lồ, nhiệt độ đóng băng, bóng tối vĩnh cửu và những sinh vật kỳ dị, điều gì sẽ cướp đi sinh mạng của bạn đầu tiên?",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/6934f50ee14c.mp3",
+            "duration": 7.683,
+            "words": [
+              {
+                "text": "Giữa",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "áp",
+                "start": 0.22,
+                "end": 0.38
+              },
+              {
+                "text": "suất",
+                "start": 0.38,
+                "end": 0.56
+              },
+              {
+                "text": "khổng",
+                "start": 0.56,
+                "end": 0.82
+              },
+              {
+                "text": "lồ,",
+                "start": 0.82,
+                "end": 1.48
+              },
+              {
+                "text": "nhiệt",
+                "start": 1.48,
+                "end": 1.76
+              },
+              {
+                "text": "độ",
+                "start": 1.76,
+                "end": 1.98
+              },
+              {
+                "text": "đóng",
+                "start": 1.98,
+                "end": 2.22
+              },
+              {
+                "text": "băng,",
+                "start": 2.22,
+                "end": 2.86
+              },
+              {
+                "text": "bóng",
+                "start": 2.86,
+                "end": 3.02
+              },
+              {
+                "text": "tối",
+                "start": 3.02,
+                "end": 3.22
+              },
+              {
+                "text": "vĩnh",
+                "start": 3.22,
+                "end": 3.44
+              },
+              {
+                "text": "cửu",
+                "start": 3.44,
+                "end": 3.78
+              },
+              {
+                "text": "và",
+                "start": 3.78,
+                "end": 3.96
+              },
+              {
+                "text": "những",
+                "start": 3.96,
+                "end": 4.14
+              },
+              {
+                "text": "sinh",
+                "start": 4.14,
+                "end": 4.38
+              },
+              {
+                "text": "vật",
+                "start": 4.38,
+                "end": 4.5
+              },
+              {
+                "text": "kỳ",
+                "start": 4.5,
+                "end": 4.72
+              },
+              {
+                "text": "dị,",
+                "start": 4.72,
+                "end": 5.34
+              },
+              {
+                "text": "điều",
+                "start": 5.34,
+                "end": 5.52
+              },
+              {
+                "text": "gì",
+                "start": 5.52,
+                "end": 5.72
+              },
+              {
+                "text": "sẽ",
+                "start": 5.72,
+                "end": 5.98
+              },
+              {
+                "text": "cướp",
+                "start": 5.98,
+                "end": 6.22
+              },
+              {
+                "text": "đi",
+                "start": 6.22,
+                "end": 6.36
+              },
+              {
+                "text": "sinh",
+                "start": 6.36,
+                "end": 6.6
+              },
+              {
+                "text": "mạng",
+                "start": 6.6,
+                "end": 6.8
+              },
+              {
+                "text": "của",
+                "start": 6.8,
+                "end": 6.98
+              },
+              {
+                "text": "bạn",
+                "start": 6.98,
+                "end": 7.16
+              },
+              {
+                "text": "đầu",
+                "start": 7.16,
+                "end": 7.34
+              },
+              {
+                "text": "tiên?",
+                "start": 7.34,
+                "end": 8.1
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "tang-quang-hop",
+      "title": "Tầng 1: Vùng Quang hợp (0 - 200m)",
+      "phase": "nen-tang",
+      "durationInFrames": 1020,
+      "music": "bi-an-mysterious-ambience-song21",
+      "notes": "Ánh sáng mặt trời tắt dần, thiếu oxy và ngạt nước",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 9.07,
+          "text": "Ở tầng đầu tiên, vùng quang hợp kéo dài từ mặt nước xuống độ sâu hai trăm mét. Đây là nơi ánh sáng mặt trời còn sưởi ấm được làn nước.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/94121dd60662.mp3",
+            "duration": 8.018,
+            "words": [
+              {
+                "text": "Ở",
+                "start": 0,
+                "end": 0.12
+              },
+              {
+                "text": "tầng",
+                "start": 0.12,
+                "end": 0.24
+              },
+              {
+                "text": "đầu",
+                "start": 0.24,
+                "end": 0.44
+              },
+              {
+                "text": "tiên,",
+                "start": 0.44,
+                "end": 1.04
+              },
+              {
+                "text": "vùng",
+                "start": 1.04,
+                "end": 1.2
+              },
+              {
+                "text": "quăng",
+                "start": 1.2,
+                "end": 1.36
+              },
+              {
+                "text": "hợp",
+                "start": 1.36,
+                "end": 1.54
+              },
+              {
+                "text": "kéo",
+                "start": 1.54,
+                "end": 1.76
+              },
+              {
+                "text": "dài",
+                "start": 1.76,
+                "end": 2.04
+              },
+              {
+                "text": "từ",
+                "start": 2.04,
+                "end": 2.22
+              },
+              {
+                "text": "mặt",
+                "start": 2.22,
+                "end": 2.4
+              },
+              {
+                "text": "nước",
+                "start": 2.4,
+                "end": 2.6
+              },
+              {
+                "text": "xuống",
+                "start": 2.6,
+                "end": 3.1
+              },
+              {
+                "text": "độ",
+                "start": 3.1,
+                "end": 3.24
+              },
+              {
+                "text": "sâu",
+                "start": 3.24,
+                "end": 3.46
+              },
+              {
+                "text": "200",
+                "start": 3.46,
+                "end": 3.8
+              },
+              {
+                "text": "mét.",
+                "start": 3.8,
+                "end": 4.36
+              },
+              {
+                "text": "Đây",
+                "start": 4.36,
+                "end": 4.74
+              },
+              {
+                "text": "là",
+                "start": 4.74,
+                "end": 4.92
+              },
+              {
+                "text": "nơi",
+                "start": 4.92,
+                "end": 5.14
+              },
+              {
+                "text": "ánh",
+                "start": 5.14,
+                "end": 5.36
+              },
+              {
+                "text": "sáng",
+                "start": 5.36,
+                "end": 5.6
+              },
+              {
+                "text": "mặt",
+                "start": 5.6,
+                "end": 5.78
+              },
+              {
+                "text": "trời",
+                "start": 5.78,
+                "end": 6.08
+              },
+              {
+                "text": "còn",
+                "start": 6.08,
+                "end": 6.48
+              },
+              {
+                "text": "sửa",
+                "start": 6.48,
+                "end": 6.78
+              },
+              {
+                "text": "ấm",
+                "start": 6.78,
+                "end": 7.06
+              },
+              {
+                "text": "được",
+                "start": 7.06,
+                "end": 7.46
+              },
+              {
+                "text": "là",
+                "start": 7.46,
+                "end": 7.7
+              },
+              {
+                "text": "nước.",
+                "start": 7.7,
+                "end": 8.5
+              }
+            ],
+            "cer": 0.038
+          }
+        },
+        {
+          "from": 9.5,
+          "to": 18.23,
+          "text": "Nhưng đối với một người không mang thiết bị lặn, nguyên nhân gây tử vong đầu tiên xuất hiện chỉ sau vài chục giây: đó chính là ngạt nước do thiếu oxy.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/cdf31f44009d.mp3",
+            "duration": 8.477,
+            "words": [
+              {
+                "text": "Nhưng",
+                "start": 0,
+                "end": 0.26
+              },
+              {
+                "text": "đối",
+                "start": 0.26,
+                "end": 0.48
+              },
+              {
+                "text": "với",
+                "start": 0.48,
+                "end": 0.64
+              },
+              {
+                "text": "một",
+                "start": 0.64,
+                "end": 0.76
+              },
+              {
+                "text": "người",
+                "start": 0.76,
+                "end": 1.02
+              },
+              {
+                "text": "không",
+                "start": 1.02,
+                "end": 1.3
+              },
+              {
+                "text": "mang",
+                "start": 1.3,
+                "end": 1.52
+              },
+              {
+                "text": "thiết",
+                "start": 1.52,
+                "end": 1.7
+              },
+              {
+                "text": "bị",
+                "start": 1.7,
+                "end": 1.82
+              },
+              {
+                "text": "lặn,",
+                "start": 1.82,
+                "end": 2.4
+              },
+              {
+                "text": "nguyên",
+                "start": 2.4,
+                "end": 2.72
+              },
+              {
+                "text": "nhân",
+                "start": 2.72,
+                "end": 2.86
+              },
+              {
+                "text": "gây",
+                "start": 2.86,
+                "end": 3.1
+              },
+              {
+                "text": "tử",
+                "start": 3.1,
+                "end": 3.26
+              },
+              {
+                "text": "vong",
+                "start": 3.26,
+                "end": 3.48
+              },
+              {
+                "text": "đầu",
+                "start": 3.48,
+                "end": 3.68
+              },
+              {
+                "text": "tiên",
+                "start": 3.68,
+                "end": 3.94
+              },
+              {
+                "text": "xuất",
+                "start": 3.94,
+                "end": 4.38
+              },
+              {
+                "text": "hiện",
+                "start": 4.38,
+                "end": 4.54
+              },
+              {
+                "text": "chỉ",
+                "start": 4.54,
+                "end": 4.78
+              },
+              {
+                "text": "sau",
+                "start": 4.78,
+                "end": 5.1
+              },
+              {
+                "text": "vài",
+                "start": 5.1,
+                "end": 5.36
+              },
+              {
+                "text": "chục",
+                "start": 5.36,
+                "end": 5.54
+              },
+              {
+                "text": "giây,",
+                "start": 5.54,
+                "end": 6.06
+              },
+              {
+                "text": "đó",
+                "start": 6.06,
+                "end": 6.44
+              },
+              {
+                "text": "chính",
+                "start": 6.44,
+                "end": 6.64
+              },
+              {
+                "text": "là",
+                "start": 6.64,
+                "end": 6.86
+              },
+              {
+                "text": "ngạt",
+                "start": 6.86,
+                "end": 7.1
+              },
+              {
+                "text": "nước",
+                "start": 7.1,
+                "end": 7.32
+              },
+              {
+                "text": "do",
+                "start": 7.32,
+                "end": 7.72
+              },
+              {
+                "text": "thiếu",
+                "start": 7.72,
+                "end": 7.94
+              },
+              {
+                "text": "oxy.",
+                "start": 7.94,
+                "end": 8.86
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ap-suat-tang",
+      "title": "Áp suất tăng & Chấn thương màng nhĩ",
+      "phase": "nen-tang",
+      "durationInFrames": 960,
+      "music": "cang-thang-suspense",
+      "notes": "Cứ 10 mét tăng 1 atm, màng nhĩ và xoang khí chịu áp lực",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 8.16,
+          "text": "Cứ xuống sâu thêm mười mét, áp suất nước lại tăng thêm một át-mốt-phe, tương đương trọng lượng khí quyển đè lên toàn cơ thể.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/1b4ab9f0bd5a.mp3",
+            "duration": 7.112,
+            "words": [
+              {
+                "text": "Cứ",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "xuống",
+                "start": 0.14,
+                "end": 0.4
+              },
+              {
+                "text": "sâu",
+                "start": 0.4,
+                "end": 0.6
+              },
+              {
+                "text": "thêm",
+                "start": 0.6,
+                "end": 0.82
+              },
+              {
+                "text": "10",
+                "start": 0.82,
+                "end": 1.0
+              },
+              {
+                "text": "mét,",
+                "start": 1.0,
+                "end": 1.68
+              },
+              {
+                "text": "áp",
+                "start": 1.68,
+                "end": 1.84
+              },
+              {
+                "text": "suất",
+                "start": 1.84,
+                "end": 1.96
+              },
+              {
+                "text": "nước",
+                "start": 1.96,
+                "end": 2.14
+              },
+              {
+                "text": "lại",
+                "start": 2.14,
+                "end": 2.5
+              },
+              {
+                "text": "tăng",
+                "start": 2.5,
+                "end": 2.74
+              },
+              {
+                "text": "thêm",
+                "start": 2.74,
+                "end": 2.98
+              },
+              {
+                "text": "1",
+                "start": 2.98,
+                "end": 3.16
+              },
+              {
+                "text": "atmosphere,",
+                "start": 3.16,
+                "end": 4.18
+              },
+              {
+                "text": "tương",
+                "start": 4.18,
+                "end": 4.44
+              },
+              {
+                "text": "đương",
+                "start": 4.44,
+                "end": 4.68
+              },
+              {
+                "text": "trọng",
+                "start": 4.68,
+                "end": 4.92
+              },
+              {
+                "text": "lượng",
+                "start": 4.92,
+                "end": 5.12
+              },
+              {
+                "text": "khí",
+                "start": 5.12,
+                "end": 5.36
+              },
+              {
+                "text": "quyển",
+                "start": 5.36,
+                "end": 5.58
+              },
+              {
+                "text": "đè",
+                "start": 5.58,
+                "end": 5.82
+              },
+              {
+                "text": "lên",
+                "start": 5.82,
+                "end": 6.16
+              },
+              {
+                "text": "toàn",
+                "start": 6.16,
+                "end": 6.5
+              },
+              {
+                "text": "cơ",
+                "start": 6.5,
+                "end": 6.74
+              },
+              {
+                "text": "thể.",
+                "start": 6.74,
+                "end": 7.38
+              }
+            ],
+            "cer": 0.058
+          }
+        },
+        {
+          "from": 9,
+          "to": 19.81,
+          "text": "Ở độ sâu chỉ vài mét, nếu bạn không kịp cân bằng áp suất, màng nhĩ sẽ bị kéo căng và rách toạc gây đau đớn dữ dội do chênh lệch áp suất các khoang khí.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/8384ebb9cde4.mp3",
+            "duration": 10.557,
+            "words": [
+              {
+                "text": "Ở",
+                "start": 0,
+                "end": 0.12
+              },
+              {
+                "text": "độ",
+                "start": 0.12,
+                "end": 0.26
+              },
+              {
+                "text": "sâu",
+                "start": 0.26,
+                "end": 0.54
+              },
+              {
+                "text": "chỉ",
+                "start": 0.54,
+                "end": 0.76
+              },
+              {
+                "text": "vài",
+                "start": 0.76,
+                "end": 1.02
+              },
+              {
+                "text": "mét,",
+                "start": 1.02,
+                "end": 1.58
+              },
+              {
+                "text": "nếu",
+                "start": 1.58,
+                "end": 1.98
+              },
+              {
+                "text": "bạn",
+                "start": 1.98,
+                "end": 2.18
+              },
+              {
+                "text": "không",
+                "start": 2.18,
+                "end": 2.4
+              },
+              {
+                "text": "kịp",
+                "start": 2.4,
+                "end": 2.64
+              },
+              {
+                "text": "cân",
+                "start": 2.64,
+                "end": 2.8
+              },
+              {
+                "text": "bằng",
+                "start": 2.8,
+                "end": 3.02
+              },
+              {
+                "text": "áp",
+                "start": 3.02,
+                "end": 3.32
+              },
+              {
+                "text": "suất,",
+                "start": 3.32,
+                "end": 4.02
+              },
+              {
+                "text": "màng",
+                "start": 4.02,
+                "end": 4.22
+              },
+              {
+                "text": "nhĩ",
+                "start": 4.22,
+                "end": 4.44
+              },
+              {
+                "text": "sẽ",
+                "start": 4.44,
+                "end": 4.94
+              },
+              {
+                "text": "bị",
+                "start": 4.94,
+                "end": 5.14
+              },
+              {
+                "text": "kéo",
+                "start": 5.14,
+                "end": 5.4
+              },
+              {
+                "text": "căng",
+                "start": 5.4,
+                "end": 5.64
+              },
+              {
+                "text": "và",
+                "start": 5.64,
+                "end": 6.2
+              },
+              {
+                "text": "rách",
+                "start": 6.2,
+                "end": 6.44
+              },
+              {
+                "text": "toạc",
+                "start": 6.44,
+                "end": 6.76
+              },
+              {
+                "text": "gây",
+                "start": 6.76,
+                "end": 7.1
+              },
+              {
+                "text": "đau",
+                "start": 7.1,
+                "end": 7.28
+              },
+              {
+                "text": "đớn,",
+                "start": 7.28,
+                "end": 7.9
+              },
+              {
+                "text": "dữ",
+                "start": 7.9,
+                "end": 8.04
+              },
+              {
+                "text": "dội",
+                "start": 8.04,
+                "end": 8.3
+              },
+              {
+                "text": "do",
+                "start": 8.3,
+                "end": 8.66
+              },
+              {
+                "text": "tranh",
+                "start": 8.66,
+                "end": 8.92
+              },
+              {
+                "text": "lệch",
+                "start": 8.92,
+                "end": 9.12
+              },
+              {
+                "text": "áp",
+                "start": 9.12,
+                "end": 9.32
+              },
+              {
+                "text": "suất",
+                "start": 9.32,
+                "end": 9.56
+              },
+              {
+                "text": "các",
+                "start": 9.56,
+                "end": 9.9
+              },
+              {
+                "text": "khoang",
+                "start": 9.9,
+                "end": 10.16
+              },
+              {
+                "text": "khí.",
+                "start": 10.16,
+                "end": 11.04
+              }
+            ],
+            "cer": 0.007
+          }
+        }
+      ]
+    },
+    {
+      "id": "say-nito",
+      "title": "Hội chứng say nitơ và ngộ độc khí",
+      "phase": "nen-tang",
+      "durationInFrames": 1020,
+      "music": "cang-thang-suspense",
+      "notes": "Áp suất cao làm nitơ ngấm vào thần kinh",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 7.14,
+          "text": "Nếu bạn có một bình dưỡng khí thông thường, liệu có an toàn không? Câu trả lời là hoàn toàn không.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/9a2dbe0ef162.mp3",
+            "duration": 6.085,
+            "words": [
+              {
+                "text": "Nếu",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "bạn",
+                "start": 0.2,
+                "end": 0.38
+              },
+              {
+                "text": "có",
+                "start": 0.38,
+                "end": 0.62
+              },
+              {
+                "text": "một",
+                "start": 0.62,
+                "end": 0.82
+              },
+              {
+                "text": "bình",
+                "start": 0.82,
+                "end": 0.98
+              },
+              {
+                "text": "dưỡng",
+                "start": 0.98,
+                "end": 1.22
+              },
+              {
+                "text": "khí",
+                "start": 1.22,
+                "end": 1.42
+              },
+              {
+                "text": "thông",
+                "start": 1.42,
+                "end": 1.56
+              },
+              {
+                "text": "thường,",
+                "start": 1.56,
+                "end": 2.14
+              },
+              {
+                "text": "liệu",
+                "start": 2.14,
+                "end": 2.48
+              },
+              {
+                "text": "có",
+                "start": 2.48,
+                "end": 2.68
+              },
+              {
+                "text": "an",
+                "start": 2.68,
+                "end": 2.86
+              },
+              {
+                "text": "toàn",
+                "start": 2.86,
+                "end": 3.08
+              },
+              {
+                "text": "không?",
+                "start": 3.08,
+                "end": 3.46
+              },
+              {
+                "text": "Câu",
+                "start": 4.24,
+                "end": 4.46
+              },
+              {
+                "text": "trả",
+                "start": 4.46,
+                "end": 4.64
+              },
+              {
+                "text": "lời",
+                "start": 4.64,
+                "end": 4.84
+              },
+              {
+                "text": "là",
+                "start": 4.84,
+                "end": 5.24
+              },
+              {
+                "text": "hoàn",
+                "start": 5.24,
+                "end": 5.52
+              },
+              {
+                "text": "toàn",
+                "start": 5.52,
+                "end": 5.72
+              },
+              {
+                "text": "không.",
+                "start": 5.72,
+                "end": 6.52
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 9,
+          "to": 19.02,
+          "text": "Khi vượt qua mốc bốn mươi mét, áp suất nén lượng khí nitơ ngấm thẳng vào mô thần kinh, gây ra hội chứng say nitơ khiến nạn nhân mất kiểm soát và lú lẫn.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/6f8b2bfe169b.mp3",
+            "duration": 9.766,
+            "words": [
+              {
+                "text": "Khi",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "vượt",
+                "start": 0.18,
+                "end": 0.42
+              },
+              {
+                "text": "qua",
+                "start": 0.42,
+                "end": 0.6
+              },
+              {
+                "text": "mốc",
+                "start": 0.6,
+                "end": 0.78
+              },
+              {
+                "text": "40",
+                "start": 0.78,
+                "end": 1.08
+              },
+              {
+                "text": "mét,",
+                "start": 1.08,
+                "end": 1.68
+              },
+              {
+                "text": "áp",
+                "start": 1.68,
+                "end": 1.84
+              },
+              {
+                "text": "suất",
+                "start": 1.84,
+                "end": 2.0
+              },
+              {
+                "text": "nén",
+                "start": 2.0,
+                "end": 2.2
+              },
+              {
+                "text": "lượng,",
+                "start": 2.2,
+                "end": 2.72
+              },
+              {
+                "text": "khí",
+                "start": 2.72,
+                "end": 2.94
+              },
+              {
+                "text": "niter",
+                "start": 2.94,
+                "end": 3.26
+              },
+              {
+                "text": "ngấm",
+                "start": 3.26,
+                "end": 3.78
+              },
+              {
+                "text": "thẳng",
+                "start": 3.78,
+                "end": 4.08
+              },
+              {
+                "text": "vào",
+                "start": 4.08,
+                "end": 4.48
+              },
+              {
+                "text": "mô",
+                "start": 4.48,
+                "end": 4.68
+              },
+              {
+                "text": "thần",
+                "start": 4.68,
+                "end": 4.84
+              },
+              {
+                "text": "kinh,",
+                "start": 4.84,
+                "end": 5.38
+              },
+              {
+                "text": "gây",
+                "start": 5.38,
+                "end": 5.74
+              },
+              {
+                "text": "ra",
+                "start": 5.74,
+                "end": 5.9
+              },
+              {
+                "text": "hội",
+                "start": 5.9,
+                "end": 6.08
+              },
+              {
+                "text": "chứng",
+                "start": 6.08,
+                "end": 6.3
+              },
+              {
+                "text": "say",
+                "start": 6.3,
+                "end": 6.52
+              },
+              {
+                "text": "niter",
+                "start": 6.52,
+                "end": 6.9
+              },
+              {
+                "text": "khiến",
+                "start": 6.9,
+                "end": 7.44
+              },
+              {
+                "text": "nạn",
+                "start": 7.44,
+                "end": 7.64
+              },
+              {
+                "text": "nhân",
+                "start": 7.64,
+                "end": 7.84
+              },
+              {
+                "text": "mất",
+                "start": 7.84,
+                "end": 8.22
+              },
+              {
+                "text": "kiểm",
+                "start": 8.22,
+                "end": 8.44
+              },
+              {
+                "text": "soát",
+                "start": 8.44,
+                "end": 8.72
+              },
+              {
+                "text": "và",
+                "start": 8.72,
+                "end": 9.22
+              },
+              {
+                "text": "lú",
+                "start": 9.22,
+                "end": 9.46
+              },
+              {
+                "text": "lẫn.",
+                "start": 9.46,
+                "end": 10.14
+              }
+            ],
+            "cer": 0.027
+          }
+        }
+      ]
+    },
+    {
+      "id": "tang-chang-vang",
+      "title": "Tầng 2: Vùng Chạng vạng (200 - 1.000m)",
+      "phase": "giai-thich",
+      "durationInFrames": 1020,
+      "music": "u-am-insistent-background-loop",
+      "notes": "Nhiệt độ tụt xuống 4°C, hạ thân nhiệt cấp tính",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 7.07,
+          "text": "Xuống đến tầng chạng vạng, từ hai trăm đến một nghìn mét, ánh sáng mặt trời yếu dần rồi tắt hẳn.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/346768343c7b.mp3",
+            "duration": 6.015,
+            "words": [
+              {
+                "text": "Xuống",
+                "start": 0,
+                "end": 0.24
+              },
+              {
+                "text": "đến",
+                "start": 0.24,
+                "end": 0.4
+              },
+              {
+                "text": "tầng",
+                "start": 0.4,
+                "end": 0.64
+              },
+              {
+                "text": "trạng",
+                "start": 0.64,
+                "end": 0.84
+              },
+              {
+                "text": "vạng,",
+                "start": 0.84,
+                "end": 1.38
+              },
+              {
+                "text": "từ",
+                "start": 1.38,
+                "end": 1.78
+              },
+              {
+                "text": "200",
+                "start": 1.78,
+                "end": 2.16
+              },
+              {
+                "text": "đến",
+                "start": 2.16,
+                "end": 2.66
+              },
+              {
+                "text": "1",
+                "start": 2.66,
+                "end": 2.9
+              },
+              {
+                "text": ".000",
+                "start": 2.9,
+                "end": 3.06
+              },
+              {
+                "text": "mét,",
+                "start": 3.06,
+                "end": 3.76
+              },
+              {
+                "text": "ánh",
+                "start": 3.76,
+                "end": 3.88
+              },
+              {
+                "text": "sáng",
+                "start": 3.88,
+                "end": 4.12
+              },
+              {
+                "text": "mặt",
+                "start": 4.12,
+                "end": 4.32
+              },
+              {
+                "text": "trời",
+                "start": 4.32,
+                "end": 4.62
+              },
+              {
+                "text": "yếu",
+                "start": 4.62,
+                "end": 4.9
+              },
+              {
+                "text": "dần",
+                "start": 4.9,
+                "end": 5.14
+              },
+              {
+                "text": "rồi",
+                "start": 5.14,
+                "end": 5.46
+              },
+              {
+                "text": "tắt",
+                "start": 5.46,
+                "end": 5.66
+              },
+              {
+                "text": "hẳn.",
+                "start": 5.66,
+                "end": 6.26
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 9.5,
+          "to": 19.11,
+          "text": "Nhiệt độ nước tụt dốc không phanh từ hai mươi độ C xuống chỉ còn bốn độ C. Nước hấp thụ nhiệt cực nhanh, khiến nạn nhân bị hạ thân nhiệt cấp tính chỉ trong vài phút.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/7d8ce67aad9a.mp3",
+            "duration": 9.362,
+            "words": [
+              {
+                "text": "Nhiệt",
+                "start": 0,
+                "end": 0.24
+              },
+              {
+                "text": "độ",
+                "start": 0.24,
+                "end": 0.46
+              },
+              {
+                "text": "nước",
+                "start": 0.46,
+                "end": 0.7
+              },
+              {
+                "text": "tụt",
+                "start": 0.7,
+                "end": 0.94
+              },
+              {
+                "text": "dốc",
+                "start": 0.94,
+                "end": 1.1
+              },
+              {
+                "text": "không",
+                "start": 1.1,
+                "end": 1.46
+              },
+              {
+                "text": "phanh",
+                "start": 1.46,
+                "end": 1.7
+              },
+              {
+                "text": "từ",
+                "start": 1.7,
+                "end": 2.06
+              },
+              {
+                "text": "20",
+                "start": 2.06,
+                "end": 2.38
+              },
+              {
+                "text": "độ",
+                "start": 2.38,
+                "end": 2.56
+              },
+              {
+                "text": "C",
+                "start": 2.56,
+                "end": 2.78
+              },
+              {
+                "text": "xuống",
+                "start": 2.78,
+                "end": 3.38
+              },
+              {
+                "text": "chỉ",
+                "start": 3.38,
+                "end": 3.52
+              },
+              {
+                "text": "còn",
+                "start": 3.52,
+                "end": 3.78
+              },
+              {
+                "text": "4",
+                "start": 3.78,
+                "end": 3.98
+              },
+              {
+                "text": "độ",
+                "start": 3.98,
+                "end": 4.14
+              },
+              {
+                "text": "C.",
+                "start": 4.14,
+                "end": 4.72
+              },
+              {
+                "text": "Nước",
+                "start": 4.72,
+                "end": 5.1
+              },
+              {
+                "text": "hấp",
+                "start": 5.1,
+                "end": 5.26
+              },
+              {
+                "text": "thụ",
+                "start": 5.26,
+                "end": 5.44
+              },
+              {
+                "text": "nhiệt",
+                "start": 5.44,
+                "end": 5.62
+              },
+              {
+                "text": "cực",
+                "start": 5.62,
+                "end": 5.8
+              },
+              {
+                "text": "nhanh,",
+                "start": 5.8,
+                "end": 6.3
+              },
+              {
+                "text": "khiến",
+                "start": 6.3,
+                "end": 6.7
+              },
+              {
+                "text": "nạn",
+                "start": 6.7,
+                "end": 6.9
+              },
+              {
+                "text": "nhân",
+                "start": 6.9,
+                "end": 7.08
+              },
+              {
+                "text": "bị",
+                "start": 7.08,
+                "end": 7.3
+              },
+              {
+                "text": "hạ",
+                "start": 7.3,
+                "end": 7.46
+              },
+              {
+                "text": "thân",
+                "start": 7.46,
+                "end": 7.66
+              },
+              {
+                "text": "nhiệt",
+                "start": 7.66,
+                "end": 7.86
+              },
+              {
+                "text": "cấp",
+                "start": 7.86,
+                "end": 8.06
+              },
+              {
+                "text": "tính",
+                "start": 8.06,
+                "end": 8.28
+              },
+              {
+                "text": "chỉ",
+                "start": 8.28,
+                "end": 8.54
+              },
+              {
+                "text": "trong",
+                "start": 8.54,
+                "end": 8.88
+              },
+              {
+                "text": "vài",
+                "start": 8.88,
+                "end": 9.08
+              },
+              {
+                "text": "phút.",
+                "start": 9.08,
+                "end": 9.82
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ap-suat-1000m",
+      "title": "Áp suất 100 atm & Phổi bị ép nát",
+      "phase": "giai-thich",
+      "durationInFrames": 960,
+      "music": "cang-thang-tension",
+      "notes": "Áp suất 100 atm, thể tích phổi co rúm",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 8.12,
+          "text": "Tại độ sâu một nghìn mét, áp suất nước đạt tới một trăm át-mốt-phe, tương đương một trăm kilôgam đè lên mỗi centimet vuông.",
+          "khoanhKhac": {
+            "ten": "áp suất ép nát phổi",
+            "truoc": "lá phổi căng tròn",
+            "sau": "phổi bị nén ép co rúm"
+          },
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/e76f58fda742.mp3",
+            "duration": 7.066,
+            "words": [
+              {
+                "text": "Tại",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "độ",
+                "start": 0.14,
+                "end": 0.28
+              },
+              {
+                "text": "sâu",
+                "start": 0.28,
+                "end": 0.54
+              },
+              {
+                "text": "1",
+                "start": 0.54,
+                "end": 0.72
+              },
+              {
+                "text": ".000",
+                "start": 0.72,
+                "end": 0.86
+              },
+              {
+                "text": "mét,",
+                "start": 0.86,
+                "end": 1.5
+              },
+              {
+                "text": "áp",
+                "start": 1.5,
+                "end": 1.66
+              },
+              {
+                "text": "suất",
+                "start": 1.66,
+                "end": 1.8
+              },
+              {
+                "text": "nước",
+                "start": 1.8,
+                "end": 2.0
+              },
+              {
+                "text": "đạt",
+                "start": 2.0,
+                "end": 2.32
+              },
+              {
+                "text": "tới",
+                "start": 2.32,
+                "end": 2.58
+              },
+              {
+                "text": "100",
+                "start": 2.58,
+                "end": 2.94
+              },
+              {
+                "text": "atm,",
+                "start": 2.94,
+                "end": 3.76
+              },
+              {
+                "text": "tương",
+                "start": 3.76,
+                "end": 4.34
+              },
+              {
+                "text": "đương",
+                "start": 4.34,
+                "end": 4.54
+              },
+              {
+                "text": "100",
+                "start": 4.54,
+                "end": 4.94
+              },
+              {
+                "text": "kg",
+                "start": 4.94,
+                "end": 5.42
+              },
+              {
+                "text": "đẻ",
+                "start": 5.42,
+                "end": 5.74
+              },
+              {
+                "text": "lên",
+                "start": 5.74,
+                "end": 5.96
+              },
+              {
+                "text": "mỗi",
+                "start": 5.96,
+                "end": 6.2
+              },
+              {
+                "text": "cm",
+                "start": 6.2,
+                "end": 6.52
+              },
+              {
+                "text": "vuông.",
+                "start": 6.52,
+                "end": 7.54
+              }
+            ],
+            "cer": 0.167
+          }
+        },
+        {
+          "from": 9,
+          "to": 16.44,
+          "text": "Toàn bộ thể tích không khí trong phổi bị nén ép chỉ còn một phần trăm, lồng ngực sụp đổ hoàn toàn trước sức ép khủng khiếp của nước.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/aa056ba6895e.mp3",
+            "duration": 7.188,
+            "words": [
+              {
+                "text": "Toàn",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "bộ",
+                "start": 0.16,
+                "end": 0.36
+              },
+              {
+                "text": "thể",
+                "start": 0.36,
+                "end": 0.54
+              },
+              {
+                "text": "tích",
+                "start": 0.54,
+                "end": 0.74
+              },
+              {
+                "text": "không",
+                "start": 0.74,
+                "end": 0.9
+              },
+              {
+                "text": "khí",
+                "start": 0.9,
+                "end": 1.14
+              },
+              {
+                "text": "trong",
+                "start": 1.14,
+                "end": 1.36
+              },
+              {
+                "text": "phổi",
+                "start": 1.36,
+                "end": 1.68
+              },
+              {
+                "text": "bị",
+                "start": 1.68,
+                "end": 1.94
+              },
+              {
+                "text": "nén",
+                "start": 1.94,
+                "end": 2.16
+              },
+              {
+                "text": "ép",
+                "start": 2.16,
+                "end": 2.36
+              },
+              {
+                "text": "chỉ",
+                "start": 2.36,
+                "end": 2.84
+              },
+              {
+                "text": "còn",
+                "start": 2.84,
+                "end": 3.04
+              },
+              {
+                "text": "1",
+                "start": 3.04,
+                "end": 3.22
+              },
+              {
+                "text": "%",
+                "start": 3.22,
+                "end": 3.56
+              },
+              {
+                "text": "lồng",
+                "start": 3.56,
+                "end": 4.18
+              },
+              {
+                "text": "ngực",
+                "start": 4.18,
+                "end": 4.38
+              },
+              {
+                "text": "sụp",
+                "start": 4.38,
+                "end": 4.68
+              },
+              {
+                "text": "đổ",
+                "start": 4.68,
+                "end": 4.88
+              },
+              {
+                "text": "hoàn",
+                "start": 4.88,
+                "end": 5.12
+              },
+              {
+                "text": "toàn",
+                "start": 5.12,
+                "end": 5.4
+              },
+              {
+                "text": "trước",
+                "start": 5.4,
+                "end": 5.86
+              },
+              {
+                "text": "sức",
+                "start": 5.86,
+                "end": 6.12
+              },
+              {
+                "text": "ép",
+                "start": 6.12,
+                "end": 6.26
+              },
+              {
+                "text": "khủng",
+                "start": 6.26,
+                "end": 6.52
+              },
+              {
+                "text": "khiếp",
+                "start": 6.52,
+                "end": 6.72
+              },
+              {
+                "text": "của",
+                "start": 6.72,
+                "end": 6.9
+              },
+              {
+                "text": "nước.",
+                "start": 6.9,
+                "end": 7.62
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "tang-nua-dem",
+      "title": "Tầng 3: Vùng Nửa đêm (1.000 - 4.000m)",
+      "phase": "giai-thich",
+      "durationInFrames": 1020,
+      "music": "u-am-lost-in-a-bad-place-horror-a",
+      "notes": "Bóng tối tuyệt đối 100%, ngăn đá vĩnh cửu",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 7.83,
+          "text": "Chào mừng bạn đến với vùng nửa đêm, độ sâu từ một nghìn đến bốn nghìn mét. Tại đây, bóng tối là tuyệt đối.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/c1e36c73cd8d.mp3",
+            "duration": 6.775,
+            "words": [
+              {
+                "text": "Chào",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "mừng",
+                "start": 0.18,
+                "end": 0.42
+              },
+              {
+                "text": "bạn",
+                "start": 0.42,
+                "end": 0.7
+              },
+              {
+                "text": "đến",
+                "start": 0.7,
+                "end": 0.92
+              },
+              {
+                "text": "với",
+                "start": 0.92,
+                "end": 1.1
+              },
+              {
+                "text": "vùng",
+                "start": 1.1,
+                "end": 1.3
+              },
+              {
+                "text": "nửa",
+                "start": 1.3,
+                "end": 1.52
+              },
+              {
+                "text": "đêm,",
+                "start": 1.52,
+                "end": 2.14
+              },
+              {
+                "text": "độ",
+                "start": 2.14,
+                "end": 2.32
+              },
+              {
+                "text": "sâu",
+                "start": 2.32,
+                "end": 2.62
+              },
+              {
+                "text": "từ",
+                "start": 2.62,
+                "end": 2.82
+              },
+              {
+                "text": "1",
+                "start": 2.82,
+                "end": 3.0
+              },
+              {
+                "text": ".000",
+                "start": 3.0,
+                "end": 3.16
+              },
+              {
+                "text": "đến",
+                "start": 3.16,
+                "end": 3.44
+              },
+              {
+                "text": "4",
+                "start": 3.44,
+                "end": 3.68
+              },
+              {
+                "text": ".000",
+                "start": 3.68,
+                "end": 3.88
+              },
+              {
+                "text": "mét.",
+                "start": 3.88,
+                "end": 4.36
+              },
+              {
+                "text": "Tại",
+                "start": 4.76,
+                "end": 4.94
+              },
+              {
+                "text": "đây,",
+                "start": 4.94,
+                "end": 5.46
+              },
+              {
+                "text": "bóng",
+                "start": 5.46,
+                "end": 5.64
+              },
+              {
+                "text": "tối",
+                "start": 5.64,
+                "end": 5.92
+              },
+              {
+                "text": "là",
+                "start": 5.92,
+                "end": 6.22
+              },
+              {
+                "text": "tuyệt",
+                "start": 6.22,
+                "end": 6.4
+              },
+              {
+                "text": "đối.",
+                "start": 6.4,
+                "end": 7.26
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 9,
+          "to": 17.41,
+          "text": "Không có bất kỳ một hạt ánh sáng mặt trời nào có thể xuyên thủng tới tầng nước này. Môi trường xung quanh lạnh giá như một ngăn đá vĩnh cửu.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/2fae1b3360f7.mp3",
+            "duration": 8.159,
+            "words": [
+              {
+                "text": "Không",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "có",
+                "start": 0.2,
+                "end": 0.4
+              },
+              {
+                "text": "bất",
+                "start": 0.4,
+                "end": 0.58
+              },
+              {
+                "text": "kỳ",
+                "start": 0.58,
+                "end": 0.78
+              },
+              {
+                "text": "một",
+                "start": 0.78,
+                "end": 0.98
+              },
+              {
+                "text": "hạt",
+                "start": 0.98,
+                "end": 1.16
+              },
+              {
+                "text": "ánh",
+                "start": 1.16,
+                "end": 1.38
+              },
+              {
+                "text": "sáng",
+                "start": 1.38,
+                "end": 1.62
+              },
+              {
+                "text": "mặt",
+                "start": 1.62,
+                "end": 1.82
+              },
+              {
+                "text": "trời",
+                "start": 1.82,
+                "end": 2.0
+              },
+              {
+                "text": "nào",
+                "start": 2.0,
+                "end": 2.22
+              },
+              {
+                "text": "Có",
+                "start": 2.38,
+                "end": 2.74
+              },
+              {
+                "text": "thể",
+                "start": 2.74,
+                "end": 2.9
+              },
+              {
+                "text": "xuyên",
+                "start": 2.9,
+                "end": 3.18
+              },
+              {
+                "text": "thùng",
+                "start": 3.18,
+                "end": 3.4
+              },
+              {
+                "text": "tới",
+                "start": 3.4,
+                "end": 3.64
+              },
+              {
+                "text": "tầng",
+                "start": 3.64,
+                "end": 3.78
+              },
+              {
+                "text": "nước",
+                "start": 3.78,
+                "end": 3.96
+              },
+              {
+                "text": "này",
+                "start": 3.96,
+                "end": 4.16
+              },
+              {
+                "text": "Môi",
+                "start": 4.74,
+                "end": 5.18
+              },
+              {
+                "text": "trường",
+                "start": 5.18,
+                "end": 5.4
+              },
+              {
+                "text": "xung",
+                "start": 5.4,
+                "end": 5.66
+              },
+              {
+                "text": "quanh",
+                "start": 5.66,
+                "end": 5.86
+              },
+              {
+                "text": "lạnh",
+                "start": 5.86,
+                "end": 6.08
+              },
+              {
+                "text": "giá",
+                "start": 6.08,
+                "end": 6.44
+              },
+              {
+                "text": "Như",
+                "start": 6.72,
+                "end": 6.88
+              },
+              {
+                "text": "một",
+                "start": 6.88,
+                "end": 7.08
+              },
+              {
+                "text": "ngăn",
+                "start": 7.08,
+                "end": 7.28
+              },
+              {
+                "text": "đá",
+                "start": 7.28,
+                "end": 7.54
+              },
+              {
+                "text": "vĩnh",
+                "start": 7.54,
+                "end": 7.78
+              },
+              {
+                "text": "cửu",
+                "start": 7.78,
+                "end": 8.08
+              }
+            ],
+            "cer": 0.007
+          }
+        }
+      ]
+    },
+    {
+      "id": "phat-quang-sinh-hoc",
+      "title": "Sinh vật phát quang sinh học",
+      "phase": "giai-thich",
+      "durationInFrames": 1080,
+      "music": "vien-tuong-pondering-the-cosmos",
+      "notes": "Cá cần câu và mực khổng lồ phát sáng",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 7.28,
+          "text": "Nhưng bóng tối không có nghĩa là hoang tàn. Trong đêm đen đại dương, những đốm sáng ma mị bắt đầu nhấp nháy.",
+          "khoanhKhac": {
+            "ten": "cá cần câu phát sáng",
+            "truoc": "bóng tối đen đặc",
+            "sau": "ánh đèn lân tinh bừng sáng"
+          },
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/cb0e33ec93ab.mp3",
+            "duration": 6.227,
+            "words": [
+              {
+                "text": "Nhưng",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "bóng",
+                "start": 0.2,
+                "end": 0.38
+              },
+              {
+                "text": "tối",
+                "start": 0.38,
+                "end": 0.62
+              },
+              {
+                "text": "không",
+                "start": 0.62,
+                "end": 0.92
+              },
+              {
+                "text": "có",
+                "start": 0.92,
+                "end": 1.06
+              },
+              {
+                "text": "nghĩa",
+                "start": 1.06,
+                "end": 1.28
+              },
+              {
+                "text": "là",
+                "start": 1.28,
+                "end": 1.42
+              },
+              {
+                "text": "hoang",
+                "start": 1.42,
+                "end": 1.64
+              },
+              {
+                "text": "tàn.",
+                "start": 1.64,
+                "end": 2.16
+              },
+              {
+                "text": "Trong",
+                "start": 2.36,
+                "end": 2.56
+              },
+              {
+                "text": "đêm",
+                "start": 2.56,
+                "end": 2.74
+              },
+              {
+                "text": "đen",
+                "start": 2.74,
+                "end": 2.92
+              },
+              {
+                "text": "đại",
+                "start": 2.92,
+                "end": 3.1
+              },
+              {
+                "text": "dương,",
+                "start": 3.1,
+                "end": 3.66
+              },
+              {
+                "text": "những",
+                "start": 3.66,
+                "end": 4.02
+              },
+              {
+                "text": "đốm",
+                "start": 4.02,
+                "end": 4.28
+              },
+              {
+                "text": "sáng",
+                "start": 4.28,
+                "end": 4.54
+              },
+              {
+                "text": "ma",
+                "start": 4.54,
+                "end": 4.74
+              },
+              {
+                "text": "mị",
+                "start": 4.74,
+                "end": 5.0
+              },
+              {
+                "text": "bắt",
+                "start": 5.0,
+                "end": 5.38
+              },
+              {
+                "text": "đầu",
+                "start": 5.38,
+                "end": 5.6
+              },
+              {
+                "text": "nhấp",
+                "start": 5.6,
+                "end": 5.82
+              },
+              {
+                "text": "nháy.",
+                "start": 5.82,
+                "end": 6.64
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 9.5,
+          "to": 19.42,
+          "text": "Hơn bảy mươi lăm phần trăm sinh vật nơi đây tự tạo ra ánh sáng sinh học. Những con cá cần câu dùng mồi phát sáng nhử mồi, và mực khổng lồ lướt qua như bóng ma.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/631795012359.mp3",
+            "duration": 9.673,
+            "words": [
+              {
+                "text": "Hơn",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "75",
+                "start": 0.22,
+                "end": 0.64
+              },
+              {
+                "text": "%",
+                "start": 0.64,
+                "end": 0.96
+              },
+              {
+                "text": "sinh",
+                "start": 0.96,
+                "end": 1.34
+              },
+              {
+                "text": "vật",
+                "start": 1.34,
+                "end": 1.46
+              },
+              {
+                "text": "nơi",
+                "start": 1.46,
+                "end": 1.62
+              },
+              {
+                "text": "đây",
+                "start": 1.62,
+                "end": 1.8
+              },
+              {
+                "text": "tự",
+                "start": 1.8,
+                "end": 2.3
+              },
+              {
+                "text": "tạo",
+                "start": 2.3,
+                "end": 2.54
+              },
+              {
+                "text": "ra",
+                "start": 2.54,
+                "end": 2.72
+              },
+              {
+                "text": "ánh",
+                "start": 2.72,
+                "end": 2.88
+              },
+              {
+                "text": "sáng",
+                "start": 2.88,
+                "end": 3.08
+              },
+              {
+                "text": "sinh",
+                "start": 3.08,
+                "end": 3.3
+              },
+              {
+                "text": "học.",
+                "start": 3.3,
+                "end": 3.62
+              },
+              {
+                "text": "Những",
+                "start": 4.14,
+                "end": 4.34
+              },
+              {
+                "text": "con",
+                "start": 4.34,
+                "end": 4.52
+              },
+              {
+                "text": "cá",
+                "start": 4.52,
+                "end": 4.74
+              },
+              {
+                "text": "cần",
+                "start": 4.74,
+                "end": 5.12
+              },
+              {
+                "text": "câu",
+                "start": 5.12,
+                "end": 5.42
+              },
+              {
+                "text": "dùng",
+                "start": 5.42,
+                "end": 5.6
+              },
+              {
+                "text": "mồi",
+                "start": 5.6,
+                "end": 5.84
+              },
+              {
+                "text": "phát",
+                "start": 5.84,
+                "end": 6.08
+              },
+              {
+                "text": "sáng",
+                "start": 6.08,
+                "end": 6.32
+              },
+              {
+                "text": "nhiều",
+                "start": 6.32,
+                "end": 6.5
+              },
+              {
+                "text": "mồi",
+                "start": 6.5,
+                "end": 6.76
+              },
+              {
+                "text": "và",
+                "start": 6.76,
+                "end": 7.26
+              },
+              {
+                "text": "mực",
+                "start": 7.26,
+                "end": 7.54
+              },
+              {
+                "text": "khổng",
+                "start": 7.54,
+                "end": 7.8
+              },
+              {
+                "text": "lồ",
+                "start": 7.8,
+                "end": 8.04
+              },
+              {
+                "text": "lướt",
+                "start": 8.04,
+                "end": 8.5
+              },
+              {
+                "text": "qua",
+                "start": 8.5,
+                "end": 8.76
+              },
+              {
+                "text": "như",
+                "start": 8.76,
+                "end": 9.1
+              },
+              {
+                "text": "bóng",
+                "start": 9.1,
+                "end": 9.32
+              },
+              {
+                "text": "ma.",
+                "start": 9.32,
+                "end": 10.16
+              }
+            ],
+            "cer": 0.019
+          }
+        }
+      ]
+    },
+    {
+      "id": "tuyet-bien",
+      "title": "Hiện tượng Tuyết biển kỳ thú",
+      "phase": "giai-thich",
+      "durationInFrames": 960,
+      "music": "vien-tuong-pondering-the-cosmos",
+      "notes": "Mưa hữu cơ tuyết biển rơi chậm rãi",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 7.14,
+          "text": "Để tồn tại ở nơi không có thực vật quang hợp, thức ăn đến từ một hiện tượng kỳ thú gọi là tuyết biển.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/c286ce6d91d6.mp3",
+            "duration": 6.092,
+            "words": [
+              {
+                "text": "Để",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "tồn",
+                "start": 0.16,
+                "end": 0.36
+              },
+              {
+                "text": "tại",
+                "start": 0.36,
+                "end": 0.58
+              },
+              {
+                "text": "ở",
+                "start": 0.58,
+                "end": 0.74
+              },
+              {
+                "text": "nơi",
+                "start": 0.74,
+                "end": 0.96
+              },
+              {
+                "text": "không",
+                "start": 0.96,
+                "end": 1.18
+              },
+              {
+                "text": "có",
+                "start": 1.18,
+                "end": 1.34
+              },
+              {
+                "text": "thực",
+                "start": 1.34,
+                "end": 1.46
+              },
+              {
+                "text": "vật",
+                "start": 1.46,
+                "end": 1.66
+              },
+              {
+                "text": "quang",
+                "start": 1.66,
+                "end": 1.86
+              },
+              {
+                "text": "hợp,",
+                "start": 1.86,
+                "end": 2.8
+              },
+              {
+                "text": "thức",
+                "start": 2.8,
+                "end": 2.98
+              },
+              {
+                "text": "ăn",
+                "start": 2.98,
+                "end": 3.16
+              },
+              {
+                "text": "đến",
+                "start": 3.16,
+                "end": 3.38
+              },
+              {
+                "text": "từ",
+                "start": 3.38,
+                "end": 3.62
+              },
+              {
+                "text": "một",
+                "start": 3.62,
+                "end": 3.8
+              },
+              {
+                "text": "hiện",
+                "start": 3.8,
+                "end": 3.96
+              },
+              {
+                "text": "tượng",
+                "start": 3.96,
+                "end": 4.26
+              },
+              {
+                "text": "kỳ",
+                "start": 4.26,
+                "end": 4.54
+              },
+              {
+                "text": "thú",
+                "start": 4.54,
+                "end": 4.78
+              },
+              {
+                "text": "gọi",
+                "start": 4.78,
+                "end": 5.34
+              },
+              {
+                "text": "là",
+                "start": 5.34,
+                "end": 5.52
+              },
+              {
+                "text": "tuyết",
+                "start": 5.52,
+                "end": 5.74
+              },
+              {
+                "text": "biển.",
+                "start": 5.74,
+                "end": 6.32
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 9,
+          "to": 15.87,
+          "text": "Đó là những mảnh vụn hữu cơ từ tầng mặt rơi chầm chậm xuống đáy như một cơn mưa tuyết trắng muốt không bao giờ dứt.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/0397b409205f.mp3",
+            "duration": 6.621,
+            "words": [
+              {
+                "text": "Đó",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "là",
+                "start": 0.22,
+                "end": 0.38
+              },
+              {
+                "text": "những",
+                "start": 0.38,
+                "end": 0.54
+              },
+              {
+                "text": "mảnh",
+                "start": 0.54,
+                "end": 0.78
+              },
+              {
+                "text": "vụn",
+                "start": 0.78,
+                "end": 1.0
+              },
+              {
+                "text": "hữu",
+                "start": 1.0,
+                "end": 1.18
+              },
+              {
+                "text": "cơ",
+                "start": 1.18,
+                "end": 1.44
+              },
+              {
+                "text": "từ",
+                "start": 1.44,
+                "end": 1.84
+              },
+              {
+                "text": "tầng",
+                "start": 1.84,
+                "end": 2.04
+              },
+              {
+                "text": "mặt",
+                "start": 2.04,
+                "end": 2.28
+              },
+              {
+                "text": "rơi",
+                "start": 2.28,
+                "end": 2.78
+              },
+              {
+                "text": "chậm",
+                "start": 2.78,
+                "end": 3.02
+              },
+              {
+                "text": "chậm",
+                "start": 3.02,
+                "end": 3.26
+              },
+              {
+                "text": "xuống",
+                "start": 3.26,
+                "end": 3.5
+              },
+              {
+                "text": "đáy",
+                "start": 3.5,
+                "end": 3.78
+              },
+              {
+                "text": "như",
+                "start": 3.78,
+                "end": 4.3
+              },
+              {
+                "text": "một",
+                "start": 4.3,
+                "end": 4.5
+              },
+              {
+                "text": "cơn",
+                "start": 4.5,
+                "end": 4.7
+              },
+              {
+                "text": "mưa",
+                "start": 4.7,
+                "end": 4.92
+              },
+              {
+                "text": "tuyết",
+                "start": 4.92,
+                "end": 5.16
+              },
+              {
+                "text": "trắng",
+                "start": 5.16,
+                "end": 5.44
+              },
+              {
+                "text": "muốt",
+                "start": 5.44,
+                "end": 5.9
+              },
+              {
+                "text": "không",
+                "start": 5.9,
+                "end": 6.04
+              },
+              {
+                "text": "bao",
+                "start": 6.04,
+                "end": 6.2
+              },
+              {
+                "text": "giờ",
+                "start": 6.2,
+                "end": 6.36
+              },
+              {
+                "text": "rứt.",
+                "start": 6.36,
+                "end": 7.1
+              }
+            ],
+            "cer": 0.009
+          }
+        }
+      ]
+    },
+    {
+      "id": "tang-day-vuc",
+      "title": "Tầng 4: Vùng Đáy vực (4.000 - 6.000m)",
+      "phase": "giai-thich",
+      "durationInFrames": 1020,
+      "music": "vien-tuong-space-graveyard-ambient-trac",
+      "notes": "Áp suất 400-600 atm, bình nguyên cô độc",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 8.77,
+          "text": "Tiếp tục rơi xuống tầng đáy vực, từ bốn nghìn đến sáu nghìn mét, áp suất đã tăng lên từ bốn trăm đến sáu trăm át-mốt-phe.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/75f64e05b774.mp3",
+            "duration": 7.724,
+            "words": [
+              {
+                "text": "tiếp",
+                "start": 0,
+                "end": 0.1
+              },
+              {
+                "text": "tục",
+                "start": 0.1,
+                "end": 0.32
+              },
+              {
+                "text": "rơi",
+                "start": 0.32,
+                "end": 0.54
+              },
+              {
+                "text": "xuống",
+                "start": 0.54,
+                "end": 0.78
+              },
+              {
+                "text": "tầng",
+                "start": 0.78,
+                "end": 1.02
+              },
+              {
+                "text": "đáy",
+                "start": 1.02,
+                "end": 1.2
+              },
+              {
+                "text": "vực",
+                "start": 1.2,
+                "end": 1.4
+              },
+              {
+                "text": "từ",
+                "start": 1.4,
+                "end": 1.98
+              },
+              {
+                "text": "4",
+                "start": 1.98,
+                "end": 2.24
+              },
+              {
+                "text": ".000",
+                "start": 2.24,
+                "end": 2.46
+              },
+              {
+                "text": "đến",
+                "start": 2.46,
+                "end": 2.88
+              },
+              {
+                "text": "6",
+                "start": 2.88,
+                "end": 3.16
+              },
+              {
+                "text": ".000",
+                "start": 3.16,
+                "end": 3.36
+              },
+              {
+                "text": "mét,",
+                "start": 3.36,
+                "end": 4.0
+              },
+              {
+                "text": "áp",
+                "start": 4.0,
+                "end": 4.2
+              },
+              {
+                "text": "suất",
+                "start": 4.2,
+                "end": 4.36
+              },
+              {
+                "text": "đã",
+                "start": 4.36,
+                "end": 4.54
+              },
+              {
+                "text": "tăng",
+                "start": 4.54,
+                "end": 4.76
+              },
+              {
+                "text": "lên",
+                "start": 4.76,
+                "end": 4.98
+              },
+              {
+                "text": "từ",
+                "start": 4.98,
+                "end": 5.48
+              },
+              {
+                "text": "400",
+                "start": 5.48,
+                "end": 5.86
+              },
+              {
+                "text": "đến",
+                "start": 5.86,
+                "end": 6.3
+              },
+              {
+                "text": "600",
+                "start": 6.3,
+                "end": 6.72
+              },
+              {
+                "text": "atmosphère.",
+                "start": 6.72,
+                "end": 7.7
+              }
+            ],
+            "cer": 0.059
+          }
+        },
+        {
+          "from": 9,
+          "to": 15.08,
+          "text": "Đáy biển nơi đây là những bình nguyên bùn đất bao la, tĩnh lặng và cô độc bậc nhất trên Trái Đất.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/e4d78c7edd01.mp3",
+            "duration": 5.833,
+            "words": [
+              {
+                "text": "Đáy",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "biển",
+                "start": 0.16,
+                "end": 0.38
+              },
+              {
+                "text": "nơi",
+                "start": 0.38,
+                "end": 0.64
+              },
+              {
+                "text": "đây",
+                "start": 0.64,
+                "end": 0.9
+              },
+              {
+                "text": "là",
+                "start": 0.9,
+                "end": 1.44
+              },
+              {
+                "text": "những",
+                "start": 1.44,
+                "end": 1.66
+              },
+              {
+                "text": "bình",
+                "start": 1.66,
+                "end": 1.86
+              },
+              {
+                "text": "nguyên",
+                "start": 1.86,
+                "end": 2.1
+              },
+              {
+                "text": "bùn",
+                "start": 2.1,
+                "end": 2.34
+              },
+              {
+                "text": "đất",
+                "start": 2.34,
+                "end": 2.54
+              },
+              {
+                "text": "bao",
+                "start": 2.54,
+                "end": 2.74
+              },
+              {
+                "text": "la,",
+                "start": 2.74,
+                "end": 3.4
+              },
+              {
+                "text": "tĩnh",
+                "start": 3.4,
+                "end": 3.56
+              },
+              {
+                "text": "lặng",
+                "start": 3.56,
+                "end": 3.8
+              },
+              {
+                "text": "và",
+                "start": 3.8,
+                "end": 4.18
+              },
+              {
+                "text": "cô",
+                "start": 4.18,
+                "end": 4.4
+              },
+              {
+                "text": "độc",
+                "start": 4.4,
+                "end": 4.68
+              },
+              {
+                "text": "bậc",
+                "start": 4.68,
+                "end": 4.92
+              },
+              {
+                "text": "nhất",
+                "start": 4.92,
+                "end": 5.1
+              },
+              {
+                "text": "trên",
+                "start": 5.1,
+                "end": 5.44
+              },
+              {
+                "text": "trái",
+                "start": 5.44,
+                "end": 5.62
+              },
+              {
+                "text": "đất.",
+                "start": 5.62,
+                "end": 6.22
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "vuc-tham-mariana",
+      "title": "Tầng 5: Rãnh Mariana & Challenger Deep",
+      "phase": "giai-thich",
+      "durationInFrames": 1080,
+      "music": "vien-tuong-space-graveyard-ambient-trac",
+      "notes": "Rãnh Mariana sâu gần 11.000m, nuốt trọn Everest",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 10.16,
+          "text": "Cuối cùng là tầng vực thẳm, nơi sâu nhất hành tinh: Rãnh Mariana và Vực thẳm Challenger, đâm sâu xuống gần mười một nghìn mét dưới mực nước biển.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/ec2d50ddc3a6.mp3",
+            "duration": 9.109,
+            "words": [
+              {
+                "text": "Cuối",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "cùng",
+                "start": 0.14,
+                "end": 0.4
+              },
+              {
+                "text": "là",
+                "start": 0.4,
+                "end": 0.62
+              },
+              {
+                "text": "tầng",
+                "start": 0.62,
+                "end": 0.88
+              },
+              {
+                "text": "vực",
+                "start": 0.88,
+                "end": 1.08
+              },
+              {
+                "text": "thẳm,",
+                "start": 1.08,
+                "end": 1.76
+              },
+              {
+                "text": "nơi",
+                "start": 1.76,
+                "end": 2.32
+              },
+              {
+                "text": "sâu",
+                "start": 2.32,
+                "end": 2.56
+              },
+              {
+                "text": "nhất",
+                "start": 2.56,
+                "end": 2.72
+              },
+              {
+                "text": "hành",
+                "start": 2.72,
+                "end": 2.92
+              },
+              {
+                "text": "tinh",
+                "start": 2.92,
+                "end": 3.14
+              },
+              {
+                "text": "dãnh",
+                "start": 3.14,
+                "end": 3.66
+              },
+              {
+                "text": "Mariana",
+                "start": 3.66,
+                "end": 4.18
+              },
+              {
+                "text": "và",
+                "start": 4.18,
+                "end": 4.74
+              },
+              {
+                "text": "vực",
+                "start": 4.74,
+                "end": 4.96
+              },
+              {
+                "text": "thẳm",
+                "start": 4.96,
+                "end": 5.2
+              },
+              {
+                "text": "Challenger",
+                "start": 5.2,
+                "end": 5.76
+              },
+              {
+                "text": "đâm",
+                "start": 5.76,
+                "end": 6.34
+              },
+              {
+                "text": "sâu",
+                "start": 6.34,
+                "end": 6.6
+              },
+              {
+                "text": "xuống",
+                "start": 6.6,
+                "end": 6.88
+              },
+              {
+                "text": "gần",
+                "start": 6.88,
+                "end": 7.08
+              },
+              {
+                "text": "11",
+                "start": 7.08,
+                "end": 7.34
+              },
+              {
+                "text": ".000m",
+                "start": 7.34,
+                "end": 7.8
+              },
+              {
+                "text": "dưới",
+                "start": 7.8,
+                "end": 8.28
+              },
+              {
+                "text": "mực",
+                "start": 8.28,
+                "end": 8.46
+              },
+              {
+                "text": "nước",
+                "start": 8.46,
+                "end": 8.66
+              },
+              {
+                "text": "biển.",
+                "start": 8.66,
+                "end": 9.58
+              }
+            ],
+            "cer": 0.021
+          }
+        },
+        {
+          "from": 10.21,
+          "to": 17.21,
+          "text": "Nếu bạn đặt cả đỉnh núi Everest cao nhất thế giới xuống đây, đỉnh núi vẫn chìm sâu dưới mặt nước hơn hai kilômét.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/52877263bd76.mp3",
+            "duration": 6.749,
+            "words": [
+              {
+                "text": "Nếu",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "bạn",
+                "start": 0.2,
+                "end": 0.42
+              },
+              {
+                "text": "đặt",
+                "start": 0.42,
+                "end": 0.64
+              },
+              {
+                "text": "cả",
+                "start": 0.64,
+                "end": 0.88
+              },
+              {
+                "text": "đỉnh",
+                "start": 0.88,
+                "end": 1.18
+              },
+              {
+                "text": "núi",
+                "start": 1.18,
+                "end": 1.4
+              },
+              {
+                "text": "Everest",
+                "start": 1.4,
+                "end": 1.88
+              },
+              {
+                "text": "cao",
+                "start": 1.88,
+                "end": 2.38
+              },
+              {
+                "text": "nhất",
+                "start": 2.38,
+                "end": 2.52
+              },
+              {
+                "text": "thế",
+                "start": 2.52,
+                "end": 2.74
+              },
+              {
+                "text": "giới",
+                "start": 2.74,
+                "end": 2.9
+              },
+              {
+                "text": "xuống",
+                "start": 2.9,
+                "end": 3.1
+              },
+              {
+                "text": "đây,",
+                "start": 3.1,
+                "end": 3.68
+              },
+              {
+                "text": "đỉnh",
+                "start": 3.68,
+                "end": 4.04
+              },
+              {
+                "text": "núi",
+                "start": 4.04,
+                "end": 4.3
+              },
+              {
+                "text": "vẫn",
+                "start": 4.3,
+                "end": 4.54
+              },
+              {
+                "text": "chìm",
+                "start": 4.54,
+                "end": 4.8
+              },
+              {
+                "text": "sâu",
+                "start": 4.8,
+                "end": 5.06
+              },
+              {
+                "text": "dưới",
+                "start": 5.06,
+                "end": 5.32
+              },
+              {
+                "text": "mặt",
+                "start": 5.32,
+                "end": 5.52
+              },
+              {
+                "text": "nước",
+                "start": 5.52,
+                "end": 5.72
+              },
+              {
+                "text": "hơn",
+                "start": 5.72,
+                "end": 6.02
+              },
+              {
+                "text": "2",
+                "start": 6.02,
+                "end": 6.24
+              },
+              {
+                "text": "km.",
+                "start": 6.24,
+                "end": 7.22
+              }
+            ],
+            "cer": 0.045
+          }
+        }
+      ]
+    },
+    {
+      "id": "ap-suat-1000-atm",
+      "title": "Áp suất 1.086 bar: Sức ép quái vật",
+      "phase": "giai-thich",
+      "durationInFrames": 1020,
+      "music": "cang-thang-tension",
+      "notes": "Hơn 1 tấn/cm2, lon kim loại bị bẹp dúm",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 7.54,
+          "text": "Ở đáy vực thẳm, áp suất vượt qua một nghìn không trăm tám mươi bar, tương đương hơn một tấn đè lên từng centimet vuông.",
+          "khoanhKhac": {
+            "ten": "vỏ lon bị nghiền nát",
+            "truoc": "lon kim loại nguyên vẹn",
+            "sau": "bẹp dúm rúm ró vì áp suất"
+          },
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/86cefe321a3d.mp3",
+            "duration": 6.494,
+            "words": [
+              {
+                "text": "Ở",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "đáy",
+                "start": 0.18,
+                "end": 0.36
+              },
+              {
+                "text": "vực",
+                "start": 0.36,
+                "end": 0.5
+              },
+              {
+                "text": "thẳm,",
+                "start": 0.5,
+                "end": 1.42
+              },
+              {
+                "text": "áp",
+                "start": 1.42,
+                "end": 1.58
+              },
+              {
+                "text": "suất",
+                "start": 1.58,
+                "end": 1.78
+              },
+              {
+                "text": "vượt",
+                "start": 1.78,
+                "end": 2.06
+              },
+              {
+                "text": "qua",
+                "start": 2.06,
+                "end": 2.24
+              },
+              {
+                "text": "1",
+                "start": 2.24,
+                "end": 2.48
+              },
+              {
+                "text": ".083",
+                "start": 2.48,
+                "end": 3.46
+              },
+              {
+                "text": "tương",
+                "start": 3.46,
+                "end": 4.08
+              },
+              {
+                "text": "đương",
+                "start": 4.08,
+                "end": 4.26
+              },
+              {
+                "text": "hơn",
+                "start": 4.26,
+                "end": 4.5
+              },
+              {
+                "text": "1",
+                "start": 4.5,
+                "end": 4.72
+              },
+              {
+                "text": "tấn",
+                "start": 4.72,
+                "end": 4.92
+              },
+              {
+                "text": "đẻ",
+                "start": 4.92,
+                "end": 5.14
+              },
+              {
+                "text": "lên",
+                "start": 5.14,
+                "end": 5.38
+              },
+              {
+                "text": "từng",
+                "start": 5.38,
+                "end": 5.62
+              },
+              {
+                "text": "cm",
+                "start": 5.62,
+                "end": 5.98
+              },
+              {
+                "text": "vuông.",
+                "start": 5.98,
+                "end": 6.86
+              }
+            ],
+            "cer": 0.069
+          }
+        },
+        {
+          "from": 9.5,
+          "to": 18.1,
+          "text": "Trọng lượng này giống như bạn phải đội một con voi khổng lồ ngay trên đầu ngón tay cái. Tàu ngầm thông thường sẽ bị bẹp dúm như vỏ lon nước ngọt.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/23fe28a6248f.mp3",
+            "duration": 8.351,
+            "words": [
+              {
+                "text": "Trọng",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "lượng",
+                "start": 0.18,
+                "end": 0.32
+              },
+              {
+                "text": "này",
+                "start": 0.32,
+                "end": 0.56
+              },
+              {
+                "text": "giống",
+                "start": 0.56,
+                "end": 0.98
+              },
+              {
+                "text": "như",
+                "start": 0.98,
+                "end": 1.1
+              },
+              {
+                "text": "bạn",
+                "start": 1.1,
+                "end": 1.3
+              },
+              {
+                "text": "phải",
+                "start": 1.3,
+                "end": 1.52
+              },
+              {
+                "text": "đội",
+                "start": 1.52,
+                "end": 1.74
+              },
+              {
+                "text": "một",
+                "start": 1.74,
+                "end": 1.9
+              },
+              {
+                "text": "con",
+                "start": 1.9,
+                "end": 2.12
+              },
+              {
+                "text": "voi",
+                "start": 2.12,
+                "end": 2.34
+              },
+              {
+                "text": "khổng",
+                "start": 2.34,
+                "end": 2.62
+              },
+              {
+                "text": "lồ",
+                "start": 2.62,
+                "end": 2.88
+              },
+              {
+                "text": "ngay",
+                "start": 2.88,
+                "end": 3.6
+              },
+              {
+                "text": "trên",
+                "start": 3.6,
+                "end": 3.82
+              },
+              {
+                "text": "đầu",
+                "start": 3.82,
+                "end": 4.02
+              },
+              {
+                "text": "ngón",
+                "start": 4.02,
+                "end": 4.2
+              },
+              {
+                "text": "tay",
+                "start": 4.2,
+                "end": 4.36
+              },
+              {
+                "text": "cái.",
+                "start": 4.36,
+                "end": 4.98
+              },
+              {
+                "text": "Tàu",
+                "start": 5.42,
+                "end": 5.62
+              },
+              {
+                "text": "ngầm",
+                "start": 5.62,
+                "end": 5.82
+              },
+              {
+                "text": "thông",
+                "start": 5.82,
+                "end": 6.0
+              },
+              {
+                "text": "thường",
+                "start": 6.0,
+                "end": 6.26
+              },
+              {
+                "text": "sẽ",
+                "start": 6.26,
+                "end": 6.66
+              },
+              {
+                "text": "bị",
+                "start": 6.66,
+                "end": 6.82
+              },
+              {
+                "text": "bẹp",
+                "start": 6.82,
+                "end": 7.08
+              },
+              {
+                "text": "giống",
+                "start": 7.08,
+                "end": 7.3
+              },
+              {
+                "text": "như",
+                "start": 7.3,
+                "end": 7.5
+              },
+              {
+                "text": "vỏ",
+                "start": 7.5,
+                "end": 7.68
+              },
+              {
+                "text": "lon",
+                "start": 7.68,
+                "end": 7.88
+              },
+              {
+                "text": "nước",
+                "start": 7.88,
+                "end": 8.06
+              },
+              {
+                "text": "ngọt.",
+                "start": 8.06,
+                "end": 8.84
+              }
+            ],
+            "cer": 0.021
+          }
+        }
+      ]
+    },
+    {
+      "id": "he-lo-sinh-vat",
+      "title": "Hé lộ: Sự sống phi thường nơi đáy thẳm",
+      "phase": "giai-thich",
+      "durationInFrames": 1020,
+      "music": "vien-tuong-pondering-the-cosmos",
+      "notes": "Sinh vật sống ung dung nơi con người bị nghiền nát",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 9.8,
+          "text": "Thế nhưng, một sự thật kinh ngạc được hé lộ: ở chính nơi mà cơ thể con người và kim loại sắt thép bị nghiền nát, sự sống vẫn đâm chồi rực rỡ!",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/9affed4058d1.mp3",
+            "duration": 8.746,
+            "words": [
+              {
+                "text": "Thế",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "nhưng,",
+                "start": 0.16,
+                "end": 0.62
+              },
+              {
+                "text": "một",
+                "start": 0.62,
+                "end": 0.9
+              },
+              {
+                "text": "sự",
+                "start": 0.9,
+                "end": 1.06
+              },
+              {
+                "text": "thật",
+                "start": 1.06,
+                "end": 1.22
+              },
+              {
+                "text": "kinh",
+                "start": 1.22,
+                "end": 1.44
+              },
+              {
+                "text": "ngạc",
+                "start": 1.44,
+                "end": 1.72
+              },
+              {
+                "text": "được",
+                "start": 1.72,
+                "end": 1.9
+              },
+              {
+                "text": "hé",
+                "start": 1.9,
+                "end": 2.06
+              },
+              {
+                "text": "lộ,",
+                "start": 2.06,
+                "end": 2.54
+              },
+              {
+                "text": "ở",
+                "start": 2.84,
+                "end": 2.92
+              },
+              {
+                "text": "chính",
+                "start": 2.92,
+                "end": 3.12
+              },
+              {
+                "text": "nơi",
+                "start": 3.12,
+                "end": 3.38
+              },
+              {
+                "text": "mà",
+                "start": 3.38,
+                "end": 3.7
+              },
+              {
+                "text": "cơ",
+                "start": 3.7,
+                "end": 3.92
+              },
+              {
+                "text": "thể",
+                "start": 3.92,
+                "end": 4.08
+              },
+              {
+                "text": "con",
+                "start": 4.08,
+                "end": 4.36
+              },
+              {
+                "text": "người",
+                "start": 4.36,
+                "end": 4.58
+              },
+              {
+                "text": "và",
+                "start": 4.58,
+                "end": 4.86
+              },
+              {
+                "text": "kim",
+                "start": 4.86,
+                "end": 5.06
+              },
+              {
+                "text": "loại",
+                "start": 5.06,
+                "end": 5.34
+              },
+              {
+                "text": "sắt",
+                "start": 5.34,
+                "end": 5.62
+              },
+              {
+                "text": "thép",
+                "start": 5.62,
+                "end": 5.84
+              },
+              {
+                "text": "bị",
+                "start": 5.84,
+                "end": 6.14
+              },
+              {
+                "text": "nghiền",
+                "start": 6.14,
+                "end": 6.36
+              },
+              {
+                "text": "nát,",
+                "start": 6.36,
+                "end": 6.88
+              },
+              {
+                "text": "sự",
+                "start": 7.12,
+                "end": 7.22
+              },
+              {
+                "text": "sống",
+                "start": 7.22,
+                "end": 7.48
+              },
+              {
+                "text": "vẫn",
+                "start": 7.48,
+                "end": 7.7
+              },
+              {
+                "text": "đâm",
+                "start": 7.7,
+                "end": 7.92
+              },
+              {
+                "text": "trồi",
+                "start": 7.92,
+                "end": 8.18
+              },
+              {
+                "text": "rực",
+                "start": 8.18,
+                "end": 8.36
+              },
+              {
+                "text": "rỡ.",
+                "start": 8.36,
+                "end": 8.76
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 9.85,
+          "to": 17.03,
+          "text": "Có những loài sinh vật sống hoàn toàn thoải mái mà không hề bị ép bẹp. Làm sao điều kỳ diệu này có thể xảy ra?",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/d7febad5fe47.mp3",
+            "duration": 6.936,
+            "words": [
+              {
+                "text": "Có",
+                "start": 0,
+                "end": 0.12
+              },
+              {
+                "text": "những",
+                "start": 0.12,
+                "end": 0.28
+              },
+              {
+                "text": "loài",
+                "start": 0.28,
+                "end": 0.54
+              },
+              {
+                "text": "sinh",
+                "start": 0.54,
+                "end": 0.74
+              },
+              {
+                "text": "vật",
+                "start": 0.74,
+                "end": 0.9
+              },
+              {
+                "text": "sống",
+                "start": 0.9,
+                "end": 1.14
+              },
+              {
+                "text": "hoàn",
+                "start": 1.14,
+                "end": 1.42
+              },
+              {
+                "text": "toàn",
+                "start": 1.42,
+                "end": 1.64
+              },
+              {
+                "text": "thoải",
+                "start": 1.64,
+                "end": 1.92
+              },
+              {
+                "text": "mái",
+                "start": 1.92,
+                "end": 2.24
+              },
+              {
+                "text": "mà",
+                "start": 2.24,
+                "end": 2.7
+              },
+              {
+                "text": "không",
+                "start": 2.7,
+                "end": 2.9
+              },
+              {
+                "text": "hề",
+                "start": 2.9,
+                "end": 3.1
+              },
+              {
+                "text": "bị",
+                "start": 3.1,
+                "end": 3.28
+              },
+              {
+                "text": "ép",
+                "start": 3.28,
+                "end": 3.48
+              },
+              {
+                "text": "bẹp,",
+                "start": 3.48,
+                "end": 4.18
+              },
+              {
+                "text": "làm",
+                "start": 4.18,
+                "end": 4.6
+              },
+              {
+                "text": "sao",
+                "start": 4.6,
+                "end": 4.88
+              },
+              {
+                "text": "điều",
+                "start": 4.88,
+                "end": 5.1
+              },
+              {
+                "text": "kỳ",
+                "start": 5.1,
+                "end": 5.34
+              },
+              {
+                "text": "diệu",
+                "start": 5.34,
+                "end": 5.54
+              },
+              {
+                "text": "này",
+                "start": 5.54,
+                "end": 5.76
+              },
+              {
+                "text": "có",
+                "start": 5.76,
+                "end": 6.2
+              },
+              {
+                "text": "thể",
+                "start": 6.2,
+                "end": 6.36
+              },
+              {
+                "text": "xảy",
+                "start": 6.36,
+                "end": 6.58
+              },
+              {
+                "text": "ra?",
+                "start": 6.58,
+                "end": 7.2
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "co-che-tmao",
+      "title": "Bí mật phân tử TMAO & Màng chất béo",
+      "phase": "giai-thich",
+      "durationInFrames": 1020,
+      "music": "vien-tuong-pondering-the-cosmos",
+      "notes": "Phân tử TMAO bảo vệ cấu trúc protein",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 11.39,
+          "text": "Bí mật nằm ở một phân tử kỳ diệu mang tên tê-mờ-a-ô. Đây là chất bảo hộ tế bào giúp ổn định cấu trúc chuỗi đạm protein, ngăn chặn áp suất bẻ gãy chúng.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/816193fc90e4.mp3",
+            "duration": 10.341,
+            "words": [
+              {
+                "text": "Bí",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "mật",
+                "start": 0.2,
+                "end": 0.42
+              },
+              {
+                "text": "nằm",
+                "start": 0.42,
+                "end": 1.0
+              },
+              {
+                "text": "ở",
+                "start": 1.0,
+                "end": 1.18
+              },
+              {
+                "text": "một",
+                "start": 1.18,
+                "end": 1.38
+              },
+              {
+                "text": "phân",
+                "start": 1.38,
+                "end": 1.56
+              },
+              {
+                "text": "tử",
+                "start": 1.56,
+                "end": 1.78
+              },
+              {
+                "text": "kỳ",
+                "start": 1.78,
+                "end": 2.08
+              },
+              {
+                "text": "diệu",
+                "start": 2.08,
+                "end": 2.34
+              },
+              {
+                "text": "mang",
+                "start": 2.34,
+                "end": 2.66
+              },
+              {
+                "text": "tên",
+                "start": 2.66,
+                "end": 2.92
+              },
+              {
+                "text": "TMAO.",
+                "start": 2.92,
+                "end": 3.92
+              },
+              {
+                "text": "Đây",
+                "start": 3.92,
+                "end": 4.42
+              },
+              {
+                "text": "là",
+                "start": 4.42,
+                "end": 4.64
+              },
+              {
+                "text": "chất",
+                "start": 4.64,
+                "end": 4.88
+              },
+              {
+                "text": "bảo",
+                "start": 4.88,
+                "end": 5.06
+              },
+              {
+                "text": "hộ",
+                "start": 5.06,
+                "end": 5.28
+              },
+              {
+                "text": "tế",
+                "start": 5.28,
+                "end": 5.48
+              },
+              {
+                "text": "bào",
+                "start": 5.48,
+                "end": 5.74
+              },
+              {
+                "text": "giúp",
+                "start": 5.74,
+                "end": 6.3
+              },
+              {
+                "text": "ổn",
+                "start": 6.3,
+                "end": 6.54
+              },
+              {
+                "text": "định",
+                "start": 6.54,
+                "end": 6.72
+              },
+              {
+                "text": "cấu",
+                "start": 6.72,
+                "end": 6.96
+              },
+              {
+                "text": "trúc",
+                "start": 6.96,
+                "end": 7.14
+              },
+              {
+                "text": "chuỗi",
+                "start": 7.14,
+                "end": 7.38
+              },
+              {
+                "text": "đạn",
+                "start": 7.38,
+                "end": 7.62
+              },
+              {
+                "text": "protein,",
+                "start": 7.62,
+                "end": 8.56
+              },
+              {
+                "text": "ngăn",
+                "start": 8.56,
+                "end": 8.86
+              },
+              {
+                "text": "chặn",
+                "start": 8.86,
+                "end": 9.1
+              },
+              {
+                "text": "áp",
+                "start": 9.1,
+                "end": 9.3
+              },
+              {
+                "text": "suất",
+                "start": 9.3,
+                "end": 9.5
+              },
+              {
+                "text": "bẻ",
+                "start": 9.5,
+                "end": 9.72
+              },
+              {
+                "text": "gãy",
+                "start": 9.72,
+                "end": 9.94
+              },
+              {
+                "text": "chúng.",
+                "start": 9.94,
+                "end": 10.8
+              }
+            ],
+            "cer": 0.047
+          }
+        },
+        {
+          "from": 11.44,
+          "to": 19.31,
+          "text": "Hơn nữa, cơ thể chúng không có phổi hay túi khí rỗng, chứa đầy nước và màng tế bào mỡ lỏng chống đông cứng trước cái lạnh thấu xương.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/732046a8ec8e.mp3",
+            "duration": 7.619,
+            "words": [
+              {
+                "text": "Hơn",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "nữa,",
+                "start": 0.18,
+                "end": 0.74
+              },
+              {
+                "text": "cơ",
+                "start": 0.74,
+                "end": 0.9
+              },
+              {
+                "text": "thể",
+                "start": 0.9,
+                "end": 1.04
+              },
+              {
+                "text": "chúng",
+                "start": 1.04,
+                "end": 1.24
+              },
+              {
+                "text": "không",
+                "start": 1.24,
+                "end": 1.46
+              },
+              {
+                "text": "có",
+                "start": 1.46,
+                "end": 1.66
+              },
+              {
+                "text": "phổi",
+                "start": 1.66,
+                "end": 1.92
+              },
+              {
+                "text": "hay",
+                "start": 1.92,
+                "end": 2.34
+              },
+              {
+                "text": "túi",
+                "start": 2.34,
+                "end": 2.6
+              },
+              {
+                "text": "khi",
+                "start": 2.6,
+                "end": 2.72
+              },
+              {
+                "text": "rỗng,",
+                "start": 2.72,
+                "end": 3.28
+              },
+              {
+                "text": "chứa",
+                "start": 3.28,
+                "end": 3.6
+              },
+              {
+                "text": "đầy",
+                "start": 3.6,
+                "end": 3.74
+              },
+              {
+                "text": "nước",
+                "start": 3.74,
+                "end": 3.94
+              },
+              {
+                "text": "và",
+                "start": 3.94,
+                "end": 4.16
+              },
+              {
+                "text": "màng",
+                "start": 4.16,
+                "end": 4.44
+              },
+              {
+                "text": "tế",
+                "start": 4.44,
+                "end": 4.62
+              },
+              {
+                "text": "bào",
+                "start": 4.62,
+                "end": 4.82
+              },
+              {
+                "text": "mỡ",
+                "start": 4.82,
+                "end": 5.04
+              },
+              {
+                "text": "lỏng,",
+                "start": 5.04,
+                "end": 5.54
+              },
+              {
+                "text": "chống",
+                "start": 5.54,
+                "end": 5.66
+              },
+              {
+                "text": "đông,",
+                "start": 5.66,
+                "end": 6.24
+              },
+              {
+                "text": "cứng",
+                "start": 6.24,
+                "end": 6.38
+              },
+              {
+                "text": "trước",
+                "start": 6.38,
+                "end": 6.62
+              },
+              {
+                "text": "cái",
+                "start": 6.62,
+                "end": 6.84
+              },
+              {
+                "text": "lạnh",
+                "start": 6.84,
+                "end": 7.02
+              },
+              {
+                "text": "thấu",
+                "start": 7.02,
+                "end": 7.22
+              },
+              {
+                "text": "xương.",
+                "start": 7.22,
+                "end": 8.1
+              }
+            ],
+            "cer": 0.008
+          }
+        }
+      ]
+    },
+    {
+      "id": "ca-oc-mariana",
+      "title": "Kỳ quan Cá ốc Mariana (8.000m+)",
+      "phase": "giai-thich",
+      "durationInFrames": 1020,
+      "music": "vien-tuong-pondering-the-cosmos",
+      "notes": "Cá ốc Mariana trong suốt như thạch",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 7.82,
+          "text": "Minh chứng rõ nhất là loài cá ốc Mariana, loài cá có xương sống sống ở độ sâu kỷ lục hơn tám nghìn mét.",
+          "khoanhKhac": {
+            "ten": "cá ốc Mariana xuất hiện",
+            "truoc": "đáy rãnh hoang vu",
+            "sau": "cá ốc trong suốt lướt qua"
+          },
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/c908601eecb5.mp3",
+            "duration": 6.774,
+            "words": [
+              {
+                "text": "Mình",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "chứng",
+                "start": 0.2,
+                "end": 0.42
+              },
+              {
+                "text": "rõ",
+                "start": 0.42,
+                "end": 0.64
+              },
+              {
+                "text": "nhất",
+                "start": 0.64,
+                "end": 0.84
+              },
+              {
+                "text": "là",
+                "start": 0.84,
+                "end": 1.32
+              },
+              {
+                "text": "loài",
+                "start": 1.32,
+                "end": 1.54
+              },
+              {
+                "text": "cá",
+                "start": 1.54,
+                "end": 1.74
+              },
+              {
+                "text": "ốc",
+                "start": 1.74,
+                "end": 1.92
+              },
+              {
+                "text": "Mariana,",
+                "start": 1.92,
+                "end": 2.86
+              },
+              {
+                "text": "loài",
+                "start": 2.86,
+                "end": 3.18
+              },
+              {
+                "text": "cá",
+                "start": 3.18,
+                "end": 3.38
+              },
+              {
+                "text": "có",
+                "start": 3.38,
+                "end": 3.7
+              },
+              {
+                "text": "xương",
+                "start": 3.7,
+                "end": 3.92
+              },
+              {
+                "text": "sống",
+                "start": 3.92,
+                "end": 4.16
+              },
+              {
+                "text": "sống",
+                "start": 4.16,
+                "end": 4.42
+              },
+              {
+                "text": "ở",
+                "start": 4.42,
+                "end": 4.62
+              },
+              {
+                "text": "độ",
+                "start": 4.62,
+                "end": 4.78
+              },
+              {
+                "text": "sâu",
+                "start": 4.78,
+                "end": 5.08
+              },
+              {
+                "text": "kỷ",
+                "start": 5.08,
+                "end": 5.28
+              },
+              {
+                "text": "lục",
+                "start": 5.28,
+                "end": 5.5
+              },
+              {
+                "text": "hơn",
+                "start": 5.5,
+                "end": 6.0
+              },
+              {
+                "text": "8",
+                "start": 6.0,
+                "end": 6.28
+              },
+              {
+                "text": ".000",
+                "start": 6.28,
+                "end": 6.48
+              },
+              {
+                "text": "mét.",
+                "start": 6.48,
+                "end": 7.24
+              }
+            ],
+            "cer": 0.01
+          }
+        },
+        {
+          "from": 9.5,
+          "to": 17.88,
+          "text": "Chúng không có vảy cứng, xương làm bằng chất sụn mềm dẻo, cơ thể trong suốt như thạch, bơi lội nhẹ nhàng như những thiên thần của vực thẳm.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/4ae7c82223da.mp3",
+            "duration": 8.132,
+            "words": [
+              {
+                "text": "Chúng",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "không",
+                "start": 0.18,
+                "end": 0.4
+              },
+              {
+                "text": "có",
+                "start": 0.4,
+                "end": 0.64
+              },
+              {
+                "text": "vẩy",
+                "start": 0.64,
+                "end": 0.88
+              },
+              {
+                "text": "cứng,",
+                "start": 0.88,
+                "end": 1.52
+              },
+              {
+                "text": "xương",
+                "start": 1.52,
+                "end": 1.72
+              },
+              {
+                "text": "làm",
+                "start": 1.72,
+                "end": 1.96
+              },
+              {
+                "text": "bằng",
+                "start": 1.96,
+                "end": 2.26
+              },
+              {
+                "text": "chất",
+                "start": 2.26,
+                "end": 2.44
+              },
+              {
+                "text": "sụn",
+                "start": 2.44,
+                "end": 2.68
+              },
+              {
+                "text": "mềm",
+                "start": 2.68,
+                "end": 2.88
+              },
+              {
+                "text": "dẻo,",
+                "start": 2.88,
+                "end": 3.54
+              },
+              {
+                "text": "cơ",
+                "start": 3.54,
+                "end": 3.78
+              },
+              {
+                "text": "thể",
+                "start": 3.78,
+                "end": 3.98
+              },
+              {
+                "text": "trong",
+                "start": 3.98,
+                "end": 4.22
+              },
+              {
+                "text": "suốt",
+                "start": 4.22,
+                "end": 4.5
+              },
+              {
+                "text": "như",
+                "start": 4.5,
+                "end": 4.68
+              },
+              {
+                "text": "thạch,",
+                "start": 4.68,
+                "end": 5.36
+              },
+              {
+                "text": "bơi",
+                "start": 5.36,
+                "end": 5.6
+              },
+              {
+                "text": "lội",
+                "start": 5.6,
+                "end": 5.78
+              },
+              {
+                "text": "nhẹ",
+                "start": 5.78,
+                "end": 5.98
+              },
+              {
+                "text": "nhàng",
+                "start": 5.98,
+                "end": 6.28
+              },
+              {
+                "text": "như",
+                "start": 6.28,
+                "end": 6.78
+              },
+              {
+                "text": "những",
+                "start": 6.78,
+                "end": 7.0
+              },
+              {
+                "text": "thiên",
+                "start": 7.0,
+                "end": 7.22
+              },
+              {
+                "text": "thần",
+                "start": 7.22,
+                "end": 7.4
+              },
+              {
+                "text": "của",
+                "start": 7.4,
+                "end": 7.6
+              },
+              {
+                "text": "vực",
+                "start": 7.6,
+                "end": 7.76
+              },
+              {
+                "text": "thẳm.",
+                "start": 7.76,
+                "end": 8.58
+              }
+            ],
+            "cer": 0.007
+          }
+        }
+      ]
+    },
+    {
+      "id": "twist-kham-pha",
+      "title": "Twist cuối: 80% Đại dương vẫn là ẩn số",
+      "phase": "giai-thich",
+      "durationInFrames": 1080,
+      "music": "vien-tuong-another-space-background-tra",
+      "notes": "Chúng ta biết về bề mặt Sao Hỏa nhiều hơn đáy biển",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 7.74,
+          "text": "Và đây là cú lật ngược bất ngờ nhất: Rãnh Mariana sâu thẳm vẫn chưa hề được con người khám phá trọn vẹn!",
+          "khoanhKhac": {
+            "ten": "hé lộ bản đồ ẩn số",
+            "truoc": "bản đồ đại dương xanh ngắt",
+            "sau": "vùng sương mù 80% dấu hỏi chấm"
+          },
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/234bedd86053.mp3",
+            "duration": 6.69,
+            "words": [
+              {
+                "text": "Và",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "đây",
+                "start": 0.14,
+                "end": 0.38
+              },
+              {
+                "text": "là",
+                "start": 0.38,
+                "end": 0.88
+              },
+              {
+                "text": "cú",
+                "start": 0.88,
+                "end": 1.12
+              },
+              {
+                "text": "lật",
+                "start": 1.12,
+                "end": 1.32
+              },
+              {
+                "text": "ngược",
+                "start": 1.32,
+                "end": 1.58
+              },
+              {
+                "text": "bất",
+                "start": 1.58,
+                "end": 1.8
+              },
+              {
+                "text": "ngờ",
+                "start": 1.8,
+                "end": 2.0
+              },
+              {
+                "text": "nhất,",
+                "start": 2.0,
+                "end": 2.58
+              },
+              {
+                "text": "dãnh",
+                "start": 2.58,
+                "end": 2.86
+              },
+              {
+                "text": "Mariana",
+                "start": 2.86,
+                "end": 3.34
+              },
+              {
+                "text": "sâu",
+                "start": 3.34,
+                "end": 3.68
+              },
+              {
+                "text": "thẳm",
+                "start": 3.68,
+                "end": 3.96
+              },
+              {
+                "text": "vẫn",
+                "start": 3.96,
+                "end": 4.42
+              },
+              {
+                "text": "chưa",
+                "start": 4.42,
+                "end": 4.68
+              },
+              {
+                "text": "hề",
+                "start": 4.68,
+                "end": 4.96
+              },
+              {
+                "text": "được",
+                "start": 4.96,
+                "end": 5.18
+              },
+              {
+                "text": "con",
+                "start": 5.18,
+                "end": 5.44
+              },
+              {
+                "text": "người",
+                "start": 5.44,
+                "end": 5.66
+              },
+              {
+                "text": "khám",
+                "start": 5.66,
+                "end": 5.96
+              },
+              {
+                "text": "phá",
+                "start": 5.96,
+                "end": 6.14
+              },
+              {
+                "text": "trọn",
+                "start": 6.14,
+                "end": 6.36
+              },
+              {
+                "text": "vẹn.",
+                "start": 6.36,
+                "end": 7.18
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 9.5,
+          "to": 22.32,
+          "text": "Số người từng đặt chân xuống đáy rãnh Challenger Deep còn ít hơn số phi hành gia từng bay lên Mặt Trăng. Chúng ta biết về bề mặt Sao Hỏa nhiều hơn tám mươi phần trăm đáy đại dương của chính Trái Đất.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/e58089aeb40e.mp3",
+            "duration": 12.565,
+            "words": [
+              {
+                "text": "Số",
+                "start": 0,
+                "end": 0.24
+              },
+              {
+                "text": "người",
+                "start": 0.24,
+                "end": 0.46
+              },
+              {
+                "text": "từng",
+                "start": 0.46,
+                "end": 0.74
+              },
+              {
+                "text": "đặt",
+                "start": 0.74,
+                "end": 0.92
+              },
+              {
+                "text": "chân",
+                "start": 0.92,
+                "end": 1.14
+              },
+              {
+                "text": "xuống",
+                "start": 1.14,
+                "end": 1.4
+              },
+              {
+                "text": "đáy",
+                "start": 1.4,
+                "end": 1.56
+              },
+              {
+                "text": "rãnh",
+                "start": 1.56,
+                "end": 1.8
+              },
+              {
+                "text": "Challenger,",
+                "start": 1.8,
+                "end": 2.7
+              },
+              {
+                "text": "Deep",
+                "start": 2.7,
+                "end": 2.98
+              },
+              {
+                "text": "còn",
+                "start": 2.98,
+                "end": 3.26
+              },
+              {
+                "text": "ít",
+                "start": 3.26,
+                "end": 3.5
+              },
+              {
+                "text": "hơn,",
+                "start": 3.5,
+                "end": 4.04
+              },
+              {
+                "text": "số",
+                "start": 4.04,
+                "end": 4.32
+              },
+              {
+                "text": "phi",
+                "start": 4.32,
+                "end": 4.48
+              },
+              {
+                "text": "hành",
+                "start": 4.48,
+                "end": 4.68
+              },
+              {
+                "text": "gia,",
+                "start": 4.68,
+                "end": 5.16
+              },
+              {
+                "text": "từng",
+                "start": 5.16,
+                "end": 5.54
+              },
+              {
+                "text": "bay",
+                "start": 5.54,
+                "end": 5.7
+              },
+              {
+                "text": "lên",
+                "start": 5.7,
+                "end": 5.86
+              },
+              {
+                "text": "mặt",
+                "start": 5.86,
+                "end": 6.06
+              },
+              {
+                "text": "trăng.",
+                "start": 6.06,
+                "end": 7.0
+              },
+              {
+                "text": "Chúng",
+                "start": 7.0,
+                "end": 7.52
+              },
+              {
+                "text": "ta",
+                "start": 7.52,
+                "end": 7.68
+              },
+              {
+                "text": "biết",
+                "start": 7.68,
+                "end": 7.9
+              },
+              {
+                "text": "về",
+                "start": 7.9,
+                "end": 8.12
+              },
+              {
+                "text": "bề",
+                "start": 8.12,
+                "end": 8.32
+              },
+              {
+                "text": "mặt",
+                "start": 8.32,
+                "end": 8.5
+              },
+              {
+                "text": "sao",
+                "start": 8.5,
+                "end": 8.7
+              },
+              {
+                "text": "hỏa",
+                "start": 8.7,
+                "end": 9.04
+              },
+              {
+                "text": "nhiều",
+                "start": 9.04,
+                "end": 9.32
+              },
+              {
+                "text": "hơn",
+                "start": 9.32,
+                "end": 9.6
+              },
+              {
+                "text": "80",
+                "start": 9.6,
+                "end": 10.16
+              },
+              {
+                "text": "%",
+                "start": 10.16,
+                "end": 10.66
+              },
+              {
+                "text": "đáy",
+                "start": 10.66,
+                "end": 10.92
+              },
+              {
+                "text": "đại",
+                "start": 10.92,
+                "end": 11.08
+              },
+              {
+                "text": "dương",
+                "start": 11.08,
+                "end": 11.34
+              },
+              {
+                "text": "của",
+                "start": 11.34,
+                "end": 11.8
+              },
+              {
+                "text": "chính",
+                "start": 11.8,
+                "end": 12.1
+              },
+              {
+                "text": "trái",
+                "start": 12.1,
+                "end": 12.32
+              },
+              {
+                "text": "đất.",
+                "start": 12.32,
+                "end": 13.02
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "loi-ket",
+      "title": "Tổng kết & Đăng ký kênh",
+      "phase": "chao",
+      "durationInFrames": 900,
+      "music": "vien-tuong-another-space-background-tra",
+      "notes": "Host cảm ơn và kêu gọi đăng ký kênh",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 7.5,
+          "text": "Đại dương là cái nôi nuôi dưỡng sự sống, nhưng cũng là biên giới thử thách tột cùng của trí tuệ con người.",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/1b7fd238bb43.mp3",
+            "duration": 6.454,
+            "words": [
+              {
+                "text": "Đại",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "dương",
+                "start": 0.2,
+                "end": 0.46
+              },
+              {
+                "text": "là",
+                "start": 0.46,
+                "end": 1.0
+              },
+              {
+                "text": "cái",
+                "start": 1.0,
+                "end": 1.18
+              },
+              {
+                "text": "nôi",
+                "start": 1.18,
+                "end": 1.44
+              },
+              {
+                "text": "nuôi",
+                "start": 1.44,
+                "end": 1.68
+              },
+              {
+                "text": "dưỡng",
+                "start": 1.68,
+                "end": 1.88
+              },
+              {
+                "text": "sự",
+                "start": 1.88,
+                "end": 2.06
+              },
+              {
+                "text": "sống,",
+                "start": 2.06,
+                "end": 2.58
+              },
+              {
+                "text": "nhưng",
+                "start": 2.58,
+                "end": 3.02
+              },
+              {
+                "text": "cũng",
+                "start": 3.02,
+                "end": 3.26
+              },
+              {
+                "text": "là",
+                "start": 3.26,
+                "end": 3.42
+              },
+              {
+                "text": "biên",
+                "start": 3.42,
+                "end": 3.64
+              },
+              {
+                "text": "giới,",
+                "start": 3.64,
+                "end": 4.2
+              },
+              {
+                "text": "thử",
+                "start": 4.2,
+                "end": 4.42
+              },
+              {
+                "text": "thách",
+                "start": 4.42,
+                "end": 4.6
+              },
+              {
+                "text": "tột",
+                "start": 4.6,
+                "end": 4.82
+              },
+              {
+                "text": "cùng",
+                "start": 4.82,
+                "end": 5.16
+              },
+              {
+                "text": "của",
+                "start": 5.16,
+                "end": 5.42
+              },
+              {
+                "text": "trí",
+                "start": 5.42,
+                "end": 5.66
+              },
+              {
+                "text": "tuệ",
+                "start": 5.66,
+                "end": 5.86
+              },
+              {
+                "text": "con",
+                "start": 5.86,
+                "end": 6.08
+              },
+              {
+                "text": "người.",
+                "start": 6.08,
+                "end": 6.94
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 9,
+          "to": 16.96,
+          "text": "Hãy bình luận suy nghĩ của bạn và đăng ký kênh để đón xem những bí ẩn khoa học tiếp theo nhé. Hẹn gặp lại!",
+          "voice": {
+            "file": "voice/roi-xuong-day-dai-duong/e80694b8c855.mp3",
+            "duration": 7.711,
+            "words": [
+              {
+                "text": "Hãy",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "bình",
+                "start": 0.16,
+                "end": 0.32
+              },
+              {
+                "text": "luận",
+                "start": 0.32,
+                "end": 0.54
+              },
+              {
+                "text": "suy",
+                "start": 0.54,
+                "end": 0.78
+              },
+              {
+                "text": "nghĩ",
+                "start": 0.78,
+                "end": 0.9
+              },
+              {
+                "text": "của",
+                "start": 0.9,
+                "end": 1.08
+              },
+              {
+                "text": "bạn",
+                "start": 1.08,
+                "end": 1.32
+              },
+              {
+                "text": "và",
+                "start": 1.32,
+                "end": 1.8
+              },
+              {
+                "text": "đăng",
+                "start": 1.8,
+                "end": 2.06
+              },
+              {
+                "text": "ký",
+                "start": 2.06,
+                "end": 2.22
+              },
+              {
+                "text": "kênh",
+                "start": 2.22,
+                "end": 2.56
+              },
+              {
+                "text": "để",
+                "start": 2.56,
+                "end": 3.02
+              },
+              {
+                "text": "đón",
+                "start": 3.02,
+                "end": 3.22
+              },
+              {
+                "text": "xem",
+                "start": 3.22,
+                "end": 3.48
+              },
+              {
+                "text": "những",
+                "start": 3.48,
+                "end": 4.22
+              },
+              {
+                "text": "bí",
+                "start": 4.22,
+                "end": 4.46
+              },
+              {
+                "text": "ẩn",
+                "start": 4.46,
+                "end": 4.7
+              },
+              {
+                "text": "khoa",
+                "start": 4.7,
+                "end": 5.0
+              },
+              {
+                "text": "học",
+                "start": 5.0,
+                "end": 5.16
+              },
+              {
+                "text": "tiếp",
+                "start": 5.16,
+                "end": 5.4
+              },
+              {
+                "text": "theo",
+                "start": 5.4,
+                "end": 5.66
+              },
+              {
+                "text": "nhé.",
+                "start": 5.66,
+                "end": 6.3
+              },
+              {
+                "text": "Hẹn",
+                "start": 6.94,
+                "end": 7.2
+              },
+              {
+                "text": "gặp",
+                "start": 7.2,
+                "end": 7.42
+              },
+              {
+                "text": "lại!",
+                "start": 7.42,
+                "end": 8.18
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ]
+    }
+  ]
+}

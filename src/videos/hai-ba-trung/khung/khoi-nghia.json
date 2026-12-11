@@ -1,0 +1,614 @@
+{
+  "chuong": "khoi-nghia",
+  "khung": [
+    {
+      "id": "k201",
+      "canh": "c4-loi-the-hat-mon",
+      "cue": 0,
+      "tu": 0,
+      "den": 8.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "songHatMon",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "nghiaQuan",
+          "viec": "tụ nghĩa bên bờ sông Hát chuẩn bị hội thề"
+        }
+      ],
+      "props": {
+        "place": "ben-song",
+        "time": "ngay",
+        "name": "Cửa sông Hát",
+        "sub": "Lễ tế cờ tụ nghĩa",
+        "nameAt": 1,
+        "walkers": [
+          {
+            "who": "nghiaQuan",
+            "from": "trai",
+            "at": 0.5
+          },
+          {
+            "who": "nghiaQuan",
+            "from": "phai",
+            "at": 2
+          }
+        ],
+        "particles": "dust"
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.4",
+        "song-nuoc@1.0:0.4"
+      ],
+      "lyDo": "Mở đầu bằng đại cảnh cửa sông Hát nơi Hai Bà Trưng lập đàn thề tế cờ dấy nghĩa trước muôn dân"
+    },
+    {
+      "id": "k202",
+      "canh": "c4-loi-the-hat-mon",
+      "cue": 0,
+      "tu": 8.5,
+      "den": 15,
+      "mau": "Crowd",
+      "co": "trung",
+      "diaDiem": "songHatMon",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trungTrac",
+          "viec": "đứng trước đàn thề dõng dạc chuẩn bị xướng lời thề"
+        },
+        {
+          "id": "nghiaQuan",
+          "viec": "ba quân chỉnh tề lắng nghe"
+        }
+      ],
+      "props": {
+        "people": [
+          "nghiaQuan",
+          "danChung"
+        ],
+        "place": "ben-song",
+        "leader": {
+          "who": "trungTrac",
+          "name": "Trưng Trắc",
+          "role": "Thủ lĩnh khởi nghĩa",
+          "face": "Driven"
+        },
+        "action": "dung",
+        "density": "dong",
+        "title": "Hội thề Hát Môn"
+      },
+      "sfx": [
+        "pop@0.5:0.35"
+      ],
+      "lyDo": "Đoàn quân nghĩa sĩ nghiêm trang quanh đàn thề chuẩn bị lắng nghe lời hịch non sông vang dậy"
+    },
+    {
+      "id": "k203",
+      "canh": "c4-loi-the-hat-mon",
+      "cue": 1,
+      "tu": 15,
+      "den": 24.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "songHatMon",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trungTrac",
+          "viec": "dõng dạc xướng bốn câu thơ thề cứu nước trả thù nhà"
+        },
+        {
+          "id": "trungNhi",
+          "viec": "sát cánh bên chị"
+        }
+      ],
+      "props": {
+        "who": "trungTrac",
+        "name": "Trưng Trắc",
+        "role": "Thủ lĩnh khởi nghĩa",
+        "nameAt": 0.5,
+        "side": "left",
+        "face": "Driven",
+        "others": [
+          {
+            "who": "trungNhi",
+            "face": "Driven"
+          }
+        ]
+      },
+      "thoai": [
+        {
+          "tu": 0.5,
+          "den": 9,
+          "text": "Một xin rửa sạch nước thù / Hai xin dựng lại nghiệp xưa họ Hùng / Ba kẻo oan ức lòng chồng / Bốn xin vẹn vẹn sở công lênh này!",
+          "ai": "trungTrac",
+          "kieu": "shout",
+          "ben": "trai"
+        }
+      ],
+      "sfx": [
+        "kiem-rut@0.8:0.5"
+      ],
+      "lyDo": "Cận cảnh Trưng Trắc xướng lời thề đanh thép trước muôn quân, kèm bong bóng thoại bốn câu thơ thề lịch sử"
+    },
+    {
+      "id": "k204",
+      "canh": "c4-loi-the-hat-mon",
+      "cue": 2,
+      "tu": 24.5,
+      "den": 33.5,
+      "mau": "Artifact",
+      "co": "dacTa",
+      "diaDiem": "khongGianToi",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "object": "co-khoi-nghia",
+        "title": "Cờ khởi nghĩa Mê Linh",
+        "sub": "Hiệu triệu non sông",
+        "bg": "toi"
+      },
+      "sfx": [
+        "trong-tran@0.5:0.6",
+        "trong-tran-nhip@1.0:0.3"
+      ],
+      "lyDo": "Đặc tả lá đại kỳ khởi nghĩa tung bay đáp ứng khoảnh khắc đắt giá lời thề và đoàn voi trận xuất kích"
+    },
+    {
+      "id": "k205",
+      "canh": "c4-loi-the-hat-mon",
+      "cue": 3,
+      "tu": 33.5,
+      "den": 45,
+      "mau": "tu-dung",
+      "co": "toan",
+      "diaDiem": "songHatMon",
+      "may": "lia-phai",
+      "nhanVat": [
+        {
+          "id": "trungTrac",
+          "viec": "Hai Bà Trưng cưỡi tháp bành voi chiến khổng lồ xuất kích"
+        },
+        {
+          "id": "nghiaQuan",
+          "viec": "đoàn voi trận và ba quân rầm rập tiến lên"
+        }
+      ],
+      "props": {},
+      "sfx": [
+        "ho-xung-tran@0.5:0.7",
+        "trong-tran@1.5:0.6"
+      ],
+      "lyDo": "Đại cảnh Hai Bà Trưng cưỡi tháp bành voi chiến hai ngà bọc đồng dẫn đầu đoàn voi trận xuất kích từ Hát Môn rung chuyển đất trời"
+    },
+    {
+      "id": "k206",
+      "canh": "c5-nghia-quan-quet-sach-65-thanh",
+      "cue": 0,
+      "tu": 0,
+      "den": 7.5,
+      "mau": "tu-dung",
+      "co": "toan",
+      "diaDiem": "langQueLacViet",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "nghiaQuan",
+          "viec": "voi chiến húc phá cổng thành, nghĩa quân tràn vào hạ 65 thành trì"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "quân Hán bị hất văng tháo chạy tán loạn"
+        }
+      ],
+      "props": {},
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.4",
+        "kiem-cham@1.2:0.6"
+      ],
+      "lyDo": "Voi chiến húc sập cổng thành Luy Lâu, nghĩa quân cầm giáo mác tràn vào quét sạch giặc Hán giải phóng 65 thành trì"
+    },
+    {
+      "id": "k207",
+      "canh": "c5-nghia-quan-quet-sach-65-thanh",
+      "cue": 1,
+      "tu": 7.5,
+      "den": 16.5,
+      "mau": "MapShot",
+      "co": "toan",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "bbox": [
+          [
+            104.5,
+            16
+          ],
+          [
+            110.5,
+            23
+          ]
+        ],
+        "title": "Bốn quận khởi nghĩa",
+        "labels": [
+          {
+            "lonlat": [
+              105.8,
+              21.1
+            ],
+            "text": "Giao Chỉ"
+          },
+          {
+            "lonlat": [
+              105.7,
+              19.8
+            ],
+            "text": "Cửu Chân"
+          }
+        ],
+        "markers": [
+          {
+            "at": 1,
+            "lonlat": [
+              105.8,
+              21.1
+            ],
+            "label": "Mê Linh",
+            "side": "trai"
+          },
+          {
+            "at": 2.5,
+            "lonlat": [
+              105.7,
+              19.8
+            ],
+            "label": "Cửu Chân",
+            "side": "phai"
+          },
+          {
+            "at": 4,
+            "lonlat": [
+              106.5,
+              17.5
+            ],
+            "label": "Nhật Nam",
+            "side": "phai"
+          }
+        ],
+        "routes": [
+          {
+            "pts": [
+              [
+                105.8,
+                21.1
+              ],
+              [
+                105.7,
+                19.8
+              ],
+              [
+                106.5,
+                17.5
+              ]
+            ],
+            "from": 1.5,
+            "to": 6.5,
+            "color": "#dc2626"
+          }
+        ]
+      },
+      "sfx": [
+        "pop@1.0:0.35"
+      ],
+      "lyDo": "Bản đồ thể hiện tiếng gọi độc lập lan rộng khắp các quận Cửu Chân, Nhật Nam và Hợp Phố"
+    },
+    {
+      "id": "k208",
+      "canh": "c5-nghia-quan-quet-sach-65-thanh",
+      "cue": 2,
+      "tu": 16.5,
+      "den": 24.5,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trungNhi",
+          "viec": "chỉ huy các cánh quân nữ tướng"
+        },
+        {
+          "id": "nghiaQuan",
+          "viec": "tướng lĩnh hưởng ứng"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "trungNhi",
+            "name": "Trưng Nhị",
+            "role": "Dũng tướng chỉ huy",
+            "appearAt": 0.5,
+            "face": "Driven"
+          },
+          {
+            "slot": 1,
+            "who": "nghiaQuan",
+            "name": "Nghĩa quân Mê Linh",
+            "role": "Hưởng ứng khởi nghĩa",
+            "appearAt": 2,
+            "face": "Driven"
+          }
+        ]
+      },
+      "sfx": [
+        "pop@0.5:0.35"
+      ],
+      "lyDo": "Thẻ chân dung các tướng lĩnh anh hào cùng nhân dân bốn phương nhất tề vùng lên khởi nghĩa"
+    },
+    {
+      "id": "k209",
+      "canh": "c5-nghia-quan-quet-sach-65-thanh",
+      "cue": 2,
+      "tu": 24.5,
+      "den": 31,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "langQueLacViet",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trungNhi",
+          "viec": "nữ tướng dũng mãnh chỉ huy tiến quân"
+        }
+      ],
+      "props": {
+        "who": "trungNhi",
+        "name": "Trưng Nhị",
+        "role": "Dũng tướng chỉ huy",
+        "nameAt": 0.5,
+        "side": "right",
+        "face": "Driven"
+      },
+      "sfx": [
+        "kiem-vung@0.8:0.5"
+      ],
+      "lyDo": "Cận cảnh Trưng Nhị dũng mãnh đốc thúc ba quân thần tốc tiến đánh giải phóng thành trì"
+    },
+    {
+      "id": "k210",
+      "canh": "c5-nghia-quan-quet-sach-65-thanh",
+      "cue": 3,
+      "tu": 31,
+      "den": 38.33,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "langQueLacViet",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa quân reo hò thắng trận"
+        },
+        {
+          "id": "danChung",
+          "viec": "nhân dân đón chào chiến thắng"
+        },
+        {
+          "id": "trungTrac",
+          "viec": "thủ lĩnh khải hoàn"
+        }
+      ],
+      "props": {
+        "people": [
+          "nghiaQuan",
+          "danChung"
+        ],
+        "place": "lang-que",
+        "leader": {
+          "who": "trungTrac",
+          "name": "Trưng Trắc",
+          "role": "Thủ lĩnh khởi nghĩa",
+          "face": "Driven"
+        },
+        "action": "reo",
+        "density": "dong",
+        "title": "Giải phóng sáu mươi lăm thành trì"
+      },
+      "sfx": [
+        "reo-ho@0.8:0.7"
+      ],
+      "lyDo": "Toàn cảnh quân dân vui mừng giải phóng trọn vẹn sáu mươi lăm thành trì Lĩnh Nam"
+    },
+    {
+      "id": "k211",
+      "canh": "c6-to-dinh-thao-chay-ve-bac",
+      "cue": 0,
+      "tu": 0,
+      "den": 7.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "phuToDinh",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "quanLinhHan",
+          "viec": "quân Hán phòng thủ trên tường thành Luy Lâu"
+        }
+      ],
+      "props": {
+        "place": "thanh-co",
+        "time": "ngay",
+        "name": "Thành Luy Lâu",
+        "sub": "Trị sở chính quyền đô hộ",
+        "nameAt": 0.8,
+        "walkers": [
+          {
+            "who": "quanLinhHan",
+            "from": "trai",
+            "at": 0.5
+          }
+        ],
+        "particles": "dust"
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.4",
+        "tu-va@1.5:0.5"
+      ],
+      "lyDo": "Đại cảnh thành Luy Lâu sào huyệt kiên cố nhất của quan lại đô hộ phương Bắc trước giờ công phá"
+    },
+    {
+      "id": "k212",
+      "canh": "c6-to-dinh-thao-chay-ve-bac",
+      "cue": 1,
+      "tu": 7.5,
+      "den": 16,
+      "mau": "Crowd",
+      "co": "trung",
+      "diaDiem": "phuToDinh",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "quanLinhHan",
+          "viec": "quân Hán hoảng loạn vỡ trận"
+        },
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa quân tràn vào trị sở"
+        }
+      ],
+      "props": {
+        "people": [
+          "quanLinhHan",
+          "nghiaQuan"
+        ],
+        "place": "thanh-co",
+        "action": "cui",
+        "density": "dong",
+        "title": "Thành lũy vỡ vụn"
+      },
+      "sfx": [
+        "kiem-cham@0.8:0.6",
+        "dam-trung@1.5:0.5"
+      ],
+      "lyDo": "Quân đô hộ hoàn toàn vỡ vụn trong kinh hoàng trước sức tấn công vũ bão của đại quân Hai Bà Trưng"
+    },
+    {
+      "id": "k213",
+      "canh": "c6-to-dinh-thao-chay-ve-bac",
+      "cue": 2,
+      "tu": 16,
+      "den": 24,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "phuToDinh",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "toDinh",
+          "viec": "hồn xiêu phách lạc cải trang tháo chạy"
+        }
+      ],
+      "props": {
+        "who": "toDinh",
+        "name": "Thái thú Tô Định",
+        "role": "Cải trang tháo chạy",
+        "nameAt": 0.5,
+        "side": "left",
+        "face": "Fear"
+      },
+      "sfx": [
+        "pop@0.5:0.35"
+      ],
+      "lyDo": "Cận cảnh Thái thú Tô Định hồn xiêu phách lạc hoảng sợ cắt tóc cạo râu cải trang thành dân thường"
+    },
+    {
+      "id": "k214",
+      "canh": "c6-to-dinh-thao-chay-ve-bac",
+      "cue": 3,
+      "tu": 24,
+      "den": 31.5,
+      "mau": "Portrait",
+      "co": "dacTa",
+      "diaDiem": "phuToDinh",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "trungTrac",
+          "viec": "vung gươm khải hoàn quét sạch giặc thù"
+        },
+        {
+          "id": "trungNhi",
+          "viec": "sát cánh bên chị"
+        }
+      ],
+      "props": {
+        "who": "trungTrac",
+        "name": "Trưng Trắc",
+        "role": "Thủ lĩnh khởi nghĩa",
+        "nameAt": 0.5,
+        "side": "right",
+        "face": "Driven",
+        "others": [
+          {
+            "who": "trungNhi",
+            "face": "Driven"
+          }
+        ]
+      },
+      "sfx": [
+        "kiem-vung@0.8:0.5"
+      ],
+      "lyDo": "Đặc tả Trưng Trắc oai phong lẫm liệt dẫn đầu nghĩa quân giải phóng hoàn toàn giang sơn Lạc Việt"
+    },
+    {
+      "id": "k215",
+      "canh": "c6-to-dinh-thao-chay-ve-bac",
+      "cue": 3,
+      "tu": 31.5,
+      "den": 39.57,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "phuToDinh",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "nghiaQuan",
+          "viec": "reo hò khải hoàn trên thành Luy Lâu"
+        },
+        {
+          "id": "danChung",
+          "viec": "nhân dân vui mừng độc lập"
+        },
+        {
+          "id": "trungTrac",
+          "viec": "thủ lĩnh khải hoàn"
+        }
+      ],
+      "props": {
+        "people": [
+          "nghiaQuan",
+          "danChung"
+        ],
+        "place": "thanh-co",
+        "leader": {
+          "who": "trungTrac",
+          "name": "Trưng Trắc",
+          "role": "Thủ lĩnh khởi nghĩa",
+          "face": "Driven"
+        },
+        "action": "reo",
+        "density": "dong",
+        "title": "Ách đô hộ sụp đổ"
+      },
+      "sfx": [
+        "reo-ho@0.8:0.7"
+      ],
+      "lyDo": "Toàn cảnh nhân dân và nghĩa quân hân hoan khải hoàn kết thúc hơn một thế kỷ ách thống trị đô hộ"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "_ghiChu": "Danh mục MẪU KHUNG cho phan-canh.json (skill doi-ngu). Mọi mốc thời gian trong props tính bằng GIÂY từ đầu khung. 'can' = props bắt buộc. Xem ảnh: Catalog-Shots, frame 150·i + 100.",
+  "places": [
+    "nha-san",
+    "ruong-lua",
+    "ben-song",
+    "bo-bien",
+    "xuong-duc",
+    "hang",
+    "trong-hang",
+    "nui-nghia-linh",
+    "cung-dien",
+    "cung-dien-me-linh",
+    "dam-lay-lang-bac",
+    "giay-cuon",
+    "giay",
+    "toi",
+    "pho",
+    "lau-dai",
+    "phong",
+    "phong-co",
+    "phong-ma",
+    "phong-thi-nghiem",
+    "vu-tru",
+    "rung",
+    "rung-ma",
+    "nui-cao",
+    "sa-mac",
+    "lang-que",
+    "thanh-co",
+    "nui-nua",
+    "bo-dien",
+    "sa-truong-cuu-chan",
+    "doanh-trai-dong-ngo",
+    "cung-dien-van-xuan",
+    "don-luong",
+    "cong-tuy",
+    "dam-lay-da-trach",
+    "chien-truong-van-xuan"
+  ],
+  "shots": {
+    "Portrait": {
+      "trang": 0,
+      "co": [
+        "trung",
+        "can",
+        "dacTa"
+      ],
+      "dung": "giới thiệu nhân vật, câu cảm xúc, lời quyết định — bán thân lớn kiểu Bạch Đằng",
+      "can": [
+        "who"
+      ],
+      "props": "who, name?, role?, nameAt?, year?, yearSub?, place?, time?, side?: left|right, co?, face?, faces?: [{at, face}], features?: [hitlerMustache,stalinMustache,longBeard,eyeScarLeft,monocle,roundGlasses,cigar,pipe...], raiseAt?, hold?, others?: [{who, face?}] (≤3 người phía sau), move?"
+    },
+    "Crowd": {
+      "trang": 1,
+      "co": [
+        "toan",
+        "trung"
+      ],
+      "dung": "dân làng, triều đình, quân lính, lễ hội — 3 tầng sâu, mọi người quay về người dẫn đầu",
+      "can": [
+        "people"
+      ],
+      "props": "people: [trang phục…], place?, time?, leader?: {who, name?, role?, face?, raiseAt?, hold?}, action?: dung|reo|cui|gioTay, actionAt?, density?: thua|vua|dong, title?, move?"
+    },
+    "Artifact": {
+      "trang": 2,
+      "co": [
+        "dacTa"
+      ],
+      "dung": "hiện vật, đồ vật then chốt, bằng chứng — vật chiếm nửa khung + tên + ý giải thích chữ lớn",
+      "can": [
+        "object",
+        "title"
+      ],
+      "objects": [
+        "trong-dong",
+        "trong-dong-nghieng",
+        "riu-xoe",
+        "riu-got-vuong",
+        "gom-hoa-van",
+        "gom-van-thung",
+        "riu-da-mai",
+        "riu-da-ghe",
+        "con-so",
+        "boc-trung",
+        "banh-chung",
+        "thuyen-dong-son",
+        "ngoc-trai-cong-nap",
+        "co-khoi-nghia",
+        "voi-chien-mot-nga",
+        "guoc-nga-tram-vang",
+        "kiem-co-dong-ngo"
+      ],
+      "props": "object, title, sub?, notes?: [{at, text}], bg?: toi|giay|giay-cuon, side?, spin?, appear?, move?"
+    },
+    "Establishing": {
+      "trang": 3,
+      "co": [
+        "toan"
+      ],
+      "dung": "mở một địa điểm mới / nhảy thời gian — phông kín khung, người nhỏ đi qua, tên địa điểm chữ lớn",
+      "can": [
+        "place"
+      ],
+      "props": "place, time?, name?, sub?, nameAt?, year?, walkers?: [{who, from?: trai|phai, at?, run?}], particles?: dust|ember|firefly|leaf|petal|sparkle, weather?: mua|suong, move?"
+    },
+    "MapShot": {
+      "trang": 4,
+      "co": [
+        "toan"
+      ],
+      "dung": "vị trí, vùng đất, đường đi — bờ biển thật; vị trí chưa chắc thì ghi note",
+      "can": [
+        "bbox"
+      ],
+      "props": "bbox: [[kinhTây, vĩNam], [kinhĐông, vĩBắc]], title?, note?, labels?: [{lonlat, text, size?, at?}], markers?: [{at, lonlat, label?, color?, flag?, side?: tren|duoi|trai|phai}], routes?: [{pts, from, to, color?}], focus?: lonlat, move?; diaHinh? (mặc định bật: bóng núi theo độ cao thật, sông, hồ, ký hiệu núi; false = chỉ đất và biển), songThem?: [{ pts: [[kinh, vĩ]…], rong? }] (sông Natural Earth không có: Bạch Đằng, sông Mã… — toạ độ thật), tenDinh? (tên + độ cao đỉnh)"
+    },
+    "Cards": {
+      "trang": 5,
+      "co": [
+        "trung"
+      ],
+      "dung": "quan hệ, thứ bậc, ai kế ai, ai bị diệt — 1–3 thẻ chân dung có tên",
+      "can": [
+        "people"
+      ],
+      "props": "people: [{slot: 0|1|2, who, name, role?, appearAt?, face?, faces?, fallAt?, raiseAt?, hold?}], stamps?: [{at, text, sub?, x, y}], throws?, corner?, bg?"
+    },
+    "TranDanh": {
+      "co": [
+        "toan"
+      ],
+      "dung": "CẢNH DIỄN dựng sẵn: trận đánh bằng nhân vật toàn thân của kit — dàn hàng 3 tầng, loạt tên (tuỳ chọn), xông vào, từng cặp chém/đỡ/trúng đòn, phe thua ngã và tháo chạy, phe thắng reo. Tính là cảnh diễn (vẫn ghi \"dien\" ≥ 3 nhịp).",
+      "can": [
+        "place",
+        "trai",
+        "phai"
+      ],
+      "props": "place, time?, trai/phai: { linh: [trang phục…], so? (3–12, mặc định 9), vuKhi? [\"sword\",\"spear\"], co? (màu cờ), chuCo?, tuong? (trang phục tướng) }, cung?: { ben: \"trai\"|\"phai\", at: giây }, giap? (giây giáp chiến, mặc định 3), thang?: \"trai\"|\"phai\" (bỏ trống = giằng co), thangAt? (giây phe thua chạy), move?. Khung nên dài ≥ giap + 4 giây."
+    }
+  },
+  "thoiKy": {
+    "_ghiChu": "Đồ gắn thời kỳ chỉ dùng khi kichban.thoiKy nằm trong danh sách. Đồ không có ở đây dùng mọi thời. Thêm đồ mới gắn thời kỳ thì ghi vào đây.",
+    "trangPhuc": {
+      "tienSuNam": [
+        "tien-su"
+      ],
+      "tienSuNu": [
+        "tien-su"
+      ],
+      "tienSuTreEm": [
+        "tien-su"
+      ],
+      "dongSonNam": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "dongSonNu": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "dongSonThuLinh": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "hungVuong": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "lacHau": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "lacTuong": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "myNuong": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "quanLang": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "boChinh": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "lacLongQuan": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "auCo": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "langLieu": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "sonTinh": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "thuyTinh": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "saHuynhNguDan": [
+        "tien-su",
+        "van-lang",
+        "au-lac",
+        "bac-thuoc"
+      ],
+      "lyNamDe": [
+        "bac-thuoc"
+      ],
+      "trieuQuangPhuc": [
+        "bac-thuoc"
+      ],
+      "lyPhatTu": [
+        "bac-thuoc"
+      ],
+      "vanXuanQuan": [
+        "bac-thuoc"
+      ],
+      "vanXuanLinh": [
+        "bac-thuoc"
+      ],
+      "luongLinh": [
+        "bac-thuoc"
+      ],
+      "tuyLinh": [
+        "bac-thuoc"
+      ],
+      "luongTuong": [
+        "bac-thuoc"
+      ],
+      "tuyTuong": [
+        "bac-thuoc"
+      ]
+    },
+    "places": {
+      "nha-san": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "xuong-duc": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "nui-nghia-linh": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "cung-dien": [
+        "tien-su",
+        "van-lang",
+        "au-lac"
+      ],
+      "cung-dien-van-xuan": [
+        "bac-thuoc"
+      ],
+      "don-luong": [
+        "bac-thuoc"
+      ],
+      "cong-tuy": [
+        "bac-thuoc"
+      ],
+      "dam-lay-da-trach": [
+        "bac-thuoc"
+      ],
+      "chien-truong-van-xuan": [
+        "bac-thuoc"
+      ]
+    }
+  }
+}

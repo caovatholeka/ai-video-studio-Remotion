@@ -1,0 +1,1073 @@
+{
+  "title": "Thử khung A: Tổ chức xã hội Văn Lang",
+  "genre": "lich-su",
+  "motif": "lich-su-tu-lieu",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Thiện Minh",
+    "speed": 1
+  },
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "transitionFrames": 15,
+  "transition": "fade",
+  "credits": [
+    "Nhân vật: Open Peeps (Pablo Stanley, CC0) qua react-peeps (MIT)",
+    "Bản đồ & Địa lý: Natural Earth (Public Domain)",
+    "Tư liệu lịch sử & khảo cổ: Viện Khảo cổ học Việt Nam, Bảo tàng Lịch sử Quốc gia",
+    "Nhạc nền: Freesound (CC0) & ccMixter (CC BY) - chi tiết xem thư viện nhạc video-studio",
+    "Nhạc: \"Views From Atop the Jade Kings Throne\" by Hitctrl (https://opengameart.org/content/views-from-atop-the-jade-kings-throne), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)"
+  ],
+  "sources": [
+    "Đại Việt sử ký toàn thư (Ngô Sĩ Liên)",
+    "Lĩnh Nam chích quái (Trần Thế Pháp)",
+    "Viện Khảo cổ học Việt Nam: Các nền văn hóa Tiền Đông Sơn và Đông Sơn",
+    "Bảo tàng Lịch sử Quốc gia: Bộ sưu tập Văn hóa Đông Sơn và Trống đồng Ngọc Lũ",
+    "Hồ sơ Di sản văn hóa phi vật thể UNESCO: Tín ngưỡng thờ cúng Hùng Vương tại Phú Thọ"
+  ],
+  "scenes": [
+    {
+      "id": "bo-may-nha-nuoc",
+      "phase": "to-chuc-xa-hoi",
+      "title": "Tổ chức bộ máy nhà nước Văn Lang",
+      "durationInFrames": 1260,
+      "music": "yen-binh-balance",
+      "notes": "Địa điểm: Sân chầu nhà sàn thủ lĩnh Phong Châu. Vua Hùng cùng các quan Lạc hầu, Lạc tướng, Quan lang và Mỵ nương.",
+      "cues": [
+        {
+          "from": 1,
+          "to": 6.53,
+          "text": "Nhà nước Văn Lang tuy còn ở mức độ sơ khai nhưng đã định hình một bộ máy chính quyền có thứ bậc chặt chẽ.",
+          "voice": {
+            "file": "voice/vn-4000-nam-tap-2/1a33fdb52108.mp3",
+            "duration": 5.275,
+            "words": [
+              {
+                "text": "Nhà",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "nước",
+                "start": 0.18,
+                "end": 0.34
+              },
+              {
+                "text": "Văn",
+                "start": 0.34,
+                "end": 0.54
+              },
+              {
+                "text": "Lang",
+                "start": 0.54,
+                "end": 0.7
+              },
+              {
+                "text": "tuy",
+                "start": 0.7,
+                "end": 0.92
+              },
+              {
+                "text": "còn",
+                "start": 0.92,
+                "end": 1.16
+              },
+              {
+                "text": "ở",
+                "start": 1.16,
+                "end": 1.28
+              },
+              {
+                "text": "mức",
+                "start": 1.28,
+                "end": 1.46
+              },
+              {
+                "text": "độ",
+                "start": 1.46,
+                "end": 1.6
+              },
+              {
+                "text": "sơ",
+                "start": 1.6,
+                "end": 1.86
+              },
+              {
+                "text": "khai,",
+                "start": 1.86,
+                "end": 2.3
+              },
+              {
+                "text": "nhưng",
+                "start": 2.3,
+                "end": 2.62
+              },
+              {
+                "text": "đã",
+                "start": 2.62,
+                "end": 2.8
+              },
+              {
+                "text": "định",
+                "start": 2.8,
+                "end": 2.98
+              },
+              {
+                "text": "hình",
+                "start": 2.98,
+                "end": 3.16
+              },
+              {
+                "text": "một",
+                "start": 3.16,
+                "end": 3.34
+              },
+              {
+                "text": "bộ",
+                "start": 3.34,
+                "end": 3.5
+              },
+              {
+                "text": "máy",
+                "start": 3.5,
+                "end": 3.68
+              },
+              {
+                "text": "chính",
+                "start": 3.68,
+                "end": 3.8
+              },
+              {
+                "text": "quyền",
+                "start": 3.8,
+                "end": 4.12
+              },
+              {
+                "text": "có",
+                "start": 4.12,
+                "end": 4.32
+              },
+              {
+                "text": "thứ",
+                "start": 4.32,
+                "end": 4.48
+              },
+              {
+                "text": "bậc",
+                "start": 4.48,
+                "end": 4.68
+              },
+              {
+                "text": "chặt",
+                "start": 4.68,
+                "end": 4.9
+              },
+              {
+                "text": "chẽ.",
+                "start": 4.9,
+                "end": 5.28
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 8.8,
+          "to": 17.82,
+          "text": "Đứng đầu nhà nước là vua Hùng, nắm giữ quyền lực tối cao về quân sự và tế lễ; giúp việc cho vua là các quan Lạc hầu phụ trách việc văn và Lạc tướng phụ trách việc võ.",
+          "voice": {
+            "file": "voice/vn-4000-nam-tap-2/a85cd0a83469.mp3",
+            "duration": 8.77,
+            "words": [
+              {
+                "text": "Đứng",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "đầu",
+                "start": 0.16,
+                "end": 0.32
+              },
+              {
+                "text": "nhà",
+                "start": 0.32,
+                "end": 0.48
+              },
+              {
+                "text": "nước",
+                "start": 0.48,
+                "end": 0.7
+              },
+              {
+                "text": "là",
+                "start": 0.7,
+                "end": 0.96
+              },
+              {
+                "text": "vua",
+                "start": 0.96,
+                "end": 1.14
+              },
+              {
+                "text": "Hùng,",
+                "start": 1.14,
+                "end": 1.66
+              },
+              {
+                "text": "nắm",
+                "start": 1.66,
+                "end": 1.8
+              },
+              {
+                "text": "giữ",
+                "start": 1.8,
+                "end": 1.98
+              },
+              {
+                "text": "quyền",
+                "start": 1.98,
+                "end": 2.22
+              },
+              {
+                "text": "lực",
+                "start": 2.22,
+                "end": 2.38
+              },
+              {
+                "text": "tối",
+                "start": 2.38,
+                "end": 2.58
+              },
+              {
+                "text": "cao",
+                "start": 2.58,
+                "end": 2.8
+              },
+              {
+                "text": "về",
+                "start": 2.8,
+                "end": 2.96
+              },
+              {
+                "text": "quân",
+                "start": 2.96,
+                "end": 3.18
+              },
+              {
+                "text": "sự",
+                "start": 3.18,
+                "end": 3.36
+              },
+              {
+                "text": "và",
+                "start": 3.36,
+                "end": 3.62
+              },
+              {
+                "text": "tế",
+                "start": 3.62,
+                "end": 3.8
+              },
+              {
+                "text": "lễ,",
+                "start": 3.8,
+                "end": 4.38
+              },
+              {
+                "text": "giúp",
+                "start": 4.38,
+                "end": 4.56
+              },
+              {
+                "text": "việc",
+                "start": 4.56,
+                "end": 4.72
+              },
+              {
+                "text": "cho",
+                "start": 4.72,
+                "end": 4.88
+              },
+              {
+                "text": "vua",
+                "start": 4.88,
+                "end": 5.14
+              },
+              {
+                "text": "là",
+                "start": 5.14,
+                "end": 5.32
+              },
+              {
+                "text": "các",
+                "start": 5.32,
+                "end": 5.5
+              },
+              {
+                "text": "quan",
+                "start": 5.5,
+                "end": 5.66
+              },
+              {
+                "text": "lạc",
+                "start": 5.66,
+                "end": 5.92
+              },
+              {
+                "text": "hầu",
+                "start": 5.92,
+                "end": 6.1
+              },
+              {
+                "text": "phụ",
+                "start": 6.1,
+                "end": 6.3
+              },
+              {
+                "text": "trách",
+                "start": 6.3,
+                "end": 6.5
+              },
+              {
+                "text": "việc",
+                "start": 6.5,
+                "end": 6.68
+              },
+              {
+                "text": "văn",
+                "start": 6.68,
+                "end": 6.94
+              },
+              {
+                "text": "và",
+                "start": 6.94,
+                "end": 7.3
+              },
+              {
+                "text": "lạc",
+                "start": 7.3,
+                "end": 7.54
+              },
+              {
+                "text": "tướng",
+                "start": 7.54,
+                "end": 7.74
+              },
+              {
+                "text": "phụ",
+                "start": 7.74,
+                "end": 7.98
+              },
+              {
+                "text": "trách",
+                "start": 7.98,
+                "end": 8.16
+              },
+              {
+                "text": "việc",
+                "start": 8.16,
+                "end": 8.36
+              },
+              {
+                "text": "võ.",
+                "start": 8.36,
+                "end": 8.74
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 20.8,
+          "to": 27.19,
+          "text": "Con trai vua được gọi là Quan lang, con gái vua là Mỵ nương; ngôi vua được truyền theo lối cha truyền con nối, gọi là thế tập.",
+          "voice": {
+            "file": "voice/vn-4000-nam-tap-2/588872f2dc04.mp3",
+            "duration": 6.137,
+            "words": [
+              {
+                "text": "Con",
+                "start": 0,
+                "end": 0.1
+              },
+              {
+                "text": "trai",
+                "start": 0.1,
+                "end": 0.3
+              },
+              {
+                "text": "vua",
+                "start": 0.3,
+                "end": 0.46
+              },
+              {
+                "text": "được",
+                "start": 0.46,
+                "end": 0.6
+              },
+              {
+                "text": "gọi",
+                "start": 0.6,
+                "end": 0.8
+              },
+              {
+                "text": "là",
+                "start": 0.8,
+                "end": 0.92
+              },
+              {
+                "text": "quan",
+                "start": 0.92,
+                "end": 1.12
+              },
+              {
+                "text": "lang,",
+                "start": 1.12,
+                "end": 1.54
+              },
+              {
+                "text": "con",
+                "start": 1.54,
+                "end": 1.66
+              },
+              {
+                "text": "gái",
+                "start": 1.66,
+                "end": 1.82
+              },
+              {
+                "text": "vua",
+                "start": 1.82,
+                "end": 2.08
+              },
+              {
+                "text": "là",
+                "start": 2.08,
+                "end": 2.24
+              },
+              {
+                "text": "mị",
+                "start": 2.24,
+                "end": 2.42
+              },
+              {
+                "text": "nương",
+                "start": 2.42,
+                "end": 2.66
+              },
+              {
+                "text": "Ngôi",
+                "start": 2.98,
+                "end": 3.16
+              },
+              {
+                "text": "vua",
+                "start": 3.16,
+                "end": 3.36
+              },
+              {
+                "text": "được",
+                "start": 3.36,
+                "end": 3.52
+              },
+              {
+                "text": "chuyển",
+                "start": 3.52,
+                "end": 3.78
+              },
+              {
+                "text": "theo",
+                "start": 3.78,
+                "end": 4
+              },
+              {
+                "text": "lối",
+                "start": 4,
+                "end": 4.18
+              },
+              {
+                "text": "tra",
+                "start": 4.18,
+                "end": 4.38
+              },
+              {
+                "text": "chuyển",
+                "start": 4.38,
+                "end": 4.66
+              },
+              {
+                "text": "con",
+                "start": 4.66,
+                "end": 4.84
+              },
+              {
+                "text": "nối,",
+                "start": 4.84,
+                "end": 5.32
+              },
+              {
+                "text": "gọi",
+                "start": 5.32,
+                "end": 5.52
+              },
+              {
+                "text": "là",
+                "start": 5.52,
+                "end": 5.66
+              },
+              {
+                "text": "thế",
+                "start": 5.66,
+                "end": 5.86
+              },
+              {
+                "text": "tập",
+                "start": 5.86,
+                "end": 6.08
+              }
+            ],
+            "cer": 0.025
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "vut-chuyen-canh",
+          "at": 0.8,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "muoi-lam-bo-va-lang-cha",
+      "phase": "to-chuc-xa-hoi",
+      "title": "15 bộ lạc & Công xã làng chạ",
+      "durationInFrames": 1320,
+      "music": "yen-binh-balance",
+      "notes": "Địa điểm: Sa bàn bản đồ 15 bộ lạc Văn Lang & Sân đình làng chạ. Già làng Bồ chính điều hành công xã nông thôn.",
+      "cues": [
+        {
+          "from": 1,
+          "to": 8.22,
+          "text": "Về mặt hành chính, vua Hùng chia cả nước làm 15 bộ, gồm những vùng đất quen thuộc như Giao Chỉ, Chu Diên, Vũ Ninh, Hoài Hoan hay Cửu Chân.",
+          "say": "Về mặt hành chính, vua Hùng chia cả nước làm mười lăm bộ, gồm những vùng đất quen thuộc như Giao Chỉ, Chu Diên, Vũ Ninh, Hoài Hoan hay Cửu Chân.",
+          "voice": {
+            "file": "voice/vn-4000-nam-tap-2/ccd81767f3be.mp3",
+            "duration": 6.968,
+            "words": [
+              {
+                "text": "Về",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "mặt",
+                "start": 0.16,
+                "end": 0.32
+              },
+              {
+                "text": "hành",
+                "start": 0.32,
+                "end": 0.48
+              },
+              {
+                "text": "chính,",
+                "start": 0.48,
+                "end": 0.98
+              },
+              {
+                "text": "vua",
+                "start": 0.98,
+                "end": 1.12
+              },
+              {
+                "text": "Hùng",
+                "start": 1.12,
+                "end": 1.28
+              },
+              {
+                "text": "chia",
+                "start": 1.28,
+                "end": 1.48
+              },
+              {
+                "text": "cả",
+                "start": 1.48,
+                "end": 1.64
+              },
+              {
+                "text": "nước",
+                "start": 1.64,
+                "end": 1.82
+              },
+              {
+                "text": "làm",
+                "start": 1.82,
+                "end": 2
+              },
+              {
+                "text": "15",
+                "start": 2,
+                "end": 2.24
+              },
+              {
+                "text": "bộ,",
+                "start": 2.24,
+                "end": 2.74
+              },
+              {
+                "text": "gồm",
+                "start": 2.74,
+                "end": 2.96
+              },
+              {
+                "text": "những",
+                "start": 2.96,
+                "end": 3.08
+              },
+              {
+                "text": "vùng",
+                "start": 3.08,
+                "end": 3.28
+              },
+              {
+                "text": "đất",
+                "start": 3.28,
+                "end": 3.46
+              },
+              {
+                "text": "quen",
+                "start": 3.46,
+                "end": 3.7
+              },
+              {
+                "text": "thuộc",
+                "start": 3.7,
+                "end": 3.92
+              },
+              {
+                "text": "như",
+                "start": 3.92,
+                "end": 4.1
+              },
+              {
+                "text": "Giao",
+                "start": 4.1,
+                "end": 4.26
+              },
+              {
+                "text": "Chỉ,",
+                "start": 4.26,
+                "end": 4.68
+              },
+              {
+                "text": "Chu",
+                "start": 4.68,
+                "end": 4.8
+              },
+              {
+                "text": "Diên,",
+                "start": 4.8,
+                "end": 5.26
+              },
+              {
+                "text": "Vũ",
+                "start": 5.26,
+                "end": 5.42
+              },
+              {
+                "text": "Ninh,",
+                "start": 5.42,
+                "end": 5.82
+              },
+              {
+                "text": "Hoài",
+                "start": 5.82,
+                "end": 6
+              },
+              {
+                "text": "Hoàn",
+                "start": 6,
+                "end": 6.24
+              },
+              {
+                "text": "hay",
+                "start": 6.24,
+                "end": 6.44
+              },
+              {
+                "text": "Kiều",
+                "start": 6.44,
+                "end": 6.66
+              },
+              {
+                "text": "Trần.",
+                "start": 6.66,
+                "end": 7.2
+              }
+            ],
+            "cer": 0.036
+          }
+        },
+        {
+          "from": 11.2,
+          "to": 18.37,
+          "text": "Trị vì ở mỗi bộ là một Lạc tướng; dưới các bộ là các đơn vị làng, chạ hay kẻ do già làng, gọi là Bồ chính, trực tiếp cai quản.",
+          "voice": {
+            "file": "voice/vn-4000-nam-tap-2/1862a23a1f37.mp3",
+            "duration": 6.919,
+            "words": [
+              {
+                "text": "Chỉ",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "vì",
+                "start": 0.18,
+                "end": 0.32
+              },
+              {
+                "text": "ở",
+                "start": 0.32,
+                "end": 0.52
+              },
+              {
+                "text": "mỗi",
+                "start": 0.52,
+                "end": 0.7
+              },
+              {
+                "text": "bộ",
+                "start": 0.7,
+                "end": 0.92
+              },
+              {
+                "text": "là",
+                "start": 0.92,
+                "end": 1.1
+              },
+              {
+                "text": "một",
+                "start": 1.1,
+                "end": 1.24
+              },
+              {
+                "text": "lạc",
+                "start": 1.24,
+                "end": 1.48
+              },
+              {
+                "text": "tướng,",
+                "start": 1.48,
+                "end": 1.96
+              },
+              {
+                "text": "dưới",
+                "start": 1.96,
+                "end": 2.22
+              },
+              {
+                "text": "các",
+                "start": 2.22,
+                "end": 2.32
+              },
+              {
+                "text": "bộ",
+                "start": 2.32,
+                "end": 2.58
+              },
+              {
+                "text": "là",
+                "start": 2.58,
+                "end": 2.74
+              },
+              {
+                "text": "các",
+                "start": 2.74,
+                "end": 2.9
+              },
+              {
+                "text": "đơn",
+                "start": 2.9,
+                "end": 3.08
+              },
+              {
+                "text": "vị",
+                "start": 3.08,
+                "end": 3.24
+              },
+              {
+                "text": "làng,",
+                "start": 3.24,
+                "end": 3.76
+              },
+              {
+                "text": "trạ",
+                "start": 3.76,
+                "end": 3.88
+              },
+              {
+                "text": "hay",
+                "start": 3.88,
+                "end": 4.08
+              },
+              {
+                "text": "kẻ",
+                "start": 4.08,
+                "end": 4.28
+              },
+              {
+                "text": "do",
+                "start": 4.28,
+                "end": 4.42
+              },
+              {
+                "text": "già",
+                "start": 4.42,
+                "end": 4.58
+              },
+              {
+                "text": "làng,",
+                "start": 4.58,
+                "end": 4.98
+              },
+              {
+                "text": "gọi",
+                "start": 4.98,
+                "end": 5.16
+              },
+              {
+                "text": "là",
+                "start": 5.16,
+                "end": 5.28
+              },
+              {
+                "text": "bồ",
+                "start": 5.28,
+                "end": 5.48
+              },
+              {
+                "text": "chính,",
+                "start": 5.48,
+                "end": 5.96
+              },
+              {
+                "text": "trực",
+                "start": 5.96,
+                "end": 6.16
+              },
+              {
+                "text": "tiếp",
+                "start": 6.16,
+                "end": 6.34
+              },
+              {
+                "text": "cai",
+                "start": 6.34,
+                "end": 6.52
+              },
+              {
+                "text": "quản.",
+                "start": 6.52,
+                "end": 7.4
+              }
+            ],
+            "cer": 0.008
+          }
+        },
+        {
+          "from": 20.5,
+          "to": 28.37,
+          "text": "Xã hội Văn Lang vận hành trên nền tảng công xã nông thôn bền chặt, nơi đất đai thuộc sở hữu chung của cộng đồng làng chạ và người dân cùng nhau canh tác.",
+          "voice": {
+            "file": "voice/vn-4000-nam-tap-2/0812bf6ada1d.mp3",
+            "duration": 7.617,
+            "words": [
+              {
+                "text": "Xã",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "hội",
+                "start": 0.2,
+                "end": 0.36
+              },
+              {
+                "text": "văn",
+                "start": 0.36,
+                "end": 0.56
+              },
+              {
+                "text": "lang",
+                "start": 0.56,
+                "end": 0.74
+              },
+              {
+                "text": "vận",
+                "start": 0.74,
+                "end": 0.94
+              },
+              {
+                "text": "hành",
+                "start": 0.94,
+                "end": 1.12
+              },
+              {
+                "text": "trên",
+                "start": 1.12,
+                "end": 1.36
+              },
+              {
+                "text": "nền",
+                "start": 1.36,
+                "end": 1.52
+              },
+              {
+                "text": "tảng",
+                "start": 1.52,
+                "end": 1.72
+              },
+              {
+                "text": "công",
+                "start": 1.72,
+                "end": 1.92
+              },
+              {
+                "text": "xã",
+                "start": 1.92,
+                "end": 2.08
+              },
+              {
+                "text": "nông",
+                "start": 2.08,
+                "end": 2.28
+              },
+              {
+                "text": "thôn",
+                "start": 2.28,
+                "end": 2.48
+              },
+              {
+                "text": "bền",
+                "start": 2.48,
+                "end": 2.7
+              },
+              {
+                "text": "chặt,",
+                "start": 2.7,
+                "end": 3.4
+              },
+              {
+                "text": "nơi",
+                "start": 3.4,
+                "end": 3.5
+              },
+              {
+                "text": "đất",
+                "start": 3.5,
+                "end": 3.68
+              },
+              {
+                "text": "đai",
+                "start": 3.68,
+                "end": 3.92
+              },
+              {
+                "text": "thuộc",
+                "start": 3.92,
+                "end": 4.28
+              },
+              {
+                "text": "sở",
+                "start": 4.28,
+                "end": 4.48
+              },
+              {
+                "text": "hữu",
+                "start": 4.48,
+                "end": 4.68
+              },
+              {
+                "text": "chung",
+                "start": 4.68,
+                "end": 4.86
+              },
+              {
+                "text": "của",
+                "start": 4.86,
+                "end": 5.08
+              },
+              {
+                "text": "cộng",
+                "start": 5.08,
+                "end": 5.28
+              },
+              {
+                "text": "đồng",
+                "start": 5.28,
+                "end": 5.46
+              },
+              {
+                "text": "làng",
+                "start": 5.46,
+                "end": 5.78
+              },
+              {
+                "text": "trạ",
+                "start": 5.78,
+                "end": 5.96
+              },
+              {
+                "text": "và",
+                "start": 5.96,
+                "end": 6.18
+              },
+              {
+                "text": "người",
+                "start": 6.18,
+                "end": 6.36
+              },
+              {
+                "text": "dân",
+                "start": 6.36,
+                "end": 6.62
+              },
+              {
+                "text": "cùng",
+                "start": 6.62,
+                "end": 6.88
+              },
+              {
+                "text": "nhau",
+                "start": 6.88,
+                "end": 7.14
+              },
+              {
+                "text": "canh",
+                "start": 7.14,
+                "end": 7.36
+              },
+              {
+                "text": "tác.",
+                "start": 7.36,
+                "end": 8.1
+              }
+            ],
+            "cer": 0
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "pop",
+          "at": 1.5,
+          "volume": 0.35
+        }
+      ]
+    }
+  ]
+}

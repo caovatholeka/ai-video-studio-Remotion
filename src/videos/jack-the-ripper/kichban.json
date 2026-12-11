@@ -1,0 +1,7039 @@
+{
+  "title": "Bí ẩn Jack the Ripper: Kẻ sát nhân trong sương mù London 1888",
+  "genre": "trinh-tham",
+  "motif": "trinh-tham",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "transitionFrames": 15,
+  "transition": "fade",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Thiền Tâm Đức",
+    "speed": 1
+  },
+  "credits": [
+    "Nhân vật: Open Peeps (Pablo Stanley, CC0) qua react-peeps (MIT)",
+    "Giọng đọc: VieNeu-TTS v3 Turbo (Apache-2.0)",
+    "Nhạc nền: CC0 (HoliznaCC0, Kevin MacLeod / Incompetech, OpenGameArt)",
+    "Hiệu ứng âm thanh: CC0 của dự án và cộng đồng Freesound",
+    "Tư liệu lịch sử: Hồ sơ lưu trữ Cảnh sát Đô thành London (MEPO 3/140) và The National Archives (UK)"
+  ],
+  "scenes": [
+    {
+      "id": "intro",
+      "phase": "chao",
+      "title": "Lời chào & Hồ sơ vụ án",
+      "durationInFrames": 780,
+      "music": "trinh-tham-moil",
+      "notes": "IntroChao thám tử trong văn phòng điều tra cổ thời Victoria, mưa đêm ngoài cửa sổ, thẻ HÔM NAY bật ra",
+      "cues": [
+        {
+          "from": 1,
+          "to": 11.5,
+          "text": "Xin chào các bạn, rất vui được gặp lại các bạn. Hôm nay chúng ta sẽ cùng lật mở một trong những trang hồ sơ bí ẩn nhất lịch sử tội phạm thế giới.",
+          "voice": {
+            "file": "voice/jack-the-ripper/d08753005040.mp3",
+            "duration": 10.252,
+            "words": [
+              {
+                "text": "Xin",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "chào",
+                "start": 0.22,
+                "end": 0.54
+              },
+              {
+                "text": "các",
+                "start": 0.54,
+                "end": 0.72
+              },
+              {
+                "text": "bạn,",
+                "start": 0.72,
+                "end": 1.52
+              },
+              {
+                "text": "rất",
+                "start": 1.52,
+                "end": 1.72
+              },
+              {
+                "text": "vui",
+                "start": 1.72,
+                "end": 2.04
+              },
+              {
+                "text": "được",
+                "start": 2.04,
+                "end": 2.26
+              },
+              {
+                "text": "gặp",
+                "start": 2.26,
+                "end": 2.52
+              },
+              {
+                "text": "lại",
+                "start": 2.52,
+                "end": 2.7
+              },
+              {
+                "text": "các",
+                "start": 2.7,
+                "end": 2.88
+              },
+              {
+                "text": "bạn.",
+                "start": 2.88,
+                "end": 3.46
+              },
+              {
+                "text": "Hôm",
+                "start": 3.86,
+                "end": 4.1
+              },
+              {
+                "text": "nay,",
+                "start": 4.1,
+                "end": 4.54
+              },
+              {
+                "text": "chúng",
+                "start": 4.54,
+                "end": 4.9
+              },
+              {
+                "text": "ta",
+                "start": 4.9,
+                "end": 5.1
+              },
+              {
+                "text": "sẽ",
+                "start": 5.1,
+                "end": 5.32
+              },
+              {
+                "text": "cùng",
+                "start": 5.32,
+                "end": 5.56
+              },
+              {
+                "text": "lật",
+                "start": 5.56,
+                "end": 5.84
+              },
+              {
+                "text": "mở",
+                "start": 5.84,
+                "end": 6.16
+              },
+              {
+                "text": "một",
+                "start": 6.16,
+                "end": 6.48
+              },
+              {
+                "text": "trong",
+                "start": 6.48,
+                "end": 6.66
+              },
+              {
+                "text": "những",
+                "start": 6.66,
+                "end": 6.92
+              },
+              {
+                "text": "trang",
+                "start": 6.92,
+                "end": 7.22
+              },
+              {
+                "text": "hồ",
+                "start": 7.22,
+                "end": 7.46
+              },
+              {
+                "text": "sơ",
+                "start": 7.46,
+                "end": 7.76
+              },
+              {
+                "text": "bí",
+                "start": 7.76,
+                "end": 8.02
+              },
+              {
+                "text": "ẩn",
+                "start": 8.02,
+                "end": 8.3
+              },
+              {
+                "text": "nhất",
+                "start": 8.3,
+                "end": 8.54
+              },
+              {
+                "text": "lịch",
+                "start": 8.54,
+                "end": 8.8
+              },
+              {
+                "text": "sử",
+                "start": 8.8,
+                "end": 9.06
+              },
+              {
+                "text": "tội",
+                "start": 9.06,
+                "end": 9.36
+              },
+              {
+                "text": "phạm",
+                "start": 9.36,
+                "end": 9.64
+              },
+              {
+                "text": "thế",
+                "start": 9.64,
+                "end": 9.84
+              },
+              {
+                "text": "giới.",
+                "start": 9.84,
+                "end": 10.6
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 12,
+          "to": 23.28,
+          "text": "Đó là vụ án về kẻ sát nhân ẩn danh Jack the Ripper, bóng ma đã gieo rắc nỗi kinh hoàng bao trùm thủ đô London vào mùa thu năm 1888.",
+          "voice": {
+            "file": "voice/jack-the-ripper/589030765c5c.mp3",
+            "duration": 11.029,
+            "words": [
+              {
+                "text": "Đó",
+                "start": 0,
+                "end": 0.26
+              },
+              {
+                "text": "là",
+                "start": 0.26,
+                "end": 0.48
+              },
+              {
+                "text": "vụ",
+                "start": 0.48,
+                "end": 0.74
+              },
+              {
+                "text": "án",
+                "start": 0.74,
+                "end": 1.02
+              },
+              {
+                "text": "về",
+                "start": 1.02,
+                "end": 1.24
+              },
+              {
+                "text": "kẻ",
+                "start": 1.24,
+                "end": 1.48
+              },
+              {
+                "text": "sát",
+                "start": 1.48,
+                "end": 1.74
+              },
+              {
+                "text": "nhân",
+                "start": 1.74,
+                "end": 1.94
+              },
+              {
+                "text": "ẩn",
+                "start": 1.94,
+                "end": 2.3
+              },
+              {
+                "text": "danh",
+                "start": 2.3,
+                "end": 2.66
+              },
+              {
+                "text": "Jack",
+                "start": 2.66,
+                "end": 2.88
+              },
+              {
+                "text": "the",
+                "start": 2.88,
+                "end": 3.18
+              },
+              {
+                "text": "Ripper,",
+                "start": 3.18,
+                "end": 4.06
+              },
+              {
+                "text": "bóng",
+                "start": 4.06,
+                "end": 4.4
+              },
+              {
+                "text": "ma",
+                "start": 4.4,
+                "end": 4.58
+              },
+              {
+                "text": "đã",
+                "start": 4.58,
+                "end": 4.84
+              },
+              {
+                "text": "gieo",
+                "start": 4.84,
+                "end": 5.08
+              },
+              {
+                "text": "rắc",
+                "start": 5.08,
+                "end": 5.26
+              },
+              {
+                "text": "nổi",
+                "start": 5.26,
+                "end": 5.52
+              },
+              {
+                "text": "kinh",
+                "start": 5.52,
+                "end": 5.74
+              },
+              {
+                "text": "hoàng",
+                "start": 5.74,
+                "end": 6.04
+              },
+              {
+                "text": "bao",
+                "start": 6.04,
+                "end": 6.32
+              },
+              {
+                "text": "trùm",
+                "start": 6.32,
+                "end": 6.58
+              },
+              {
+                "text": "thủ",
+                "start": 6.58,
+                "end": 6.84
+              },
+              {
+                "text": "đô",
+                "start": 6.84,
+                "end": 7.04
+              },
+              {
+                "text": "London",
+                "start": 7.04,
+                "end": 7.34
+              },
+              {
+                "text": "vào",
+                "start": 7.34,
+                "end": 8.12
+              },
+              {
+                "text": "mùa",
+                "start": 8.12,
+                "end": 8.44
+              },
+              {
+                "text": "thu",
+                "start": 8.44,
+                "end": 8.56
+              },
+              {
+                "text": "năm",
+                "start": 8.56,
+                "end": 8.9
+              },
+              {
+                "text": "1888.",
+                "start": 8.9,
+                "end": 11.34
+              }
+            ],
+            "cer": 0.006
+          }
+        }
+      ]
+    },
+    {
+      "id": "london-1888",
+      "phase": "vu-viec",
+      "title": "London 1888: Khu ổ chuột Whitechapel",
+      "durationInFrames": 1560,
+      "music": "trinh-tham-moil",
+      "notes": "Toàn cảnh London mờ sương và khu ổ chuột Whitechapel ngập khói than, bóng người bí ẩn lướt qua dưới ánh đèn khí ga",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 11.29,
+          "text": "Nước Anh năm 1888 đang ở đỉnh cao của kỷ nguyên Victoria với sự phát triển rực rỡ của nền công nghiệp và những công trình đồ sộ.",
+          "voice": {
+            "file": "voice/jack-the-ripper/841a9da3293d.mp3",
+            "duration": 10.241,
+            "words": [
+              {
+                "text": "Nước",
+                "start": 0,
+                "end": 0.24
+              },
+              {
+                "text": "Anh",
+                "start": 0.24,
+                "end": 0.48
+              },
+              {
+                "text": "năm",
+                "start": 0.48,
+                "end": 0.76
+              },
+              {
+                "text": "1888",
+                "start": 0.76,
+                "end": 2.54
+              },
+              {
+                "text": "đang",
+                "start": 2.54,
+                "end": 3.28
+              },
+              {
+                "text": "ở",
+                "start": 3.28,
+                "end": 3.52
+              },
+              {
+                "text": "đỉnh",
+                "start": 3.52,
+                "end": 3.74
+              },
+              {
+                "text": "cao",
+                "start": 3.74,
+                "end": 4.1
+              },
+              {
+                "text": "của",
+                "start": 4.1,
+                "end": 4.32
+              },
+              {
+                "text": "kỷ",
+                "start": 4.32,
+                "end": 4.54
+              },
+              {
+                "text": "nguyên",
+                "start": 4.54,
+                "end": 4.84
+              },
+              {
+                "text": "Victoria",
+                "start": 4.84,
+                "end": 5.34
+              },
+              {
+                "text": "với",
+                "start": 5.34,
+                "end": 6.02
+              },
+              {
+                "text": "sự",
+                "start": 6.02,
+                "end": 6.22
+              },
+              {
+                "text": "phát",
+                "start": 6.22,
+                "end": 6.48
+              },
+              {
+                "text": "triển",
+                "start": 6.48,
+                "end": 6.72
+              },
+              {
+                "text": "rực",
+                "start": 6.72,
+                "end": 6.94
+              },
+              {
+                "text": "rỡ",
+                "start": 6.94,
+                "end": 7.24
+              },
+              {
+                "text": "của",
+                "start": 7.24,
+                "end": 7.5
+              },
+              {
+                "text": "nền",
+                "start": 7.5,
+                "end": 7.72
+              },
+              {
+                "text": "công",
+                "start": 7.72,
+                "end": 7.96
+              },
+              {
+                "text": "nghiệp",
+                "start": 7.96,
+                "end": 8.3
+              },
+              {
+                "text": "và",
+                "start": 8.3,
+                "end": 8.74
+              },
+              {
+                "text": "những",
+                "start": 8.74,
+                "end": 8.94
+              },
+              {
+                "text": "công",
+                "start": 8.94,
+                "end": 9.16
+              },
+              {
+                "text": "trình",
+                "start": 9.16,
+                "end": 9.46
+              },
+              {
+                "text": "đồ",
+                "start": 9.46,
+                "end": 9.76
+              },
+              {
+                "text": "sộ.",
+                "start": 9.76,
+                "end": 10.2
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 11.6,
+          "to": 21.37,
+          "text": "Thế nhưng, chỉ cách trung tâm tài chính giàu có vài dặm đường, khu East End và quận Whitechapel lại là một thế giới hoàn toàn trái ngược.",
+          "voice": {
+            "file": "voice/jack-the-ripper/1c3b39bd3813.mp3",
+            "duration": 9.521,
+            "words": [
+              {
+                "text": "Thế",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "nhưng,",
+                "start": 0.2,
+                "end": 0.9
+              },
+              {
+                "text": "chỉ",
+                "start": 0.9,
+                "end": 1.02
+              },
+              {
+                "text": "cách",
+                "start": 1.02,
+                "end": 1.26
+              },
+              {
+                "text": "trung",
+                "start": 1.26,
+                "end": 1.5
+              },
+              {
+                "text": "tâm",
+                "start": 1.5,
+                "end": 1.72
+              },
+              {
+                "text": "tài",
+                "start": 1.72,
+                "end": 2
+              },
+              {
+                "text": "chính",
+                "start": 2,
+                "end": 2.26
+              },
+              {
+                "text": "giàu",
+                "start": 2.26,
+                "end": 2.66
+              },
+              {
+                "text": "có",
+                "start": 2.66,
+                "end": 2.92
+              },
+              {
+                "text": "vài",
+                "start": 2.92,
+                "end": 3.28
+              },
+              {
+                "text": "dặm",
+                "start": 3.28,
+                "end": 3.46
+              },
+              {
+                "text": "đường,",
+                "start": 3.46,
+                "end": 4.06
+              },
+              {
+                "text": "khu",
+                "start": 4.06,
+                "end": 4.38
+              },
+              {
+                "text": "East",
+                "start": 4.38,
+                "end": 4.72
+              },
+              {
+                "text": "End",
+                "start": 4.72,
+                "end": 5.02
+              },
+              {
+                "text": "và",
+                "start": 5.02,
+                "end": 5.56
+              },
+              {
+                "text": "quận",
+                "start": 5.56,
+                "end": 5.9
+              },
+              {
+                "text": "White",
+                "start": 5.9,
+                "end": 6.18
+              },
+              {
+                "text": "Capel",
+                "start": 6.18,
+                "end": 6.8
+              },
+              {
+                "text": "lại",
+                "start": 6.8,
+                "end": 7.36
+              },
+              {
+                "text": "là",
+                "start": 7.36,
+                "end": 7.54
+              },
+              {
+                "text": "một",
+                "start": 7.54,
+                "end": 7.74
+              },
+              {
+                "text": "thế",
+                "start": 7.74,
+                "end": 7.98
+              },
+              {
+                "text": "giới",
+                "start": 7.98,
+                "end": 8.22
+              },
+              {
+                "text": "hoàn",
+                "start": 8.22,
+                "end": 8.58
+              },
+              {
+                "text": "toàn",
+                "start": 8.58,
+                "end": 8.86
+              },
+              {
+                "text": "trái",
+                "start": 8.86,
+                "end": 9.16
+              },
+              {
+                "text": "ngược.",
+                "start": 9.16,
+                "end": 10
+              }
+            ],
+            "cer": 0.015
+          }
+        },
+        {
+          "from": 23.2,
+          "to": 32.26,
+          "text": "Tại đây, hàng chục nghìn người lao động nghèo khó phải chen chúc trong những khu nhà trọ tồi tàn, ngập tràn khói than và màn sương mù độc hại.",
+          "voice": {
+            "file": "voice/jack-the-ripper/6b93b0c47fb4.mp3",
+            "duration": 8.812,
+            "words": [
+              {
+                "text": "Tại",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "đây,",
+                "start": 0.16,
+                "end": 0.76
+              },
+              {
+                "text": "hàng",
+                "start": 0.76,
+                "end": 0.9
+              },
+              {
+                "text": "chục",
+                "start": 0.9,
+                "end": 1.14
+              },
+              {
+                "text": "nghìn",
+                "start": 1.14,
+                "end": 1.36
+              },
+              {
+                "text": "người",
+                "start": 1.36,
+                "end": 1.58
+              },
+              {
+                "text": "lao",
+                "start": 1.58,
+                "end": 1.84
+              },
+              {
+                "text": "động",
+                "start": 1.84,
+                "end": 2
+              },
+              {
+                "text": "nghèo",
+                "start": 2,
+                "end": 2.28
+              },
+              {
+                "text": "khó",
+                "start": 2.28,
+                "end": 2.58
+              },
+              {
+                "text": "phải",
+                "start": 2.58,
+                "end": 3.08
+              },
+              {
+                "text": "chen",
+                "start": 3.08,
+                "end": 3.3
+              },
+              {
+                "text": "trút",
+                "start": 3.3,
+                "end": 3.54
+              },
+              {
+                "text": "trong",
+                "start": 3.54,
+                "end": 3.74
+              },
+              {
+                "text": "những",
+                "start": 3.74,
+                "end": 3.92
+              },
+              {
+                "text": "khu",
+                "start": 3.92,
+                "end": 4.14
+              },
+              {
+                "text": "nhà",
+                "start": 4.14,
+                "end": 4.34
+              },
+              {
+                "text": "trọ",
+                "start": 4.34,
+                "end": 4.6
+              },
+              {
+                "text": "tồi",
+                "start": 4.6,
+                "end": 4.88
+              },
+              {
+                "text": "tàn,",
+                "start": 4.88,
+                "end": 5.54
+              },
+              {
+                "text": "ngập",
+                "start": 5.54,
+                "end": 5.86
+              },
+              {
+                "text": "tràn",
+                "start": 5.86,
+                "end": 6.16
+              },
+              {
+                "text": "khói",
+                "start": 6.16,
+                "end": 6.48
+              },
+              {
+                "text": "thang",
+                "start": 6.48,
+                "end": 6.78
+              },
+              {
+                "text": "và",
+                "start": 6.78,
+                "end": 7.32
+              },
+              {
+                "text": "màng",
+                "start": 7.32,
+                "end": 7.64
+              },
+              {
+                "text": "sương",
+                "start": 7.64,
+                "end": 7.86
+              },
+              {
+                "text": "mù",
+                "start": 7.86,
+                "end": 8.1
+              },
+              {
+                "text": "độc",
+                "start": 8.1,
+                "end": 8.38
+              },
+              {
+                "text": "hại.",
+                "start": 8.38,
+                "end": 8.8
+              }
+            ],
+            "cer": 0.022
+          }
+        },
+        {
+          "from": 35.8,
+          "to": 44.52,
+          "text": "Cuộc sống bế tắc đẩy nhiều phụ nữ vào cảnh cùng quẫn trên những góc phố tăm tối, nơi hiểm nguy chết người đang âm thầm rình rập.",
+          "voice": {
+            "file": "voice/jack-the-ripper/57616a2a7dac.mp3",
+            "duration": 8.467,
+            "words": [
+              {
+                "text": "Cuộc",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "sống",
+                "start": 0.18,
+                "end": 0.4
+              },
+              {
+                "text": "bế",
+                "start": 0.4,
+                "end": 0.64
+              },
+              {
+                "text": "tắc",
+                "start": 0.64,
+                "end": 0.88
+              },
+              {
+                "text": "đẩy",
+                "start": 0.88,
+                "end": 1.26
+              },
+              {
+                "text": "nhiều",
+                "start": 1.26,
+                "end": 1.5
+              },
+              {
+                "text": "phụ",
+                "start": 1.5,
+                "end": 1.74
+              },
+              {
+                "text": "nữ",
+                "start": 1.74,
+                "end": 2.02
+              },
+              {
+                "text": "vào",
+                "start": 2.02,
+                "end": 2.36
+              },
+              {
+                "text": "cảnh",
+                "start": 2.36,
+                "end": 2.7
+              },
+              {
+                "text": "cùng",
+                "start": 2.7,
+                "end": 2.94
+              },
+              {
+                "text": "quẩn",
+                "start": 2.94,
+                "end": 3.34
+              },
+              {
+                "text": "trên",
+                "start": 3.34,
+                "end": 3.58
+              },
+              {
+                "text": "những",
+                "start": 3.58,
+                "end": 3.8
+              },
+              {
+                "text": "góc",
+                "start": 3.8,
+                "end": 4
+              },
+              {
+                "text": "phố",
+                "start": 4,
+                "end": 4.24
+              },
+              {
+                "text": "tâm",
+                "start": 4.24,
+                "end": 4.5
+              },
+              {
+                "text": "tối,",
+                "start": 4.5,
+                "end": 5.36
+              },
+              {
+                "text": "nơi",
+                "start": 5.36,
+                "end": 5.64
+              },
+              {
+                "text": "hiểm",
+                "start": 5.64,
+                "end": 5.94
+              },
+              {
+                "text": "nguy",
+                "start": 5.94,
+                "end": 6.18
+              },
+              {
+                "text": "chết",
+                "start": 6.18,
+                "end": 6.52
+              },
+              {
+                "text": "người",
+                "start": 6.52,
+                "end": 6.84
+              },
+              {
+                "text": "đang",
+                "start": 6.84,
+                "end": 7.4
+              },
+              {
+                "text": "âm",
+                "start": 7.4,
+                "end": 7.66
+              },
+              {
+                "text": "thầm",
+                "start": 7.66,
+                "end": 7.94
+              },
+              {
+                "text": "rình",
+                "start": 7.94,
+                "end": 8.18
+              },
+              {
+                "text": "rập.",
+                "start": 8.18,
+                "end": 8.94
+              }
+            ],
+            "cer": 0.016
+          }
+        }
+      ]
+    },
+    {
+      "id": "hai-an-mang-dau",
+      "phase": "vu-viec",
+      "title": "Hai án mạng đầu tiên mở màn chuỗi ác mộng",
+      "durationInFrames": 1950,
+      "music": "bi-an-unsolved-investigation",
+      "notes": "Hẻm Buck's Row và số 29 phố Hanbury; chân dung trang nghiêm của nạn nhân Mary Ann Nichols và Annie Chapman; đám đông hoang mang trước đồn cảnh sát",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 12.4,
+          "text": "Rạng sáng ngày 31 tháng 8 năm 1888, tại con hẻm Buck's Row vắng lặng, người ta phát hiện thi thể của bà Mary Ann Nichols, bốn mươi bảy tuổi.",
+          "voice": {
+            "file": "voice/jack-the-ripper/ad30eb31c103.mp3",
+            "duration": 11.347,
+            "words": [
+              {
+                "text": "Rạng",
+                "start": 0,
+                "end": 0.26
+              },
+              {
+                "text": "sáng",
+                "start": 0.26,
+                "end": 0.56
+              },
+              {
+                "text": "ngày",
+                "start": 0.56,
+                "end": 0.84
+              },
+              {
+                "text": "31",
+                "start": 0.84,
+                "end": 1.22
+              },
+              {
+                "text": "tháng",
+                "start": 1.22,
+                "end": 1.76
+              },
+              {
+                "text": "8",
+                "start": 1.76,
+                "end": 2.02
+              },
+              {
+                "text": "năm",
+                "start": 2.02,
+                "end": 2.32
+              },
+              {
+                "text": "1888,",
+                "start": 2.32,
+                "end": 4.42
+              },
+              {
+                "text": "tại",
+                "start": 4.42,
+                "end": 4.8
+              },
+              {
+                "text": "con",
+                "start": 4.8,
+                "end": 5.02
+              },
+              {
+                "text": "hẻm",
+                "start": 5.02,
+                "end": 5.3
+              },
+              {
+                "text": "Bucks",
+                "start": 5.3,
+                "end": 5.66
+              },
+              {
+                "text": "Row",
+                "start": 5.66,
+                "end": 5.92
+              },
+              {
+                "text": "vắng",
+                "start": 5.92,
+                "end": 6.18
+              },
+              {
+                "text": "lặng,",
+                "start": 6.18,
+                "end": 6.88
+              },
+              {
+                "text": "người",
+                "start": 6.88,
+                "end": 7.02
+              },
+              {
+                "text": "ta",
+                "start": 7.02,
+                "end": 7.24
+              },
+              {
+                "text": "phát",
+                "start": 7.24,
+                "end": 7.52
+              },
+              {
+                "text": "hiện",
+                "start": 7.52,
+                "end": 7.76
+              },
+              {
+                "text": "thi",
+                "start": 7.76,
+                "end": 7.94
+              },
+              {
+                "text": "thể",
+                "start": 7.94,
+                "end": 8.14
+              },
+              {
+                "text": "của",
+                "start": 8.14,
+                "end": 8.38
+              },
+              {
+                "text": "bà",
+                "start": 8.38,
+                "end": 8.58
+              },
+              {
+                "text": "Mary",
+                "start": 8.58,
+                "end": 8.94
+              },
+              {
+                "text": "Ann",
+                "start": 8.94,
+                "end": 9.3
+              },
+              {
+                "text": "Nichols,",
+                "start": 9.3,
+                "end": 10.22
+              },
+              {
+                "text": "47",
+                "start": 10.22,
+                "end": 10.68
+              },
+              {
+                "text": "tuổi.",
+                "start": 10.68,
+                "end": 11.82
+              }
+            ],
+            "cer": 0.006
+          }
+        },
+        {
+          "from": 12.45,
+          "to": 21.97,
+          "text": "Cảnh sát ban đầu chỉ xem đây là một vụ ẩu đả đường phố thông thường, cho đến khi vụ án thứ hai xảy ra chỉ tám ngày sau đó.",
+          "voice": {
+            "file": "voice/jack-the-ripper/bcea44eb7748.mp3",
+            "duration": 9.268,
+            "words": [
+              {
+                "text": "Cảnh",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "sát",
+                "start": 0.16,
+                "end": 0.4
+              },
+              {
+                "text": "ban",
+                "start": 0.4,
+                "end": 0.6
+              },
+              {
+                "text": "đầu",
+                "start": 0.6,
+                "end": 0.9
+              },
+              {
+                "text": "chỉ",
+                "start": 0.9,
+                "end": 1.38
+              },
+              {
+                "text": "xem",
+                "start": 1.38,
+                "end": 1.68
+              },
+              {
+                "text": "đây",
+                "start": 1.68,
+                "end": 1.92
+              },
+              {
+                "text": "là",
+                "start": 1.92,
+                "end": 2.46
+              },
+              {
+                "text": "một",
+                "start": 2.46,
+                "end": 2.64
+              },
+              {
+                "text": "vụ",
+                "start": 2.64,
+                "end": 2.88
+              },
+              {
+                "text": "ẩu",
+                "start": 2.88,
+                "end": 3.14
+              },
+              {
+                "text": "đả",
+                "start": 3.14,
+                "end": 3.4
+              },
+              {
+                "text": "đường",
+                "start": 3.4,
+                "end": 3.74
+              },
+              {
+                "text": "phố",
+                "start": 3.74,
+                "end": 4.02
+              },
+              {
+                "text": "thông",
+                "start": 4.02,
+                "end": 4.3
+              },
+              {
+                "text": "thường,",
+                "start": 4.3,
+                "end": 4.9
+              },
+              {
+                "text": "cho",
+                "start": 4.9,
+                "end": 5.4
+              },
+              {
+                "text": "đến",
+                "start": 5.4,
+                "end": 5.52
+              },
+              {
+                "text": "khi",
+                "start": 5.52,
+                "end": 5.78
+              },
+              {
+                "text": "vụ",
+                "start": 5.78,
+                "end": 6.12
+              },
+              {
+                "text": "án",
+                "start": 6.12,
+                "end": 6.38
+              },
+              {
+                "text": "thứ",
+                "start": 6.38,
+                "end": 6.56
+              },
+              {
+                "text": "hai",
+                "start": 6.56,
+                "end": 6.88
+              },
+              {
+                "text": "xảy",
+                "start": 6.88,
+                "end": 7.5
+              },
+              {
+                "text": "ra",
+                "start": 7.5,
+                "end": 7.7
+              },
+              {
+                "text": "chỉ",
+                "start": 7.7,
+                "end": 7.96
+              },
+              {
+                "text": "8",
+                "start": 7.96,
+                "end": 8.26
+              },
+              {
+                "text": "ngày",
+                "start": 8.26,
+                "end": 8.54
+              },
+              {
+                "text": "sau",
+                "start": 8.54,
+                "end": 8.86
+              },
+              {
+                "text": "đó.",
+                "start": 8.86,
+                "end": 9.5
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 22.02,
+          "to": 30.74,
+          "text": "Sáng ngày 8 tháng 9, tại sân sau số hai mươi chín phố Hanbury, bà Annie Chapman được tìm thấy trong tình trạng tương tự.",
+          "voice": {
+            "file": "voice/jack-the-ripper/f745b7ea60c3.mp3",
+            "duration": 8.47,
+            "words": [
+              {
+                "text": "Sáng",
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "text": "ngày",
+                "start": 0.3,
+                "end": 0.58
+              },
+              {
+                "text": "8",
+                "start": 0.58,
+                "end": 0.88
+              },
+              {
+                "text": "tháng",
+                "start": 0.88,
+                "end": 1.12
+              },
+              {
+                "text": "9,",
+                "start": 1.12,
+                "end": 1.7
+              },
+              {
+                "text": "tại",
+                "start": 1.7,
+                "end": 2
+              },
+              {
+                "text": "sân",
+                "start": 2,
+                "end": 2.22
+              },
+              {
+                "text": "sau",
+                "start": 2.22,
+                "end": 2.48
+              },
+              {
+                "text": "số",
+                "start": 2.48,
+                "end": 2.74
+              },
+              {
+                "text": "29",
+                "start": 2.74,
+                "end": 3.2
+              },
+              {
+                "text": "phố",
+                "start": 3.2,
+                "end": 3.7
+              },
+              {
+                "text": "Hanbury,",
+                "start": 3.7,
+                "end": 4.8
+              },
+              {
+                "text": "bà",
+                "start": 4.8,
+                "end": 4.98
+              },
+              {
+                "text": "Annie",
+                "start": 4.98,
+                "end": 5.32
+              },
+              {
+                "text": "Chapman",
+                "start": 5.32,
+                "end": 5.86
+              },
+              {
+                "text": "được",
+                "start": 5.86,
+                "end": 6.36
+              },
+              {
+                "text": "tìm",
+                "start": 6.36,
+                "end": 6.66
+              },
+              {
+                "text": "thấy",
+                "start": 6.66,
+                "end": 6.9
+              },
+              {
+                "text": "trong",
+                "start": 6.9,
+                "end": 7.16
+              },
+              {
+                "text": "tình",
+                "start": 7.16,
+                "end": 7.4
+              },
+              {
+                "text": "trạng",
+                "start": 7.4,
+                "end": 7.7
+              },
+              {
+                "text": "tương",
+                "start": 7.7,
+                "end": 8.02
+              },
+              {
+                "text": "tự.",
+                "start": 8.02,
+                "end": 8.44
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 32.2,
+          "to": 41.14,
+          "text": "Cách thức ra tay chuẩn xác và lạnh lùng khiến các bác sĩ pháp y nhận định: kẻ thủ ác dường như có hiểu biết nhất định về giải phẫu học.",
+          "voice": {
+            "file": "voice/jack-the-ripper/27e38caccc09.mp3",
+            "duration": 8.692,
+            "words": [
+              {
+                "text": "Cách",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "thức",
+                "start": 0.14,
+                "end": 0.32
+              },
+              {
+                "text": "ra",
+                "start": 0.32,
+                "end": 0.5
+              },
+              {
+                "text": "tay",
+                "start": 0.5,
+                "end": 0.76
+              },
+              {
+                "text": "chuẩn",
+                "start": 0.76,
+                "end": 1.1
+              },
+              {
+                "text": "xác",
+                "start": 1.1,
+                "end": 1.38
+              },
+              {
+                "text": "và",
+                "start": 1.38,
+                "end": 1.62
+              },
+              {
+                "text": "lạnh",
+                "start": 1.62,
+                "end": 1.86
+              },
+              {
+                "text": "lùng",
+                "start": 1.86,
+                "end": 2.12
+              },
+              {
+                "text": "khiến",
+                "start": 2.12,
+                "end": 2.6
+              },
+              {
+                "text": "các",
+                "start": 2.6,
+                "end": 2.8
+              },
+              {
+                "text": "bác",
+                "start": 2.8,
+                "end": 3.02
+              },
+              {
+                "text": "sĩ",
+                "start": 3.02,
+                "end": 3.24
+              },
+              {
+                "text": "pháp",
+                "start": 3.24,
+                "end": 3.54
+              },
+              {
+                "text": "y",
+                "start": 3.54,
+                "end": 3.76
+              },
+              {
+                "text": "nhận",
+                "start": 3.76,
+                "end": 4.1
+              },
+              {
+                "text": "định",
+                "start": 4.1,
+                "end": 4.36
+              },
+              {
+                "text": "Kẻ",
+                "start": 4.94,
+                "end": 5.22
+              },
+              {
+                "text": "thù",
+                "start": 5.22,
+                "end": 5.44
+              },
+              {
+                "text": "ác",
+                "start": 5.44,
+                "end": 5.74
+              },
+              {
+                "text": "dường",
+                "start": 5.74,
+                "end": 6.02
+              },
+              {
+                "text": "như",
+                "start": 6.02,
+                "end": 6.28
+              },
+              {
+                "text": "có",
+                "start": 6.28,
+                "end": 6.56
+              },
+              {
+                "text": "hiểu",
+                "start": 6.56,
+                "end": 6.8
+              },
+              {
+                "text": "biết",
+                "start": 6.8,
+                "end": 7.04
+              },
+              {
+                "text": "nhất",
+                "start": 7.04,
+                "end": 7.24
+              },
+              {
+                "text": "định",
+                "start": 7.24,
+                "end": 7.58
+              },
+              {
+                "text": "về",
+                "start": 7.58,
+                "end": 7.82
+              },
+              {
+                "text": "giải",
+                "start": 7.82,
+                "end": 8.1
+              },
+              {
+                "text": "phẫu",
+                "start": 8.1,
+                "end": 8.42
+              },
+              {
+                "text": "học",
+                "start": 8.42,
+                "end": 8.62
+              }
+            ],
+            "cer": 0.008
+          }
+        },
+        {
+          "from": 44.2,
+          "to": 53.86,
+          "text": "Tin tức lan truyền nhanh chóng khiến khu Whitechapel rơi vào tình trạng hoảng loạn tột độ, dân chúng không dám ra đường khi màn đêm buông xuống.",
+          "voice": {
+            "file": "voice/jack-the-ripper/f6da610dbc58.mp3",
+            "duration": 9.411,
+            "words": [
+              {
+                "text": "Tình",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "tức",
+                "start": 0.16,
+                "end": 0.38
+              },
+              {
+                "text": "lan",
+                "start": 0.38,
+                "end": 0.58
+              },
+              {
+                "text": "truyền",
+                "start": 0.58,
+                "end": 0.98
+              },
+              {
+                "text": "nhanh",
+                "start": 0.98,
+                "end": 1.26
+              },
+              {
+                "text": "chóng",
+                "start": 1.26,
+                "end": 1.58
+              },
+              {
+                "text": "khiến",
+                "start": 1.58,
+                "end": 2.16
+              },
+              {
+                "text": "khu",
+                "start": 2.16,
+                "end": 2.38
+              },
+              {
+                "text": "White",
+                "start": 2.38,
+                "end": 2.64
+              },
+              {
+                "text": "Capel",
+                "start": 2.64,
+                "end": 3.16
+              },
+              {
+                "text": "rơi",
+                "start": 3.16,
+                "end": 3.68
+              },
+              {
+                "text": "vào",
+                "start": 3.68,
+                "end": 3.86
+              },
+              {
+                "text": "tình",
+                "start": 3.86,
+                "end": 4.12
+              },
+              {
+                "text": "trạng",
+                "start": 4.12,
+                "end": 4.42
+              },
+              {
+                "text": "hoảng",
+                "start": 4.42,
+                "end": 4.72
+              },
+              {
+                "text": "loạn",
+                "start": 4.72,
+                "end": 5
+              },
+              {
+                "text": "tột",
+                "start": 5,
+                "end": 5.28
+              },
+              {
+                "text": "độ,",
+                "start": 5.28,
+                "end": 6.02
+              },
+              {
+                "text": "dân",
+                "start": 6.02,
+                "end": 6.18
+              },
+              {
+                "text": "chúng",
+                "start": 6.18,
+                "end": 6.36
+              },
+              {
+                "text": "không",
+                "start": 6.36,
+                "end": 6.7
+              },
+              {
+                "text": "dám",
+                "start": 6.7,
+                "end": 7.04
+              },
+              {
+                "text": "ra",
+                "start": 7.04,
+                "end": 7.2
+              },
+              {
+                "text": "đường",
+                "start": 7.2,
+                "end": 7.5
+              },
+              {
+                "text": "khi",
+                "start": 7.5,
+                "end": 7.96
+              },
+              {
+                "text": "mạng",
+                "start": 7.96,
+                "end": 8.28
+              },
+              {
+                "text": "đêm",
+                "start": 8.28,
+                "end": 8.56
+              },
+              {
+                "text": "buông",
+                "start": 8.56,
+                "end": 8.92
+              },
+              {
+                "text": "xuống.",
+                "start": 8.92,
+                "end": 9.74
+              }
+            ],
+            "cer": 0.042
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-thu-dear-boss",
+      "phase": "manh-moi",
+      "title": "Bức thư 'Dear Boss' và sự bùng nổ truyền thông",
+      "durationInFrames": 1850,
+      "music": "bi-an-unsolved-investigation",
+      "notes": "Bàn tòa soạn Central News Agency; phong bì mực đỏ mở ra; bức thư Dear Boss và chữ ký Jack the Ripper; máy in báo quay cuồng",
+      "khoanhKhac": {
+        "ten": "Bức thư Dear Boss xuất hiện",
+        "truoc": "Phong bì đóng dấu bưu điện London nằm im lìm trên bàn gỗ",
+        "sau": "Bức thư mực đỏ mở bung với chữ ký Jack the Ripper chấn động toàn London"
+      },
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 13.27,
+          "text": "Trong lúc cảnh sát đang bế tắc, ngày 27 tháng 9 năm 1888, hãng thông tấn Central News Agency bất ngờ nhận được một lá thư kỳ lạ.",
+          "voice": {
+            "file": "voice/jack-the-ripper/b013fc344f36.mp3",
+            "duration": 12.22,
+            "words": [
+              {
+                "text": "Trong",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "lúc",
+                "start": 0.18,
+                "end": 0.38
+              },
+              {
+                "text": "cảnh",
+                "start": 0.38,
+                "end": 0.74
+              },
+              {
+                "text": "sát",
+                "start": 0.74,
+                "end": 1.02
+              },
+              {
+                "text": "đang",
+                "start": 1.02,
+                "end": 1.28
+              },
+              {
+                "text": "bế",
+                "start": 1.28,
+                "end": 1.56
+              },
+              {
+                "text": "tắc,",
+                "start": 1.56,
+                "end": 2.12
+              },
+              {
+                "text": "ngày",
+                "start": 2.12,
+                "end": 2.48
+              },
+              {
+                "text": "27",
+                "start": 2.48,
+                "end": 3
+              },
+              {
+                "text": "tháng",
+                "start": 3,
+                "end": 3.38
+              },
+              {
+                "text": "9",
+                "start": 3.38,
+                "end": 3.62
+              },
+              {
+                "text": "năm",
+                "start": 3.62,
+                "end": 4.28
+              },
+              {
+                "text": "1888,",
+                "start": 4.28,
+                "end": 6.64
+              },
+              {
+                "text": "hãng",
+                "start": 6.64,
+                "end": 6.82
+              },
+              {
+                "text": "thông",
+                "start": 6.82,
+                "end": 7.06
+              },
+              {
+                "text": "tấn",
+                "start": 7.06,
+                "end": 7.36
+              },
+              {
+                "text": "Central",
+                "start": 7.36,
+                "end": 7.84
+              },
+              {
+                "text": "News",
+                "start": 7.84,
+                "end": 8.34
+              },
+              {
+                "text": "Agency",
+                "start": 8.34,
+                "end": 9.3
+              },
+              {
+                "text": "bất",
+                "start": 9.3,
+                "end": 9.82
+              },
+              {
+                "text": "ngờ",
+                "start": 9.82,
+                "end": 10.1
+              },
+              {
+                "text": "nhận",
+                "start": 10.1,
+                "end": 10.52
+              },
+              {
+                "text": "được",
+                "start": 10.52,
+                "end": 10.78
+              },
+              {
+                "text": "một",
+                "start": 10.78,
+                "end": 10.98
+              },
+              {
+                "text": "lá",
+                "start": 10.98,
+                "end": 11.22
+              },
+              {
+                "text": "thư",
+                "start": 11.22,
+                "end": 11.5
+              },
+              {
+                "text": "kỳ",
+                "start": 11.5,
+                "end": 11.8
+              },
+              {
+                "text": "lạ.",
+                "start": 11.8,
+                "end": 12.48
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 13.32,
+          "to": 21.27,
+          "text": "Bức thư được viết bằng mực đỏ sẫm, mở đầu bằng dòng chữ 'Thưa sếp' và kết thúc bằng một cái tên định mệnh: Jack the Ripper.",
+          "voice": {
+            "file": "voice/jack-the-ripper/a3c90af2af14.mp3",
+            "duration": 7.696,
+            "words": [
+              {
+                "text": "Bức",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "thư",
+                "start": 0.2,
+                "end": 0.42
+              },
+              {
+                "text": "được",
+                "start": 0.42,
+                "end": 0.64
+              },
+              {
+                "text": "viết",
+                "start": 0.64,
+                "end": 0.9
+              },
+              {
+                "text": "bằng",
+                "start": 0.9,
+                "end": 1.12
+              },
+              {
+                "text": "mực",
+                "start": 1.12,
+                "end": 1.34
+              },
+              {
+                "text": "đỏ",
+                "start": 1.34,
+                "end": 1.56
+              },
+              {
+                "text": "sẫm,",
+                "start": 1.56,
+                "end": 2.14
+              },
+              {
+                "text": "mở",
+                "start": 2.14,
+                "end": 2.48
+              },
+              {
+                "text": "đầu",
+                "start": 2.48,
+                "end": 2.64
+              },
+              {
+                "text": "bằng",
+                "start": 2.64,
+                "end": 2.86
+              },
+              {
+                "text": "dòng",
+                "start": 2.86,
+                "end": 3.1
+              },
+              {
+                "text": "chữ",
+                "start": 3.1,
+                "end": 3.38
+              },
+              {
+                "text": "thư",
+                "start": 3.38,
+                "end": 3.68
+              },
+              {
+                "text": "xếp",
+                "start": 3.68,
+                "end": 4.08
+              },
+              {
+                "text": "và",
+                "start": 4.08,
+                "end": 4.34
+              },
+              {
+                "text": "kết",
+                "start": 4.34,
+                "end": 4.6
+              },
+              {
+                "text": "thúc",
+                "start": 4.6,
+                "end": 4.8
+              },
+              {
+                "text": "bằng",
+                "start": 4.8,
+                "end": 5.12
+              },
+              {
+                "text": "một",
+                "start": 5.12,
+                "end": 5.28
+              },
+              {
+                "text": "cái",
+                "start": 5.28,
+                "end": 5.44
+              },
+              {
+                "text": "tên",
+                "start": 5.44,
+                "end": 5.72
+              },
+              {
+                "text": "định",
+                "start": 5.72,
+                "end": 5.96
+              },
+              {
+                "text": "mệnh,",
+                "start": 5.96,
+                "end": 6.7
+              },
+              {
+                "text": "Jack",
+                "start": 6.7,
+                "end": 6.92
+              },
+              {
+                "text": "the",
+                "start": 6.92,
+                "end": 7.2
+              },
+              {
+                "text": "Ripper.",
+                "start": 7.2,
+                "end": 8.06
+              }
+            ],
+            "cer": 0.008
+          },
+          "khoanhKhac": {
+            "ten": "Bức thư Dear Boss xuất hiện",
+            "truoc": "Phong bì đóng dấu bưu điện London nằm im lìm trên bàn gỗ",
+            "sau": "Lá thư mở ra với mực đỏ sẫm và chữ ký Jack the Ripper rúng động"
+          }
+        },
+        {
+          "from": 22.8,
+          "to": 31.14,
+          "text": "Kẻ viết thư chế nhạo sự bất lực của cảnh sát London, đồng thời cảnh báo rằng công việc của hắn vẫn chưa dừng lại ở đó.",
+          "voice": {
+            "file": "voice/jack-the-ripper/e88dc1cc219d.mp3",
+            "duration": 8.088,
+            "words": [
+              {
+                "text": "Kẻ",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "viết",
+                "start": 0.16,
+                "end": 0.42
+              },
+              {
+                "text": "thư",
+                "start": 0.42,
+                "end": 0.62
+              },
+              {
+                "text": "chế",
+                "start": 0.62,
+                "end": 0.9
+              },
+              {
+                "text": "nhạo",
+                "start": 0.9,
+                "end": 1.24
+              },
+              {
+                "text": "sự",
+                "start": 1.24,
+                "end": 1.54
+              },
+              {
+                "text": "bất",
+                "start": 1.54,
+                "end": 1.78
+              },
+              {
+                "text": "lực",
+                "start": 1.78,
+                "end": 2.02
+              },
+              {
+                "text": "của",
+                "start": 2.02,
+                "end": 2.2
+              },
+              {
+                "text": "cảnh",
+                "start": 2.2,
+                "end": 2.46
+              },
+              {
+                "text": "sát",
+                "start": 2.46,
+                "end": 2.7
+              },
+              {
+                "text": "London,",
+                "start": 2.7,
+                "end": 3.48
+              },
+              {
+                "text": "đồng",
+                "start": 3.48,
+                "end": 4.06
+              },
+              {
+                "text": "thời",
+                "start": 4.06,
+                "end": 4.32
+              },
+              {
+                "text": "cảnh",
+                "start": 4.32,
+                "end": 4.62
+              },
+              {
+                "text": "báo",
+                "start": 4.62,
+                "end": 4.84
+              },
+              {
+                "text": "rằng",
+                "start": 4.84,
+                "end": 5.12
+              },
+              {
+                "text": "công",
+                "start": 5.12,
+                "end": 5.58
+              },
+              {
+                "text": "việc",
+                "start": 5.58,
+                "end": 5.84
+              },
+              {
+                "text": "của",
+                "start": 5.84,
+                "end": 6.06
+              },
+              {
+                "text": "hắn",
+                "start": 6.06,
+                "end": 6.3
+              },
+              {
+                "text": "vẫn",
+                "start": 6.3,
+                "end": 6.56
+              },
+              {
+                "text": "chưa",
+                "start": 6.56,
+                "end": 6.88
+              },
+              {
+                "text": "dừng",
+                "start": 6.88,
+                "end": 7.16
+              },
+              {
+                "text": "lại",
+                "start": 7.16,
+                "end": 7.44
+              },
+              {
+                "text": "ở",
+                "start": 7.44,
+                "end": 7.66
+              },
+              {
+                "text": "đó.",
+                "start": 7.66,
+                "end": 8.44
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 34,
+          "to": 42.78,
+          "text": "Cảnh sát đã cho sao chép và dán bức thư khắp các bảng tin công cộng với hy vọng có ai đó nhận ra nét chữ của kẻ thủ ác.",
+          "voice": {
+            "file": "voice/jack-the-ripper/d6daaa0e57ce.mp3",
+            "duration": 8.526,
+            "words": [
+              {
+                "text": "Cảnh",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "sát",
+                "start": 0.2,
+                "end": 0.46
+              },
+              {
+                "text": "đã",
+                "start": 0.46,
+                "end": 0.68
+              },
+              {
+                "text": "cho",
+                "start": 0.68,
+                "end": 0.94
+              },
+              {
+                "text": "sao",
+                "start": 0.94,
+                "end": 1.18
+              },
+              {
+                "text": "chép",
+                "start": 1.18,
+                "end": 1.5
+              },
+              {
+                "text": "và",
+                "start": 1.5,
+                "end": 2.14
+              },
+              {
+                "text": "dán",
+                "start": 2.14,
+                "end": 2.42
+              },
+              {
+                "text": "bức",
+                "start": 2.42,
+                "end": 2.62
+              },
+              {
+                "text": "thư",
+                "start": 2.62,
+                "end": 2.88
+              },
+              {
+                "text": "khắp",
+                "start": 2.88,
+                "end": 3.16
+              },
+              {
+                "text": "các",
+                "start": 3.16,
+                "end": 3.34
+              },
+              {
+                "text": "bản",
+                "start": 3.34,
+                "end": 3.56
+              },
+              {
+                "text": "tin",
+                "start": 3.56,
+                "end": 3.78
+              },
+              {
+                "text": "công",
+                "start": 3.78,
+                "end": 4.12
+              },
+              {
+                "text": "cộng",
+                "start": 4.12,
+                "end": 4.48
+              },
+              {
+                "text": "với",
+                "start": 4.48,
+                "end": 4.94
+              },
+              {
+                "text": "hy",
+                "start": 4.94,
+                "end": 5.18
+              },
+              {
+                "text": "vọng",
+                "start": 5.18,
+                "end": 5.46
+              },
+              {
+                "text": "có",
+                "start": 5.46,
+                "end": 5.68
+              },
+              {
+                "text": "ai",
+                "start": 5.68,
+                "end": 5.86
+              },
+              {
+                "text": "đó",
+                "start": 5.86,
+                "end": 6.1
+              },
+              {
+                "text": "nhận",
+                "start": 6.1,
+                "end": 6.52
+              },
+              {
+                "text": "ra",
+                "start": 6.52,
+                "end": 6.74
+              },
+              {
+                "text": "nét",
+                "start": 6.74,
+                "end": 7.02
+              },
+              {
+                "text": "chữ",
+                "start": 7.02,
+                "end": 7.34
+              },
+              {
+                "text": "của",
+                "start": 7.34,
+                "end": 7.7
+              },
+              {
+                "text": "kẻ",
+                "start": 7.7,
+                "end": 7.92
+              },
+              {
+                "text": "thù",
+                "start": 7.92,
+                "end": 8.22
+              },
+              {
+                "text": "ác.",
+                "start": 8.22,
+                "end": 8.98
+              }
+            ],
+            "cer": 0.017
+          }
+        },
+        {
+          "from": 45.2,
+          "to": 54.47,
+          "text": "Thế nhưng, hành động này vô tình tạo nên một cơn sốt truyền thông chưa từng có, biến biệt danh Jack the Ripper thành nỗi ám ảnh toàn cầu.",
+          "voice": {
+            "file": "voice/jack-the-ripper/da9fb320ad8d.mp3",
+            "duration": 9.015,
+            "words": [
+              {
+                "text": "Thế",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "nhưng,",
+                "start": 0.2,
+                "end": 0.72
+              },
+              {
+                "text": "hành",
+                "start": 0.72,
+                "end": 1.06
+              },
+              {
+                "text": "động",
+                "start": 1.06,
+                "end": 1.22
+              },
+              {
+                "text": "này",
+                "start": 1.22,
+                "end": 1.46
+              },
+              {
+                "text": "vô",
+                "start": 1.46,
+                "end": 1.82
+              },
+              {
+                "text": "tình",
+                "start": 1.82,
+                "end": 2.04
+              },
+              {
+                "text": "tạo",
+                "start": 2.04,
+                "end": 2.38
+              },
+              {
+                "text": "nên",
+                "start": 2.38,
+                "end": 2.58
+              },
+              {
+                "text": "một",
+                "start": 2.58,
+                "end": 2.76
+              },
+              {
+                "text": "cơn",
+                "start": 2.76,
+                "end": 2.96
+              },
+              {
+                "text": "sốt",
+                "start": 2.96,
+                "end": 3.22
+              },
+              {
+                "text": "truyền",
+                "start": 3.22,
+                "end": 3.54
+              },
+              {
+                "text": "thông",
+                "start": 3.54,
+                "end": 3.8
+              },
+              {
+                "text": "chưa",
+                "start": 3.8,
+                "end": 4.14
+              },
+              {
+                "text": "từng",
+                "start": 4.14,
+                "end": 4.46
+              },
+              {
+                "text": "có",
+                "start": 4.46,
+                "end": 4.76
+              },
+              {
+                "text": "Biến",
+                "start": 5.18,
+                "end": 5.44
+              },
+              {
+                "text": "biệt",
+                "start": 5.44,
+                "end": 5.66
+              },
+              {
+                "text": "danh",
+                "start": 5.66,
+                "end": 5.96
+              },
+              {
+                "text": "Jack",
+                "start": 5.96,
+                "end": 6.2
+              },
+              {
+                "text": "the",
+                "start": 6.2,
+                "end": 6.6
+              },
+              {
+                "text": "Ripper",
+                "start": 6.6,
+                "end": 6.96
+              },
+              {
+                "text": "thành",
+                "start": 6.96,
+                "end": 7.54
+              },
+              {
+                "text": "nội",
+                "start": 7.54,
+                "end": 7.78
+              },
+              {
+                "text": "ám",
+                "start": 7.78,
+                "end": 8.06
+              },
+              {
+                "text": "ảnh",
+                "start": 8.06,
+                "end": 8.26
+              },
+              {
+                "text": "toàn",
+                "start": 8.26,
+                "end": 8.58
+              },
+              {
+                "text": "cầu",
+                "start": 8.58,
+                "end": 8.88
+              }
+            ],
+            "cer": 0.007
+          }
+        }
+      ]
+    },
+    {
+      "id": "dem-double-event",
+      "phase": "manh-moi",
+      "title": "Đêm kinh hoàng 'Double Event': Hai án mạng một đêm",
+      "durationInFrames": 2000,
+      "music": "cang-thang-tension",
+      "notes": "Đồng hồ tháp điểm 1 giờ sáng; Dutfield's Yard; xe ngựa làm gián đoạn; Mitre Square; tiếng còi cảnh sát vang lên trong sương đêm",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 13.58,
+          "text": "Đêm ngày 30 tháng 9 năm 1888 đi vào lịch sử tội phạm với tên gọi 'Sự kiện kép', khi hai vụ án mạng liên tiếp xảy ra chỉ trong vòng bốn mươi lăm phút.",
+          "voice": {
+            "file": "voice/jack-the-ripper/c3ffd4e5918d.mp3",
+            "duration": 12.533,
+            "words": [
+              {
+                "text": "Đêm",
+                "start": 0,
+                "end": 0.24
+              },
+              {
+                "text": "ngày",
+                "start": 0.24,
+                "end": 0.5
+              },
+              {
+                "text": "30",
+                "start": 0.5,
+                "end": 0.98
+              },
+              {
+                "text": "tháng",
+                "start": 0.98,
+                "end": 1.26
+              },
+              {
+                "text": "9",
+                "start": 1.26,
+                "end": 1.46
+              },
+              {
+                "text": "năm",
+                "start": 1.46,
+                "end": 2.14
+              },
+              {
+                "text": "1888",
+                "start": 2.14,
+                "end": 3.7
+              },
+              {
+                "text": "đi",
+                "start": 3.7,
+                "end": 4.42
+              },
+              {
+                "text": "vào",
+                "start": 4.42,
+                "end": 4.66
+              },
+              {
+                "text": "lịch",
+                "start": 4.66,
+                "end": 4.92
+              },
+              {
+                "text": "sử",
+                "start": 4.92,
+                "end": 5.18
+              },
+              {
+                "text": "tội",
+                "start": 5.18,
+                "end": 5.46
+              },
+              {
+                "text": "phạm",
+                "start": 5.46,
+                "end": 5.84
+              },
+              {
+                "text": "với",
+                "start": 5.84,
+                "end": 6.3
+              },
+              {
+                "text": "tên",
+                "start": 6.3,
+                "end": 6.56
+              },
+              {
+                "text": "gọi",
+                "start": 6.56,
+                "end": 6.82
+              },
+              {
+                "text": "sự",
+                "start": 6.82,
+                "end": 7.08
+              },
+              {
+                "text": "kiện",
+                "start": 7.08,
+                "end": 7.42
+              },
+              {
+                "text": "kép",
+                "start": 7.42,
+                "end": 7.7
+              },
+              {
+                "text": "khi",
+                "start": 7.7,
+                "end": 8.28
+              },
+              {
+                "text": "hai",
+                "start": 8.28,
+                "end": 8.48
+              },
+              {
+                "text": "vụ",
+                "start": 8.48,
+                "end": 8.72
+              },
+              {
+                "text": "án",
+                "start": 8.72,
+                "end": 8.96
+              },
+              {
+                "text": "mạng",
+                "start": 8.96,
+                "end": 9.26
+              },
+              {
+                "text": "liên",
+                "start": 9.26,
+                "end": 9.56
+              },
+              {
+                "text": "tiếp",
+                "start": 9.56,
+                "end": 9.8
+              },
+              {
+                "text": "xảy",
+                "start": 9.8,
+                "end": 10.18
+              },
+              {
+                "text": "ra",
+                "start": 10.18,
+                "end": 10.44
+              },
+              {
+                "text": "chỉ",
+                "start": 10.44,
+                "end": 10.96
+              },
+              {
+                "text": "trong",
+                "start": 10.96,
+                "end": 11.28
+              },
+              {
+                "text": "vòng",
+                "start": 11.28,
+                "end": 11.56
+              },
+              {
+                "text": "45",
+                "start": 11.56,
+                "end": 12.06
+              },
+              {
+                "text": "phút.",
+                "start": 12.06,
+                "end": 13.02
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 13.63,
+          "to": 22.86,
+          "text": "Vào lúc một giờ sáng, tại khoảng sân Dutfield's Yard, thi thể của bà Elizabeth Stride được một người đánh xe ngựa phát hiện.",
+          "voice": {
+            "file": "voice/jack-the-ripper/cc0fb376ae4b.mp3",
+            "duration": 8.977,
+            "words": [
+              {
+                "text": "Vào",
+                "start": 0,
+                "end": 0.28
+              },
+              {
+                "text": "lúc",
+                "start": 0.28,
+                "end": 0.48
+              },
+              {
+                "text": "một",
+                "start": 0.48,
+                "end": 0.66
+              },
+              {
+                "text": "giờ",
+                "start": 0.66,
+                "end": 0.94
+              },
+              {
+                "text": "sáng,",
+                "start": 0.94,
+                "end": 1.94
+              },
+              {
+                "text": "tại",
+                "start": 1.94,
+                "end": 2.06
+              },
+              {
+                "text": "khoảng",
+                "start": 2.06,
+                "end": 2.36
+              },
+              {
+                "text": "sân",
+                "start": 2.36,
+                "end": 2.62
+              },
+              {
+                "text": "dứt",
+                "start": 2.62,
+                "end": 2.88
+              },
+              {
+                "text": "Fields",
+                "start": 2.88,
+                "end": 3.26
+              },
+              {
+                "text": "Yard,",
+                "start": 3.26,
+                "end": 4.22
+              },
+              {
+                "text": "thi",
+                "start": 4.22,
+                "end": 4.34
+              },
+              {
+                "text": "thể",
+                "start": 4.34,
+                "end": 4.56
+              },
+              {
+                "text": "của",
+                "start": 4.56,
+                "end": 4.82
+              },
+              {
+                "text": "bà",
+                "start": 4.82,
+                "end": 5.08
+              },
+              {
+                "text": "Elizabeth",
+                "start": 5.08,
+                "end": 5.72
+              },
+              {
+                "text": "Stry",
+                "start": 5.72,
+                "end": 6.2
+              },
+              {
+                "text": "được",
+                "start": 6.2,
+                "end": 6.8
+              },
+              {
+                "text": "một",
+                "start": 6.8,
+                "end": 7.02
+              },
+              {
+                "text": "người",
+                "start": 7.02,
+                "end": 7.32
+              },
+              {
+                "text": "đánh",
+                "start": 7.32,
+                "end": 7.62
+              },
+              {
+                "text": "xe",
+                "start": 7.62,
+                "end": 7.9
+              },
+              {
+                "text": "ngựa",
+                "start": 7.9,
+                "end": 8.26
+              },
+              {
+                "text": "phát",
+                "start": 8.26,
+                "end": 8.52
+              },
+              {
+                "text": "hiện.",
+                "start": 8.52,
+                "end": 9.36
+              }
+            ],
+            "cer": 0.05
+          }
+        },
+        {
+          "from": 24.2,
+          "to": 32.47,
+          "text": "Dường như sự xuất hiện bất ngờ của cỗ xe ngựa đã khiến kẻ thủ ác giật mình tháo chạy trước khi kịp hoàn thành ý định.",
+          "voice": {
+            "file": "voice/jack-the-ripper/e18064938181.mp3",
+            "duration": 8.015,
+            "words": [
+              {
+                "text": "Dường",
+                "start": 0,
+                "end": 0.26
+              },
+              {
+                "text": "như",
+                "start": 0.26,
+                "end": 0.48
+              },
+              {
+                "text": "sự",
+                "start": 0.48,
+                "end": 0.78
+              },
+              {
+                "text": "xuất",
+                "start": 0.78,
+                "end": 1.06
+              },
+              {
+                "text": "hiện",
+                "start": 1.06,
+                "end": 1.26
+              },
+              {
+                "text": "bất",
+                "start": 1.26,
+                "end": 1.58
+              },
+              {
+                "text": "ngờ",
+                "start": 1.58,
+                "end": 1.88
+              },
+              {
+                "text": "của",
+                "start": 1.88,
+                "end": 2.1
+              },
+              {
+                "text": "cổ",
+                "start": 2.1,
+                "end": 2.3
+              },
+              {
+                "text": "xe",
+                "start": 2.3,
+                "end": 2.58
+              },
+              {
+                "text": "ngựa",
+                "start": 2.58,
+                "end": 3.02
+              },
+              {
+                "text": "đã",
+                "start": 3.02,
+                "end": 3.48
+              },
+              {
+                "text": "khiến",
+                "start": 3.48,
+                "end": 3.74
+              },
+              {
+                "text": "kẻ",
+                "start": 3.74,
+                "end": 3.94
+              },
+              {
+                "text": "thủ",
+                "start": 3.94,
+                "end": 4.18
+              },
+              {
+                "text": "ác",
+                "start": 4.18,
+                "end": 4.5
+              },
+              {
+                "text": "giật",
+                "start": 4.5,
+                "end": 4.74
+              },
+              {
+                "text": "mình",
+                "start": 4.74,
+                "end": 5.02
+              },
+              {
+                "text": "tháo",
+                "start": 5.02,
+                "end": 5.58
+              },
+              {
+                "text": "chạy",
+                "start": 5.58,
+                "end": 5.96
+              },
+              {
+                "text": "trước",
+                "start": 5.96,
+                "end": 6.2
+              },
+              {
+                "text": "khi",
+                "start": 6.2,
+                "end": 6.44
+              },
+              {
+                "text": "kịp",
+                "start": 6.44,
+                "end": 6.76
+              },
+              {
+                "text": "hoàn",
+                "start": 6.76,
+                "end": 7.06
+              },
+              {
+                "text": "thành",
+                "start": 7.06,
+                "end": 7.34
+              },
+              {
+                "text": "ý",
+                "start": 7.34,
+                "end": 7.62
+              },
+              {
+                "text": "định.",
+                "start": 7.62,
+                "end": 8.46
+              }
+            ],
+            "cer": 0.009
+          }
+        },
+        {
+          "from": 35.8,
+          "to": 45.06,
+          "text": "Nhưng chỉ bốn mươi lăm phút sau, tại quảng trường Mitre Square cách đó không xa, hắn tiếp tục ra tay với nạn nhân Catherine Eddowes.",
+          "voice": {
+            "file": "voice/jack-the-ripper/d89c329a6e9e.mp3",
+            "duration": 9.009,
+            "words": [
+              {
+                "text": "Nhưng",
+                "start": 0,
+                "end": 0.26
+              },
+              {
+                "text": "chỉ",
+                "start": 0.26,
+                "end": 0.5
+              },
+              {
+                "text": "45",
+                "start": 0.5,
+                "end": 1.08
+              },
+              {
+                "text": "phút",
+                "start": 1.08,
+                "end": 1.4
+              },
+              {
+                "text": "sau,",
+                "start": 1.4,
+                "end": 1.98
+              },
+              {
+                "text": "tại",
+                "start": 1.98,
+                "end": 2.34
+              },
+              {
+                "text": "quảng",
+                "start": 2.34,
+                "end": 2.58
+              },
+              {
+                "text": "trường",
+                "start": 2.58,
+                "end": 2.88
+              },
+              {
+                "text": "Maitre",
+                "start": 2.88,
+                "end": 3.34
+              },
+              {
+                "text": "Square,",
+                "start": 3.34,
+                "end": 4.14
+              },
+              {
+                "text": "cách",
+                "start": 4.14,
+                "end": 4.36
+              },
+              {
+                "text": "đó",
+                "start": 4.36,
+                "end": 4.6
+              },
+              {
+                "text": "không",
+                "start": 4.6,
+                "end": 4.92
+              },
+              {
+                "text": "xa,",
+                "start": 4.92,
+                "end": 5.7
+              },
+              {
+                "text": "hắn",
+                "start": 5.7,
+                "end": 5.96
+              },
+              {
+                "text": "tiếp",
+                "start": 5.96,
+                "end": 6.22
+              },
+              {
+                "text": "tục",
+                "start": 6.22,
+                "end": 6.42
+              },
+              {
+                "text": "ra",
+                "start": 6.42,
+                "end": 6.64
+              },
+              {
+                "text": "tay",
+                "start": 6.64,
+                "end": 6.88
+              },
+              {
+                "text": "với",
+                "start": 6.88,
+                "end": 7.12
+              },
+              {
+                "text": "nạn",
+                "start": 7.12,
+                "end": 7.34
+              },
+              {
+                "text": "nhân",
+                "start": 7.34,
+                "end": 7.6
+              },
+              {
+                "text": "Catherine",
+                "start": 7.6,
+                "end": 8.26
+              },
+              {
+                "text": "Eddowes.",
+                "start": 8.26,
+                "end": 8.98
+              }
+            ],
+            "cer": 0.008
+          },
+          "khoanhKhac": {
+            "ten": "Hiện trường Mitre Square đêm Double Event",
+            "truoc": "Quảng trường Mitre Square chìm trong mưa đêm âm u",
+            "sau": "Đèn lồng cảnh sát chiếu rọi góc tối phát hiện mảnh tạp dề then chốt"
+          }
+        },
+        {
+          "from": 47.8,
+          "to": 56.78,
+          "text": "Tiếng còi đồng của cảnh sát vang lên dồn dập xé toạc màn sương mù, báo động một cuộc rượt đuổi nghẹt thở khắp các ngõ ngách London.",
+          "voice": {
+            "file": "voice/jack-the-ripper/1e75fc350289.mp3",
+            "duration": 8.725,
+            "words": [
+              {
+                "text": "Tiếng",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "còi",
+                "start": 0.18,
+                "end": 0.46
+              },
+              {
+                "text": "đồng",
+                "start": 0.46,
+                "end": 0.64
+              },
+              {
+                "text": "của",
+                "start": 0.64,
+                "end": 0.9
+              },
+              {
+                "text": "cảnh",
+                "start": 0.9,
+                "end": 1.14
+              },
+              {
+                "text": "sát",
+                "start": 1.14,
+                "end": 1.4
+              },
+              {
+                "text": "vang",
+                "start": 1.4,
+                "end": 1.68
+              },
+              {
+                "text": "lên,",
+                "start": 1.68,
+                "end": 2.3
+              },
+              {
+                "text": "dồn",
+                "start": 2.3,
+                "end": 2.5
+              },
+              {
+                "text": "dập",
+                "start": 2.5,
+                "end": 2.76
+              },
+              {
+                "text": "xé",
+                "start": 2.76,
+                "end": 3.08
+              },
+              {
+                "text": "toạt",
+                "start": 3.08,
+                "end": 3.42
+              },
+              {
+                "text": "màng",
+                "start": 3.42,
+                "end": 3.74
+              },
+              {
+                "text": "sương",
+                "start": 3.74,
+                "end": 4.06
+              },
+              {
+                "text": "mù",
+                "start": 4.06,
+                "end": 4.32
+              },
+              {
+                "text": "Báo",
+                "start": 4.72,
+                "end": 5.14
+              },
+              {
+                "text": "động",
+                "start": 5.14,
+                "end": 5.32
+              },
+              {
+                "text": "một",
+                "start": 5.32,
+                "end": 5.52
+              },
+              {
+                "text": "cuộc",
+                "start": 5.52,
+                "end": 5.74
+              },
+              {
+                "text": "rượt",
+                "start": 5.74,
+                "end": 6.06
+              },
+              {
+                "text": "đuổi",
+                "start": 6.06,
+                "end": 6.32
+              },
+              {
+                "text": "nghẹt",
+                "start": 6.32,
+                "end": 6.64
+              },
+              {
+                "text": "thở",
+                "start": 6.64,
+                "end": 6.94
+              },
+              {
+                "text": "khắp",
+                "start": 6.94,
+                "end": 7.26
+              },
+              {
+                "text": "các",
+                "start": 7.26,
+                "end": 7.44
+              },
+              {
+                "text": "ngõ",
+                "start": 7.44,
+                "end": 7.74
+              },
+              {
+                "text": "ngách",
+                "start": 7.74,
+                "end": 8.02
+              },
+              {
+                "text": "London",
+                "start": 8.02,
+                "end": 8.34
+              }
+            ],
+            "cer": 0.016
+          }
+        }
+      ]
+    },
+    {
+      "id": "from-hell",
+      "phase": "manh-moi",
+      "title": "Bức thư 'From Hell' và bờ tường phố Goulston",
+      "durationInFrames": 1900,
+      "music": "cang-thang-tension",
+      "notes": "Hộp gỗ gửi George Lusk; lá thư From Hell; rọi đèn bão lên tường gạch phố Goulston có chữ phấn; Cảnh sát trưởng Warren xóa chữ",
+      "khoanhKhac": {
+        "ten": "Rọi đèn lên dòng chữ phố Goulston",
+        "truoc": "Bờ tường gạch phố Goulston chìm hoàn toàn trong bóng tối u ám",
+        "sau": "Đèn bão rọi trúng dòng chữ phấn trắng nguệch ngoạc trước khi bị lau sạch trong đêm"
+      },
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 11.61,
+          "text": "Giữa tháng 10 năm 1888, ông George Lusk, chủ tịch Ủy ban Cảnh giác Whitechapel, nhận được một bưu kiện nhỏ bằng gỗ gửi đến tận nhà.",
+          "voice": {
+            "file": "voice/jack-the-ripper/ef599a3cee46.mp3",
+            "duration": 10.564,
+            "words": [
+              {
+                "text": "Giữa",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "tháng",
+                "start": 0.22,
+                "end": 0.44
+              },
+              {
+                "text": "10",
+                "start": 0.44,
+                "end": 0.68
+              },
+              {
+                "text": "năm",
+                "start": 0.68,
+                "end": 0.94
+              },
+              {
+                "text": "1888,",
+                "start": 0.94,
+                "end": 2.94
+              },
+              {
+                "text": "ông",
+                "start": 2.94,
+                "end": 3.26
+              },
+              {
+                "text": "George",
+                "start": 3.26,
+                "end": 3.6
+              },
+              {
+                "text": "Lusk,",
+                "start": 3.6,
+                "end": 4.46
+              },
+              {
+                "text": "chủ",
+                "start": 4.46,
+                "end": 4.62
+              },
+              {
+                "text": "tịch",
+                "start": 4.62,
+                "end": 4.8
+              },
+              {
+                "text": "ủy",
+                "start": 4.8,
+                "end": 5.04
+              },
+              {
+                "text": "ban",
+                "start": 5.04,
+                "end": 5.24
+              },
+              {
+                "text": "cảnh",
+                "start": 5.24,
+                "end": 5.56
+              },
+              {
+                "text": "giác",
+                "start": 5.56,
+                "end": 5.82
+              },
+              {
+                "text": "White",
+                "start": 5.82,
+                "end": 6.16
+              },
+              {
+                "text": "Cabell,",
+                "start": 6.16,
+                "end": 7.16
+              },
+              {
+                "text": "nhận",
+                "start": 7.16,
+                "end": 7.36
+              },
+              {
+                "text": "được",
+                "start": 7.36,
+                "end": 7.56
+              },
+              {
+                "text": "một",
+                "start": 7.56,
+                "end": 7.84
+              },
+              {
+                "text": "bưu",
+                "start": 7.84,
+                "end": 8.1
+              },
+              {
+                "text": "kiện",
+                "start": 8.1,
+                "end": 8.32
+              },
+              {
+                "text": "nhỏ",
+                "start": 8.32,
+                "end": 8.64
+              },
+              {
+                "text": "bằng",
+                "start": 8.64,
+                "end": 9.02
+              },
+              {
+                "text": "gỗ",
+                "start": 9.02,
+                "end": 9.32
+              },
+              {
+                "text": "gửi",
+                "start": 9.32,
+                "end": 9.64
+              },
+              {
+                "text": "đến",
+                "start": 9.64,
+                "end": 9.84
+              },
+              {
+                "text": "tầng",
+                "start": 9.84,
+                "end": 10.16
+              },
+              {
+                "text": "nhà.",
+                "start": 10.16,
+                "end": 10.8
+              }
+            ],
+            "cer": 0.038
+          }
+        },
+        {
+          "from": 11.9,
+          "to": 20.35,
+          "text": "Bên trong chiếc hộp là một mảnh nội tạng người ngâm trong rượu, kèm theo một bức thư ngắn với tiêu đề rùng rợn: 'Đến từ địa ngục'.",
+          "voice": {
+            "file": "voice/jack-the-ripper/84ff5257d736.mp3",
+            "duration": 8.198,
+            "words": [
+              {
+                "text": "Bên",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "trong",
+                "start": 0.18,
+                "end": 0.34
+              },
+              {
+                "text": "chiếc",
+                "start": 0.34,
+                "end": 0.62
+              },
+              {
+                "text": "hộp",
+                "start": 0.62,
+                "end": 0.9
+              },
+              {
+                "text": "là",
+                "start": 0.9,
+                "end": 1.3
+              },
+              {
+                "text": "một",
+                "start": 1.3,
+                "end": 1.5
+              },
+              {
+                "text": "mảnh",
+                "start": 1.5,
+                "end": 1.74
+              },
+              {
+                "text": "nội",
+                "start": 1.74,
+                "end": 2
+              },
+              {
+                "text": "tạng",
+                "start": 2,
+                "end": 2.3
+              },
+              {
+                "text": "người",
+                "start": 2.3,
+                "end": 2.56
+              },
+              {
+                "text": "ngâm",
+                "start": 2.56,
+                "end": 2.84
+              },
+              {
+                "text": "trong",
+                "start": 2.84,
+                "end": 3.06
+              },
+              {
+                "text": "rượu,",
+                "start": 3.06,
+                "end": 3.66
+              },
+              {
+                "text": "kèm",
+                "start": 3.66,
+                "end": 4.14
+              },
+              {
+                "text": "theo",
+                "start": 4.14,
+                "end": 4.4
+              },
+              {
+                "text": "một",
+                "start": 4.4,
+                "end": 4.62
+              },
+              {
+                "text": "bức",
+                "start": 4.62,
+                "end": 4.84
+              },
+              {
+                "text": "thư",
+                "start": 4.84,
+                "end": 5.06
+              },
+              {
+                "text": "ngắn",
+                "start": 5.06,
+                "end": 5.36
+              },
+              {
+                "text": "với",
+                "start": 5.36,
+                "end": 5.7
+              },
+              {
+                "text": "tiêu",
+                "start": 5.7,
+                "end": 5.94
+              },
+              {
+                "text": "đề",
+                "start": 5.94,
+                "end": 6.18
+              },
+              {
+                "text": "rùng",
+                "start": 6.18,
+                "end": 6.44
+              },
+              {
+                "text": "rợn,",
+                "start": 6.44,
+                "end": 7.12
+              },
+              {
+                "text": "đến",
+                "start": 7.12,
+                "end": 7.42
+              },
+              {
+                "text": "từ",
+                "start": 7.42,
+                "end": 7.74
+              },
+              {
+                "text": "địa",
+                "start": 7.74,
+                "end": 7.94
+              },
+              {
+                "text": "ngục.",
+                "start": 7.94,
+                "end": 8.68
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 23.5,
+          "to": 31.29,
+          "text": "Cùng thời điểm đó, trên bờ tường gạch tại phố Goulston, cảnh sát phát hiện một dòng chữ viết bằng phấn trắng đầy bí ẩn.",
+          "voice": {
+            "file": "voice/jack-the-ripper/89d1dacf2315.mp3",
+            "duration": 7.538,
+            "words": [
+              {
+                "text": "Cùng",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "thời",
+                "start": 0.16,
+                "end": 0.34
+              },
+              {
+                "text": "điểm",
+                "start": 0.34,
+                "end": 0.56
+              },
+              {
+                "text": "đó,",
+                "start": 0.56,
+                "end": 1.06
+              },
+              {
+                "text": "trên",
+                "start": 1.06,
+                "end": 1.3
+              },
+              {
+                "text": "bờ",
+                "start": 1.3,
+                "end": 1.52
+              },
+              {
+                "text": "tường",
+                "start": 1.52,
+                "end": 1.76
+              },
+              {
+                "text": "đạch",
+                "start": 1.76,
+                "end": 2.04
+              },
+              {
+                "text": "tại",
+                "start": 2.04,
+                "end": 2.24
+              },
+              {
+                "text": "phố",
+                "start": 2.24,
+                "end": 2.6
+              },
+              {
+                "text": "Galston,",
+                "start": 2.6,
+                "end": 3.48
+              },
+              {
+                "text": "cảnh",
+                "start": 3.68,
+                "end": 3.92
+              },
+              {
+                "text": "sát",
+                "start": 3.92,
+                "end": 4.14
+              },
+              {
+                "text": "phát",
+                "start": 4.14,
+                "end": 4.4
+              },
+              {
+                "text": "hiện",
+                "start": 4.4,
+                "end": 4.62
+              },
+              {
+                "text": "một",
+                "start": 4.62,
+                "end": 4.88
+              },
+              {
+                "text": "dòng",
+                "start": 4.88,
+                "end": 5.16
+              },
+              {
+                "text": "chữ",
+                "start": 5.16,
+                "end": 5.46
+              },
+              {
+                "text": "viết",
+                "start": 5.46,
+                "end": 5.72
+              },
+              {
+                "text": "bằng",
+                "start": 5.72,
+                "end": 5.98
+              },
+              {
+                "text": "phấn",
+                "start": 5.98,
+                "end": 6.24
+              },
+              {
+                "text": "trắng",
+                "start": 6.24,
+                "end": 6.54
+              },
+              {
+                "text": "đầy",
+                "start": 6.54,
+                "end": 6.88
+              },
+              {
+                "text": "bí",
+                "start": 6.88,
+                "end": 7.1
+              },
+              {
+                "text": "ẩn.",
+                "start": 7.1,
+                "end": 7.5
+              }
+            ],
+            "cer": 0.026
+          },
+          "khoanhKhac": {
+            "ten": "Rọi đèn lên dòng chữ phấn phố Goulston",
+            "truoc": "Bờ tường gạch phố Goulston chìm hoàn toàn trong bóng tối u ám",
+            "sau": "Ánh đèn quét qua làm bừng sáng dòng chữ phấn bí ẩn trên tường"
+          }
+        },
+        {
+          "from": 34.2,
+          "to": 45.46,
+          "text": "Tuy nhiên, lo ngại dòng chữ này sẽ châm ngòi cho một làn sóng bạo loạn sắc tộc, Cảnh sát trưởng Charles Warren đã đích thân ra lệnh xóa sạch nó ngay trong đêm.",
+          "voice": {
+            "file": "voice/jack-the-ripper/fe73abf0a394.mp3",
+            "duration": 11.01,
+            "words": [
+              {
+                "text": "Tuy",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "nhiên,",
+                "start": 0.16,
+                "end": 0.7
+              },
+              {
+                "text": "lo",
+                "start": 0.7,
+                "end": 1.04
+              },
+              {
+                "text": "ngại",
+                "start": 1.04,
+                "end": 1.34
+              },
+              {
+                "text": "dòng",
+                "start": 1.34,
+                "end": 1.6
+              },
+              {
+                "text": "chữ",
+                "start": 1.6,
+                "end": 1.84
+              },
+              {
+                "text": "này",
+                "start": 1.84,
+                "end": 2.08
+              },
+              {
+                "text": "sẽ",
+                "start": 2.08,
+                "end": 2.56
+              },
+              {
+                "text": "chăm",
+                "start": 2.56,
+                "end": 2.84
+              },
+              {
+                "text": "ngồi",
+                "start": 2.84,
+                "end": 3.12
+              },
+              {
+                "text": "cho",
+                "start": 3.12,
+                "end": 3.34
+              },
+              {
+                "text": "một",
+                "start": 3.34,
+                "end": 3.54
+              },
+              {
+                "text": "làn",
+                "start": 3.54,
+                "end": 3.8
+              },
+              {
+                "text": "sóng",
+                "start": 3.8,
+                "end": 4.06
+              },
+              {
+                "text": "bạo",
+                "start": 4.06,
+                "end": 4.36
+              },
+              {
+                "text": "loạn",
+                "start": 4.36,
+                "end": 4.64
+              },
+              {
+                "text": "sắc",
+                "start": 4.64,
+                "end": 4.92
+              },
+              {
+                "text": "tộc.",
+                "start": 4.92,
+                "end": 5.48
+              },
+              {
+                "text": "Cảnh",
+                "start": 5.48,
+                "end": 5.9
+              },
+              {
+                "text": "sát",
+                "start": 5.9,
+                "end": 6.14
+              },
+              {
+                "text": "trưởng",
+                "start": 6.14,
+                "end": 6.46
+              },
+              {
+                "text": "Charles",
+                "start": 6.46,
+                "end": 6.94
+              },
+              {
+                "text": "Warren",
+                "start": 6.94,
+                "end": 7.54
+              },
+              {
+                "text": "đã",
+                "start": 7.54,
+                "end": 8.12
+              },
+              {
+                "text": "đích",
+                "start": 8.12,
+                "end": 8.32
+              },
+              {
+                "text": "thân",
+                "start": 8.32,
+                "end": 8.56
+              },
+              {
+                "text": "ra",
+                "start": 8.56,
+                "end": 8.8
+              },
+              {
+                "text": "lệnh",
+                "start": 8.8,
+                "end": 9.12
+              },
+              {
+                "text": "xóa",
+                "start": 9.12,
+                "end": 9.44
+              },
+              {
+                "text": "sạch",
+                "start": 9.44,
+                "end": 9.68
+              },
+              {
+                "text": "nó",
+                "start": 9.68,
+                "end": 9.96
+              },
+              {
+                "text": "ngay",
+                "start": 9.96,
+                "end": 10.4
+              },
+              {
+                "text": "trong",
+                "start": 10.4,
+                "end": 10.62
+              },
+              {
+                "text": "đêm.",
+                "start": 10.62,
+                "end": 11.02
+              }
+            ],
+            "cer": 0.013
+          }
+        },
+        {
+          "from": 47.2,
+          "to": 56.27,
+          "text": "Quyết định vội vã này sau đó đã trở thành một trong những sai lầm gây tranh cãi lớn nhất, làm mất đi manh mối thực địa vô giá của vụ án.",
+          "voice": {
+            "file": "voice/jack-the-ripper/4e5293c7c3ec.mp3",
+            "duration": 8.821,
+            "words": [
+              {
+                "text": "Quyết",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "định",
+                "start": 0.18,
+                "end": 0.4
+              },
+              {
+                "text": "vội",
+                "start": 0.4,
+                "end": 0.68
+              },
+              {
+                "text": "vã",
+                "start": 0.68,
+                "end": 0.9
+              },
+              {
+                "text": "này",
+                "start": 0.9,
+                "end": 1.18
+              },
+              {
+                "text": "sau",
+                "start": 1.18,
+                "end": 1.52
+              },
+              {
+                "text": "đó",
+                "start": 1.52,
+                "end": 1.74
+              },
+              {
+                "text": "đã",
+                "start": 1.74,
+                "end": 2.04
+              },
+              {
+                "text": "trở",
+                "start": 2.04,
+                "end": 2.24
+              },
+              {
+                "text": "thành",
+                "start": 2.24,
+                "end": 2.48
+              },
+              {
+                "text": "một",
+                "start": 2.48,
+                "end": 2.7
+              },
+              {
+                "text": "trong",
+                "start": 2.7,
+                "end": 2.9
+              },
+              {
+                "text": "những",
+                "start": 2.9,
+                "end": 3.14
+              },
+              {
+                "text": "sai",
+                "start": 3.14,
+                "end": 3.4
+              },
+              {
+                "text": "lầm",
+                "start": 3.4,
+                "end": 3.7
+              },
+              {
+                "text": "gây",
+                "start": 3.7,
+                "end": 4.08
+              },
+              {
+                "text": "tranh",
+                "start": 4.08,
+                "end": 4.42
+              },
+              {
+                "text": "cãi",
+                "start": 4.42,
+                "end": 4.66
+              },
+              {
+                "text": "lớn",
+                "start": 4.66,
+                "end": 4.98
+              },
+              {
+                "text": "nhất,",
+                "start": 4.98,
+                "end": 5.64
+              },
+              {
+                "text": "làm",
+                "start": 5.64,
+                "end": 6
+              },
+              {
+                "text": "mất",
+                "start": 6,
+                "end": 6.22
+              },
+              {
+                "text": "đi",
+                "start": 6.22,
+                "end": 6.38
+              },
+              {
+                "text": "manh",
+                "start": 6.38,
+                "end": 6.66
+              },
+              {
+                "text": "mối",
+                "start": 6.66,
+                "end": 6.86
+              },
+              {
+                "text": "thực",
+                "start": 6.86,
+                "end": 7.1
+              },
+              {
+                "text": "địa",
+                "start": 7.1,
+                "end": 7.4
+              },
+              {
+                "text": "vô",
+                "start": 7.4,
+                "end": 7.68
+              },
+              {
+                "text": "giá",
+                "start": 7.68,
+                "end": 7.94
+              },
+              {
+                "text": "của",
+                "start": 7.94,
+                "end": 8.18
+              },
+              {
+                "text": "vụ",
+                "start": 8.18,
+                "end": 8.4
+              },
+              {
+                "text": "án.",
+                "start": 8.4,
+                "end": 9.3
+              }
+            ],
+            "cer": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "mary-jane-kelly",
+      "phase": "nut-that",
+      "title": "Căn phòng số 13 Miller's Court và sự im bặt bí ẩn",
+      "durationInFrames": 1850,
+      "music": "cang-thang-suspense",
+      "notes": "Miller's Court ngày mưa lạnh 9/11; căn phòng số 13 đóng kín; chân dung cô gái trẻ Mary Jane Kelly; bóng đen tan biến vào màn sương sông Thames",
+      "khoanhKhac": {
+        "ten": "Bóng đen tan biến vào màn sương",
+        "truoc": "Bóng đen áo choàng đứng lặng dưới chân đèn khí ga ven sông Thames",
+        "sau": "Kẻ thủ ác bước đi và tan biến vĩnh viễn vào màn sương mù xám trắng thời Victoria"
+      },
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 10.84,
+          "text": "Mọi việc lên đến đỉnh điểm đau thương vào sáng ngày 9 tháng 11 năm 1888 tại phòng trọ số mười ba, khu Miller's Court.",
+          "voice": {
+            "file": "voice/jack-the-ripper/3d05583f3f1a.mp3",
+            "duration": 9.793,
+            "words": [
+              {
+                "text": "Mọi",
+                "start": 0,
+                "end": 0.26
+              },
+              {
+                "text": "việc",
+                "start": 0.26,
+                "end": 0.52
+              },
+              {
+                "text": "lên",
+                "start": 0.52,
+                "end": 0.74
+              },
+              {
+                "text": "đến",
+                "start": 0.74,
+                "end": 1
+              },
+              {
+                "text": "đỉnh",
+                "start": 1,
+                "end": 1.26
+              },
+              {
+                "text": "điểm",
+                "start": 1.26,
+                "end": 1.5
+              },
+              {
+                "text": "đau",
+                "start": 1.5,
+                "end": 1.74
+              },
+              {
+                "text": "thương",
+                "start": 1.74,
+                "end": 2.06
+              },
+              {
+                "text": "vào",
+                "start": 2.06,
+                "end": 2.44
+              },
+              {
+                "text": "sáng",
+                "start": 2.44,
+                "end": 2.78
+              },
+              {
+                "text": "ngày",
+                "start": 2.78,
+                "end": 3.02
+              },
+              {
+                "text": "9",
+                "start": 3.02,
+                "end": 3.32
+              },
+              {
+                "text": "tháng",
+                "start": 3.32,
+                "end": 3.6
+              },
+              {
+                "text": "11",
+                "start": 3.6,
+                "end": 4
+              },
+              {
+                "text": "năm",
+                "start": 4,
+                "end": 4.64
+              },
+              {
+                "text": "1888",
+                "start": 4.64,
+                "end": 6.32
+              },
+              {
+                "text": "tại",
+                "start": 6.32,
+                "end": 6.88
+              },
+              {
+                "text": "phòng",
+                "start": 6.88,
+                "end": 7.12
+              },
+              {
+                "text": "trọ",
+                "start": 7.12,
+                "end": 7.4
+              },
+              {
+                "text": "số",
+                "start": 7.4,
+                "end": 7.7
+              },
+              {
+                "text": "13,",
+                "start": 7.7,
+                "end": 8.68
+              },
+              {
+                "text": "khu",
+                "start": 8.68,
+                "end": 8.9
+              },
+              {
+                "text": "Miller's",
+                "start": 8.9,
+                "end": 9.5
+              },
+              {
+                "text": "Court.",
+                "start": 9.5,
+                "end": 10.28
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 11.5,
+          "to": 19.1,
+          "text": "Khi người thu tiền phòng gõ cửa, một cảnh tượng kinh hoàng bên trong đã làm rúng động toàn bộ những người chứng kiến.",
+          "voice": {
+            "file": "voice/jack-the-ripper/258c67267b90.mp3",
+            "duration": 7.353,
+            "words": [
+              {
+                "text": "Khi",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "người",
+                "start": 0.2,
+                "end": 0.42
+              },
+              {
+                "text": "thu",
+                "start": 0.42,
+                "end": 0.62
+              },
+              {
+                "text": "tiền",
+                "start": 0.62,
+                "end": 0.92
+              },
+              {
+                "text": "phòng",
+                "start": 0.92,
+                "end": 1.2
+              },
+              {
+                "text": "gõ",
+                "start": 1.2,
+                "end": 1.42
+              },
+              {
+                "text": "cửa,",
+                "start": 1.42,
+                "end": 2.12
+              },
+              {
+                "text": "một",
+                "start": 2.12,
+                "end": 2.46
+              },
+              {
+                "text": "cảnh",
+                "start": 2.46,
+                "end": 2.7
+              },
+              {
+                "text": "tượng",
+                "start": 2.7,
+                "end": 2.9
+              },
+              {
+                "text": "kinh",
+                "start": 2.9,
+                "end": 3.18
+              },
+              {
+                "text": "hoàng",
+                "start": 3.18,
+                "end": 3.48
+              },
+              {
+                "text": "bên",
+                "start": 3.48,
+                "end": 3.74
+              },
+              {
+                "text": "trong",
+                "start": 3.74,
+                "end": 4.04
+              },
+              {
+                "text": "đã",
+                "start": 4.04,
+                "end": 4.56
+              },
+              {
+                "text": "làm",
+                "start": 4.56,
+                "end": 4.82
+              },
+              {
+                "text": "rúng",
+                "start": 4.82,
+                "end": 5.04
+              },
+              {
+                "text": "động",
+                "start": 5.04,
+                "end": 5.26
+              },
+              {
+                "text": "toàn",
+                "start": 5.26,
+                "end": 5.66
+              },
+              {
+                "text": "bộ",
+                "start": 5.66,
+                "end": 5.96
+              },
+              {
+                "text": "những",
+                "start": 5.96,
+                "end": 6.2
+              },
+              {
+                "text": "người",
+                "start": 6.2,
+                "end": 6.5
+              },
+              {
+                "text": "chứng",
+                "start": 6.5,
+                "end": 6.84
+              },
+              {
+                "text": "kiến.",
+                "start": 6.84,
+                "end": 7.34
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 23,
+          "to": 32.25,
+          "text": "Nạn nhân là cô Mary Jane Kelly, mới hai mươi lăm tuổi, người phụ nữ trẻ nhất và cũng là nạn nhân duy nhất bị sát hại trong phòng kín.",
+          "voice": {
+            "file": "voice/jack-the-ripper/b3ad9d5438e5.mp3",
+            "duration": 9,
+            "words": [
+              {
+                "text": "Nạn",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "nhân",
+                "start": 0.22,
+                "end": 0.42
+              },
+              {
+                "text": "là",
+                "start": 0.42,
+                "end": 0.66
+              },
+              {
+                "text": "cô",
+                "start": 0.66,
+                "end": 0.88
+              },
+              {
+                "text": "Mary",
+                "start": 0.88,
+                "end": 1.22
+              },
+              {
+                "text": "Jane",
+                "start": 1.22,
+                "end": 1.58
+              },
+              {
+                "text": "Kelly,",
+                "start": 1.58,
+                "end": 2.4
+              },
+              {
+                "text": "mới",
+                "start": 2.4,
+                "end": 2.74
+              },
+              {
+                "text": "25",
+                "start": 2.74,
+                "end": 3.24
+              },
+              {
+                "text": "tuổi,",
+                "start": 3.24,
+                "end": 4.02
+              },
+              {
+                "text": "người",
+                "start": 4.02,
+                "end": 4.18
+              },
+              {
+                "text": "phụ",
+                "start": 4.18,
+                "end": 4.42
+              },
+              {
+                "text": "nữ",
+                "start": 4.42,
+                "end": 4.64
+              },
+              {
+                "text": "trẻ",
+                "start": 4.64,
+                "end": 4.9
+              },
+              {
+                "text": "nhất,",
+                "start": 4.9,
+                "end": 5.32
+              },
+              {
+                "text": "và",
+                "start": 5.32,
+                "end": 5.76
+              },
+              {
+                "text": "cũng",
+                "start": 5.76,
+                "end": 5.92
+              },
+              {
+                "text": "là",
+                "start": 5.92,
+                "end": 6.12
+              },
+              {
+                "text": "nạn",
+                "start": 6.12,
+                "end": 6.38
+              },
+              {
+                "text": "nhân",
+                "start": 6.38,
+                "end": 6.66
+              },
+              {
+                "text": "duy",
+                "start": 6.66,
+                "end": 6.9
+              },
+              {
+                "text": "nhất",
+                "start": 6.9,
+                "end": 7.18
+              },
+              {
+                "text": "bị",
+                "start": 7.18,
+                "end": 7.46
+              },
+              {
+                "text": "sát",
+                "start": 7.46,
+                "end": 7.76
+              },
+              {
+                "text": "hại",
+                "start": 7.76,
+                "end": 8.04
+              },
+              {
+                "text": "trong",
+                "start": 8.04,
+                "end": 8.3
+              },
+              {
+                "text": "phòng",
+                "start": 8.3,
+                "end": 8.54
+              },
+              {
+                "text": "kính.",
+                "start": 8.54,
+                "end": 9.36
+              }
+            ],
+            "cer": 0.008
+          }
+        },
+        {
+          "from": 35,
+          "to": 43.14,
+          "text": "Đây được xác định là vụ án tàn khốc nhất, thể hiện sự điên cuồng tột độ của kẻ sát nhân sau nhiều tuần lễ lẩn trốn.",
+          "voice": {
+            "file": "voice/jack-the-ripper/da46f58627ea.mp3",
+            "duration": 7.886,
+            "words": [
+              {
+                "text": "Đây",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "được",
+                "start": 0.2,
+                "end": 0.4
+              },
+              {
+                "text": "xác",
+                "start": 0.4,
+                "end": 0.7
+              },
+              {
+                "text": "định",
+                "start": 0.7,
+                "end": 0.98
+              },
+              {
+                "text": "là",
+                "start": 0.98,
+                "end": 1.42
+              },
+              {
+                "text": "vụ",
+                "start": 1.42,
+                "end": 1.66
+              },
+              {
+                "text": "án",
+                "start": 1.66,
+                "end": 1.94
+              },
+              {
+                "text": "tàn",
+                "start": 1.94,
+                "end": 2.18
+              },
+              {
+                "text": "khốc",
+                "start": 2.18,
+                "end": 2.44
+              },
+              {
+                "text": "nhất,",
+                "start": 2.44,
+                "end": 3.02
+              },
+              {
+                "text": "thể",
+                "start": 3.02,
+                "end": 3.3
+              },
+              {
+                "text": "hiện",
+                "start": 3.3,
+                "end": 3.52
+              },
+              {
+                "text": "sự",
+                "start": 3.52,
+                "end": 3.74
+              },
+              {
+                "text": "điên",
+                "start": 3.74,
+                "end": 4.04
+              },
+              {
+                "text": "cuồn",
+                "start": 4.04,
+                "end": 4.32
+              },
+              {
+                "text": "tột",
+                "start": 4.32,
+                "end": 4.56
+              },
+              {
+                "text": "độ",
+                "start": 4.56,
+                "end": 4.78
+              },
+              {
+                "text": "của",
+                "start": 4.78,
+                "end": 5.06
+              },
+              {
+                "text": "kẻ",
+                "start": 5.06,
+                "end": 5.26
+              },
+              {
+                "text": "sát",
+                "start": 5.26,
+                "end": 5.52
+              },
+              {
+                "text": "nhân",
+                "start": 5.52,
+                "end": 5.72
+              },
+              {
+                "text": "sau",
+                "start": 5.72,
+                "end": 6.28
+              },
+              {
+                "text": "nhiều",
+                "start": 6.28,
+                "end": 6.54
+              },
+              {
+                "text": "tuần",
+                "start": 6.54,
+                "end": 6.84
+              },
+              {
+                "text": "lễ",
+                "start": 6.84,
+                "end": 7.1
+              },
+              {
+                "text": "lẫn",
+                "start": 7.1,
+                "end": 7.38
+              },
+              {
+                "text": "trốn.",
+                "start": 7.38,
+                "end": 7.88
+              }
+            ],
+            "cer": 0.018
+          }
+        },
+        {
+          "from": 46.5,
+          "to": 55.79,
+          "text": "Thế nhưng, sau vụ án Mary Jane Kelly, bóng ma Whitechapel bỗng nhiên biến mất hoàn toàn, không bao giờ xuất hiện thêm một lần nào nữa.",
+          "voice": {
+            "file": "voice/jack-the-ripper/e91ce76d7071.mp3",
+            "duration": 9.038,
+            "words": [
+              {
+                "text": "Thế",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "nhưng,",
+                "start": 0.18,
+                "end": 0.8
+              },
+              {
+                "text": "sau",
+                "start": 0.8,
+                "end": 0.98
+              },
+              {
+                "text": "vụ",
+                "start": 0.98,
+                "end": 1.2
+              },
+              {
+                "text": "án",
+                "start": 1.2,
+                "end": 1.44
+              },
+              {
+                "text": "Mary",
+                "start": 1.44,
+                "end": 1.76
+              },
+              {
+                "text": "Jane",
+                "start": 1.76,
+                "end": 2.08
+              },
+              {
+                "text": "Kelly,",
+                "start": 2.08,
+                "end": 3.04
+              },
+              {
+                "text": "bóng",
+                "start": 3.04,
+                "end": 3.2
+              },
+              {
+                "text": "ma",
+                "start": 3.2,
+                "end": 3.4
+              },
+              {
+                "text": "White",
+                "start": 3.4,
+                "end": 3.84
+              },
+              {
+                "text": "Capel",
+                "start": 3.84,
+                "end": 4.34
+              },
+              {
+                "text": "bỗng",
+                "start": 4.34,
+                "end": 4.7
+              },
+              {
+                "text": "nhiên",
+                "start": 4.7,
+                "end": 4.94
+              },
+              {
+                "text": "biến",
+                "start": 4.94,
+                "end": 5.28
+              },
+              {
+                "text": "mất",
+                "start": 5.28,
+                "end": 5.48
+              },
+              {
+                "text": "hoàn",
+                "start": 5.48,
+                "end": 5.82
+              },
+              {
+                "text": "toàn,",
+                "start": 5.82,
+                "end": 6.48
+              },
+              {
+                "text": "không",
+                "start": 6.48,
+                "end": 6.76
+              },
+              {
+                "text": "bao",
+                "start": 6.76,
+                "end": 6.94
+              },
+              {
+                "text": "giờ",
+                "start": 6.94,
+                "end": 7.14
+              },
+              {
+                "text": "xuất",
+                "start": 7.14,
+                "end": 7.4
+              },
+              {
+                "text": "hiện",
+                "start": 7.4,
+                "end": 7.62
+              },
+              {
+                "text": "thêm",
+                "start": 7.62,
+                "end": 7.92
+              },
+              {
+                "text": "một",
+                "start": 7.92,
+                "end": 8.12
+              },
+              {
+                "text": "lần",
+                "start": 8.12,
+                "end": 8.34
+              },
+              {
+                "text": "nào",
+                "start": 8.34,
+                "end": 8.56
+              },
+              {
+                "text": "nữa.",
+                "start": 8.56,
+                "end": 9
+              }
+            ],
+            "cer": 0.015
+          },
+          "khoanhKhac": {
+            "ten": "Bóng đen tan biến vào sương mù sông Thames",
+            "truoc": "Bóng đen áo choàng đứng lặng dưới chân đèn khí ga ven sông Thames",
+            "sau": "Hình bóng tan biến vào làn sương xám đặc quánh, London trở lại tĩnh mịch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scotland-yard-be-tac",
+      "phase": "nut-that",
+      "title": "Cuộc đại điều tra của Scotland Yard và ngõ cụt lịch sử",
+      "durationInFrames": 1900,
+      "music": "cang-thang-suspense",
+      "notes": "Thanh tra Abberline trước bảng điều tra chằng chịt dây nối; cảnh sát tuần tra đêm, chó săn bloodhound; kính lúp soi tài liệu thiếu vân tay",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 9.95,
+          "text": "Scotland Yard đã huy động toàn bộ lực lượng tinh nhuệ nhất dưới sự chỉ huy của chánh thanh tra giàu kinh nghiệm Frederick Abberline.",
+          "voice": {
+            "file": "voice/jack-the-ripper/6be5e5e4111b.mp3",
+            "duration": 8.896,
+            "words": [
+              {
+                "text": "Scotland",
+                "start": 0,
+                "end": 0.52
+              },
+              {
+                "text": "Yard",
+                "start": 0.52,
+                "end": 0.94
+              },
+              {
+                "text": "đã",
+                "start": 0.94,
+                "end": 1.44
+              },
+              {
+                "text": "huy",
+                "start": 1.44,
+                "end": 1.68
+              },
+              {
+                "text": "động",
+                "start": 1.68,
+                "end": 1.9
+              },
+              {
+                "text": "toàn",
+                "start": 1.9,
+                "end": 2.32
+              },
+              {
+                "text": "bộ",
+                "start": 2.32,
+                "end": 2.58
+              },
+              {
+                "text": "lực",
+                "start": 2.58,
+                "end": 2.8
+              },
+              {
+                "text": "lượng",
+                "start": 2.8,
+                "end": 3.06
+              },
+              {
+                "text": "tinh",
+                "start": 3.06,
+                "end": 3.38
+              },
+              {
+                "text": "nhuệ",
+                "start": 3.38,
+                "end": 3.64
+              },
+              {
+                "text": "nhất",
+                "start": 3.64,
+                "end": 3.9
+              },
+              {
+                "text": "dưới",
+                "start": 4.18,
+                "end": 4.44
+              },
+              {
+                "text": "sự",
+                "start": 4.44,
+                "end": 4.64
+              },
+              {
+                "text": "chỉ",
+                "start": 4.64,
+                "end": 4.86
+              },
+              {
+                "text": "huy",
+                "start": 4.86,
+                "end": 5.2
+              },
+              {
+                "text": "của",
+                "start": 5.2,
+                "end": 5.44
+              },
+              {
+                "text": "Tránh",
+                "start": 5.44,
+                "end": 5.7
+              },
+              {
+                "text": "Thanh,",
+                "start": 5.7,
+                "end": 6.28
+              },
+              {
+                "text": "trai",
+                "start": 6.28,
+                "end": 6.5
+              },
+              {
+                "text": "giàu",
+                "start": 6.5,
+                "end": 6.7
+              },
+              {
+                "text": "kinh",
+                "start": 6.7,
+                "end": 7
+              },
+              {
+                "text": "nghiệm",
+                "start": 7,
+                "end": 7.32
+              },
+              {
+                "text": "Frederick",
+                "start": 7.32,
+                "end": 7.86
+              },
+              {
+                "text": "Abberlin.",
+                "start": 7.86,
+                "end": 9.26
+              }
+            ],
+            "cer": 0.015
+          }
+        },
+        {
+          "from": 12.2,
+          "to": 19.99,
+          "text": "Cảnh sát mặc thường phục tuần tra suốt ngày đêm, hơn hai nghìn người được thẩm vấn, hàng trăm nghi phạm bị điều tra gắt gao.",
+          "voice": {
+            "file": "voice/jack-the-ripper/14228ee96070.mp3",
+            "duration": 7.535,
+            "words": [
+              {
+                "text": "Cảnh",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "sát",
+                "start": 0.22,
+                "end": 0.48
+              },
+              {
+                "text": "mặt",
+                "start": 0.48,
+                "end": 0.74
+              },
+              {
+                "text": "thường",
+                "start": 0.74,
+                "end": 0.96
+              },
+              {
+                "text": "phục",
+                "start": 0.96,
+                "end": 1.2
+              },
+              {
+                "text": "tuần",
+                "start": 1.2,
+                "end": 1.46
+              },
+              {
+                "text": "tra",
+                "start": 1.46,
+                "end": 1.66
+              },
+              {
+                "text": "suốt",
+                "start": 1.66,
+                "end": 2
+              },
+              {
+                "text": "ngày",
+                "start": 2,
+                "end": 2.16
+              },
+              {
+                "text": "đêm",
+                "start": 2.16,
+                "end": 2.46
+              },
+              {
+                "text": "Hơn",
+                "start": 2.8,
+                "end": 3.2
+              },
+              {
+                "text": "2",
+                "start": 3.2,
+                "end": 3.4
+              },
+              {
+                "text": ".000",
+                "start": 3.4,
+                "end": 3.6
+              },
+              {
+                "text": "người",
+                "start": 3.6,
+                "end": 3.9
+              },
+              {
+                "text": "được",
+                "start": 3.9,
+                "end": 4.16
+              },
+              {
+                "text": "thẩm",
+                "start": 4.16,
+                "end": 4.42
+              },
+              {
+                "text": "vấn",
+                "start": 4.42,
+                "end": 4.7
+              },
+              {
+                "text": "Hàng",
+                "start": 5.14,
+                "end": 5.38
+              },
+              {
+                "text": "trăm",
+                "start": 5.38,
+                "end": 5.66
+              },
+              {
+                "text": "nghi",
+                "start": 5.66,
+                "end": 5.84
+              },
+              {
+                "text": "phạm",
+                "start": 5.84,
+                "end": 6.18
+              },
+              {
+                "text": "bị",
+                "start": 6.18,
+                "end": 6.44
+              },
+              {
+                "text": "điều",
+                "start": 6.44,
+                "end": 6.62
+              },
+              {
+                "text": "tra",
+                "start": 6.62,
+                "end": 6.88
+              },
+              {
+                "text": "gắt",
+                "start": 6.88,
+                "end": 7.14
+              },
+              {
+                "text": "gao",
+                "start": 7.14,
+                "end": 7.44
+              }
+            ],
+            "cer": 0.008
+          }
+        },
+        {
+          "from": 23.8,
+          "to": 31,
+          "text": "Họ thậm chí đã thử nghiệm đưa cả chó săn chuyên nghiệp vào thành phố để đánh hơi theo dấu vết của kẻ thủ ác.",
+          "voice": {
+            "file": "voice/jack-the-ripper/269e5d9e42ed.mp3",
+            "duration": 6.949,
+            "words": [
+              {
+                "text": "Họ",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "thậm",
+                "start": 0.18,
+                "end": 0.42
+              },
+              {
+                "text": "chí",
+                "start": 0.42,
+                "end": 0.76
+              },
+              {
+                "text": "đã",
+                "start": 0.76,
+                "end": 1.2
+              },
+              {
+                "text": "thử",
+                "start": 1.2,
+                "end": 1.44
+              },
+              {
+                "text": "nghiệm",
+                "start": 1.44,
+                "end": 1.8
+              },
+              {
+                "text": "đưa",
+                "start": 1.8,
+                "end": 2.1
+              },
+              {
+                "text": "cả",
+                "start": 2.1,
+                "end": 2.3
+              },
+              {
+                "text": "chó",
+                "start": 2.3,
+                "end": 2.56
+              },
+              {
+                "text": "săn",
+                "start": 2.56,
+                "end": 2.84
+              },
+              {
+                "text": "chuyên",
+                "start": 2.84,
+                "end": 3.18
+              },
+              {
+                "text": "nghiệp",
+                "start": 3.18,
+                "end": 3.4
+              },
+              {
+                "text": "vào",
+                "start": 3.4,
+                "end": 3.58
+              },
+              {
+                "text": "thành",
+                "start": 3.58,
+                "end": 3.8
+              },
+              {
+                "text": "phố",
+                "start": 3.8,
+                "end": 4.18
+              },
+              {
+                "text": "để",
+                "start": 4.18,
+                "end": 4.68
+              },
+              {
+                "text": "đánh",
+                "start": 4.68,
+                "end": 4.92
+              },
+              {
+                "text": "hơi",
+                "start": 4.92,
+                "end": 5.18
+              },
+              {
+                "text": "theo",
+                "start": 5.18,
+                "end": 5.42
+              },
+              {
+                "text": "dấu",
+                "start": 5.42,
+                "end": 5.68
+              },
+              {
+                "text": "vết",
+                "start": 5.68,
+                "end": 5.92
+              },
+              {
+                "text": "của",
+                "start": 5.92,
+                "end": 6.16
+              },
+              {
+                "text": "kẻ",
+                "start": 6.16,
+                "end": 6.38
+              },
+              {
+                "text": "thù",
+                "start": 6.38,
+                "end": 6.62
+              },
+              {
+                "text": "ác.",
+                "start": 6.62,
+                "end": 7.3
+              }
+            ],
+            "cer": 0.009
+          }
+        },
+        {
+          "from": 35,
+          "to": 46.36,
+          "text": "Thế nhưng, ở thế kỷ 19, khoa học hình sự vẫn còn ở giai đoạn sơ khai: chưa có kỹ thuật lưu dấu vân tay, và xét nghiệm ADN vẫn là điều không tưởng.",
+          "voice": {
+            "file": "voice/jack-the-ripper/32567bc8f408.mp3",
+            "duration": 11.11,
+            "words": [
+              {
+                "text": "Thế",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "nhưng,",
+                "start": 0.18,
+                "end": 0.88
+              },
+              {
+                "text": "ở",
+                "start": 0.88,
+                "end": 0.96
+              },
+              {
+                "text": "thế",
+                "start": 0.96,
+                "end": 1.12
+              },
+              {
+                "text": "kỷ",
+                "start": 1.12,
+                "end": 1.34
+              },
+              {
+                "text": "19,",
+                "start": 1.34,
+                "end": 2.28
+              },
+              {
+                "text": "khoa",
+                "start": 2.28,
+                "end": 2.46
+              },
+              {
+                "text": "học",
+                "start": 2.46,
+                "end": 2.6
+              },
+              {
+                "text": "hình",
+                "start": 2.6,
+                "end": 2.8
+              },
+              {
+                "text": "sự",
+                "start": 2.8,
+                "end": 3.04
+              },
+              {
+                "text": "vẫn",
+                "start": 3.04,
+                "end": 3.4
+              },
+              {
+                "text": "còn",
+                "start": 3.4,
+                "end": 3.68
+              },
+              {
+                "text": "ở",
+                "start": 3.68,
+                "end": 3.88
+              },
+              {
+                "text": "giai",
+                "start": 3.88,
+                "end": 4.12
+              },
+              {
+                "text": "đoạn",
+                "start": 4.12,
+                "end": 4.36
+              },
+              {
+                "text": "sơ",
+                "start": 4.36,
+                "end": 4.66
+              },
+              {
+                "text": "khai,",
+                "start": 4.66,
+                "end": 5.24
+              },
+              {
+                "text": "chưa",
+                "start": 5.24,
+                "end": 5.58
+              },
+              {
+                "text": "có",
+                "start": 5.58,
+                "end": 5.8
+              },
+              {
+                "text": "kỹ",
+                "start": 5.8,
+                "end": 6.02
+              },
+              {
+                "text": "thuật",
+                "start": 6.02,
+                "end": 6.26
+              },
+              {
+                "text": "lưu",
+                "start": 6.26,
+                "end": 6.56
+              },
+              {
+                "text": "dấu",
+                "start": 6.56,
+                "end": 6.78
+              },
+              {
+                "text": "vân",
+                "start": 6.78,
+                "end": 7.08
+              },
+              {
+                "text": "tay",
+                "start": 7.08,
+                "end": 7.34
+              },
+              {
+                "text": "và",
+                "start": 7.34,
+                "end": 7.88
+              },
+              {
+                "text": "xét",
+                "start": 7.88,
+                "end": 8.22
+              },
+              {
+                "text": "nghiệm",
+                "start": 8.22,
+                "end": 8.5
+              },
+              {
+                "text": "ADN",
+                "start": 8.5,
+                "end": 9.16
+              },
+              {
+                "text": "vẫn",
+                "start": 9.16,
+                "end": 9.78
+              },
+              {
+                "text": "là",
+                "start": 9.78,
+                "end": 10.02
+              },
+              {
+                "text": "điều",
+                "start": 10.02,
+                "end": 10.24
+              },
+              {
+                "text": "không",
+                "start": 10.24,
+                "end": 10.54
+              },
+              {
+                "text": "tưởng.",
+                "start": 10.54,
+                "end": 11.38
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 47.2,
+          "to": 56.41,
+          "text": "Mọi nỗ lực của cảnh sát London cuối cùng đều rơi vào ngõ cụt trước màn sương mù dày đặc và những con hẻm chằng chịt của khu East End.",
+          "voice": {
+            "file": "voice/jack-the-ripper/0bb6735a62f2.mp3",
+            "duration": 8.957,
+            "words": [
+              {
+                "text": "Mọi",
+                "start": 0,
+                "end": 0.26
+              },
+              {
+                "text": "nỗ",
+                "start": 0.26,
+                "end": 0.48
+              },
+              {
+                "text": "lực",
+                "start": 0.48,
+                "end": 0.68
+              },
+              {
+                "text": "của",
+                "start": 0.68,
+                "end": 0.86
+              },
+              {
+                "text": "cảnh",
+                "start": 0.86,
+                "end": 1.08
+              },
+              {
+                "text": "sát",
+                "start": 1.08,
+                "end": 1.3
+              },
+              {
+                "text": "London",
+                "start": 1.3,
+                "end": 1.62
+              },
+              {
+                "text": "cuối",
+                "start": 1.62,
+                "end": 2.38
+              },
+              {
+                "text": "cùng",
+                "start": 2.38,
+                "end": 2.62
+              },
+              {
+                "text": "đều",
+                "start": 2.62,
+                "end": 3.18
+              },
+              {
+                "text": "rơi",
+                "start": 3.18,
+                "end": 3.44
+              },
+              {
+                "text": "vào",
+                "start": 3.44,
+                "end": 3.64
+              },
+              {
+                "text": "ngõ",
+                "start": 3.64,
+                "end": 3.88
+              },
+              {
+                "text": "cục",
+                "start": 3.88,
+                "end": 4.18
+              },
+              {
+                "text": "trước",
+                "start": 4.18,
+                "end": 4.38
+              },
+              {
+                "text": "mạng",
+                "start": 4.38,
+                "end": 4.66
+              },
+              {
+                "text": "xương",
+                "start": 4.66,
+                "end": 4.94
+              },
+              {
+                "text": "mù",
+                "start": 4.94,
+                "end": 5.22
+              },
+              {
+                "text": "dày",
+                "start": 5.22,
+                "end": 5.52
+              },
+              {
+                "text": "đặc",
+                "start": 5.52,
+                "end": 5.76
+              },
+              {
+                "text": "và",
+                "start": 5.76,
+                "end": 6.3
+              },
+              {
+                "text": "những",
+                "start": 6.3,
+                "end": 6.5
+              },
+              {
+                "text": "con",
+                "start": 6.5,
+                "end": 6.74
+              },
+              {
+                "text": "hẻm",
+                "start": 6.74,
+                "end": 7.06
+              },
+              {
+                "text": "chặn",
+                "start": 7.06,
+                "end": 7.36
+              },
+              {
+                "text": "chịch",
+                "start": 7.36,
+                "end": 7.7
+              },
+              {
+                "text": "của",
+                "start": 7.7,
+                "end": 7.9
+              },
+              {
+                "text": "khu",
+                "start": 7.9,
+                "end": 8.18
+              },
+              {
+                "text": "S",
+                "start": 8.18,
+                "end": 8.46
+              },
+              {
+                "text": ".N.",
+                "start": 8.46,
+                "end": 8.92
+              }
+            ],
+            "cer": 0.091
+          }
+        }
+      ]
+    },
+    {
+      "id": "cac-nghi-pham-va-su-that",
+      "phase": "su-that",
+      "title": "Hồ sơ các nghi phạm lớn và bài học nhân văn",
+      "durationInFrames": 2250,
+      "music": "bi-trang-sad-orchestral-theme",
+      "notes": "Hồ sơ 3 nghi phạm lớn: Aaron Kosminski, Montague Druitt, Bác sĩ William Gull; phòng thí nghiệm ADN thế kỷ 21; nén hoa tưởng niệm 5 người phụ nữ",
+      "khoanhKhac": {
+        "ten": "Tưởng niệm 5 người phụ nữ",
+        "truoc": "Bảng hồ sơ đen trắng lạnh lùng về chuỗi án mạng thế kỷ 19",
+        "sau": "Ánh sáng ấm áp bừng lên cùng năm cành hoa cúc trắng tinh khôi tưởng nhớ năm nạn nhân"
+      },
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 9.09,
+          "text": "Trong suốt hơn một thế kỷ qua, hàng trăm cuốn sách đã đưa ra vô số giả thuyết về danh tính thực sự của Jack the Ripper.",
+          "voice": {
+            "file": "voice/jack-the-ripper/644668997ece.mp3",
+            "duration": 8.039,
+            "words": [
+              {
+                "text": "Trong",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "suốt",
+                "start": 0.18,
+                "end": 0.46
+              },
+              {
+                "text": "hơn",
+                "start": 0.46,
+                "end": 0.72
+              },
+              {
+                "text": "một",
+                "start": 0.72,
+                "end": 1.02
+              },
+              {
+                "text": "thế",
+                "start": 1.02,
+                "end": 1.2
+              },
+              {
+                "text": "kỷ",
+                "start": 1.2,
+                "end": 1.44
+              },
+              {
+                "text": "qua,",
+                "start": 1.44,
+                "end": 2.36
+              },
+              {
+                "text": "hàng",
+                "start": 2.36,
+                "end": 2.64
+              },
+              {
+                "text": "trăm",
+                "start": 2.64,
+                "end": 2.98
+              },
+              {
+                "text": "cuốn",
+                "start": 2.98,
+                "end": 3.26
+              },
+              {
+                "text": "sách",
+                "start": 3.26,
+                "end": 3.48
+              },
+              {
+                "text": "đã",
+                "start": 3.48,
+                "end": 3.68
+              },
+              {
+                "text": "đưa",
+                "start": 3.68,
+                "end": 3.9
+              },
+              {
+                "text": "ra",
+                "start": 3.9,
+                "end": 4.1
+              },
+              {
+                "text": "vô",
+                "start": 4.1,
+                "end": 4.38
+              },
+              {
+                "text": "số",
+                "start": 4.38,
+                "end": 4.64
+              },
+              {
+                "text": "giả",
+                "start": 4.64,
+                "end": 4.92
+              },
+              {
+                "text": "thuyết",
+                "start": 4.92,
+                "end": 5.2
+              },
+              {
+                "text": "về",
+                "start": 5.2,
+                "end": 5.44
+              },
+              {
+                "text": "danh",
+                "start": 5.44,
+                "end": 5.76
+              },
+              {
+                "text": "tính",
+                "start": 5.76,
+                "end": 5.98
+              },
+              {
+                "text": "thực",
+                "start": 5.98,
+                "end": 6.2
+              },
+              {
+                "text": "sự",
+                "start": 6.2,
+                "end": 6.56
+              },
+              {
+                "text": "của",
+                "start": 6.56,
+                "end": 6.92
+              },
+              {
+                "text": "Jack",
+                "start": 6.92,
+                "end": 7.26
+              },
+              {
+                "text": "the",
+                "start": 7.26,
+                "end": 7.52
+              },
+              {
+                "text": "Ripper.",
+                "start": 7.52,
+                "end": 8.42
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 12.2,
+          "to": 21.59,
+          "text": "Nghi phạm được nhắc đến nhiều nhất trong hồ sơ cảnh sát là Aaron Kosminski, một thợ cắt tóc sống tại chính khu Whitechapel.",
+          "voice": {
+            "file": "voice/jack-the-ripper/757c2556b3c0.mp3",
+            "duration": 9.143,
+            "words": [
+              {
+                "text": "Nghi",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "phạm",
+                "start": 0.2,
+                "end": 0.5
+              },
+              {
+                "text": "được",
+                "start": 0.5,
+                "end": 0.7
+              },
+              {
+                "text": "nhắc",
+                "start": 0.7,
+                "end": 1
+              },
+              {
+                "text": "đến",
+                "start": 1,
+                "end": 1.22
+              },
+              {
+                "text": "nhiều",
+                "start": 1.22,
+                "end": 1.5
+              },
+              {
+                "text": "nhất",
+                "start": 1.5,
+                "end": 1.78
+              },
+              {
+                "text": "trong",
+                "start": 1.78,
+                "end": 2.02
+              },
+              {
+                "text": "hồ",
+                "start": 2.02,
+                "end": 2.26
+              },
+              {
+                "text": "sơ",
+                "start": 2.26,
+                "end": 2.54
+              },
+              {
+                "text": "cảnh",
+                "start": 2.54,
+                "end": 2.84
+              },
+              {
+                "text": "sát",
+                "start": 2.84,
+                "end": 3.16
+              },
+              {
+                "text": "là",
+                "start": 3.16,
+                "end": 3.64
+              },
+              {
+                "text": "Aaron",
+                "start": 3.64,
+                "end": 4.08
+              },
+              {
+                "text": "Kosminski,",
+                "start": 4.08,
+                "end": 5.42
+              },
+              {
+                "text": "một",
+                "start": 5.42,
+                "end": 5.74
+              },
+              {
+                "text": "thợ",
+                "start": 5.74,
+                "end": 6.02
+              },
+              {
+                "text": "cắt",
+                "start": 6.02,
+                "end": 6.3
+              },
+              {
+                "text": "tóc",
+                "start": 6.3,
+                "end": 6.56
+              },
+              {
+                "text": "sống",
+                "start": 6.56,
+                "end": 6.94
+              },
+              {
+                "text": "tại",
+                "start": 6.94,
+                "end": 7.2
+              },
+              {
+                "text": "chính",
+                "start": 7.2,
+                "end": 7.44
+              },
+              {
+                "text": "khu",
+                "start": 7.44,
+                "end": 7.92
+              },
+              {
+                "text": "Wittecapel.",
+                "start": 7.92,
+                "end": 9.4
+              }
+            ],
+            "cer": 0.025
+          }
+        },
+        {
+          "from": 23.5,
+          "to": 31.73,
+          "text": "Bên cạnh đó là luật sư Montague John Druitt, người đã tự vẫn trên sông Thames không lâu sau vụ án Mary Jane Kelly.",
+          "voice": {
+            "file": "voice/jack-the-ripper/52d5a1b523e9.mp3",
+            "duration": 7.984,
+            "words": [
+              {
+                "text": "Bên",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "cạnh",
+                "start": 0.2,
+                "end": 0.38
+              },
+              {
+                "text": "đó",
+                "start": 0.38,
+                "end": 0.66
+              },
+              {
+                "text": "là",
+                "start": 0.66,
+                "end": 0.94
+              },
+              {
+                "text": "luật",
+                "start": 0.94,
+                "end": 1.16
+              },
+              {
+                "text": "sư",
+                "start": 1.16,
+                "end": 1.44
+              },
+              {
+                "text": "Montague",
+                "start": 1.44,
+                "end": 2.08
+              },
+              {
+                "text": "John",
+                "start": 2.08,
+                "end": 2.5
+              },
+              {
+                "text": "Root,",
+                "start": 2.5,
+                "end": 3.24
+              },
+              {
+                "text": "người",
+                "start": 3.24,
+                "end": 3.58
+              },
+              {
+                "text": "đã",
+                "start": 3.58,
+                "end": 3.78
+              },
+              {
+                "text": "tự",
+                "start": 3.78,
+                "end": 4.04
+              },
+              {
+                "text": "vẫn",
+                "start": 4.04,
+                "end": 4.28
+              },
+              {
+                "text": "trên",
+                "start": 4.28,
+                "end": 4.54
+              },
+              {
+                "text": "sông",
+                "start": 4.54,
+                "end": 4.84
+              },
+              {
+                "text": "Thames",
+                "start": 4.84,
+                "end": 5.28
+              },
+              {
+                "text": "không",
+                "start": 5.28,
+                "end": 5.62
+              },
+              {
+                "text": "lâu",
+                "start": 5.62,
+                "end": 5.88
+              },
+              {
+                "text": "sau",
+                "start": 5.88,
+                "end": 6.16
+              },
+              {
+                "text": "vụ",
+                "start": 6.16,
+                "end": 6.42
+              },
+              {
+                "text": "án",
+                "start": 6.42,
+                "end": 6.72
+              },
+              {
+                "text": "Mary",
+                "start": 6.72,
+                "end": 7.04
+              },
+              {
+                "text": "Jane",
+                "start": 7.04,
+                "end": 7.38
+              },
+              {
+                "text": "Kelly.",
+                "start": 7.38,
+                "end": 8.24
+              }
+            ],
+            "cer": 0.036
+          }
+        },
+        {
+          "from": 34.5,
+          "to": 44.29,
+          "text": "Thậm chí có những giả thuyết chấn động nhắm vào bác sĩ hoàng gia William Gull, cho rằng các vụ án nhằm che giấu một bí mật quý tộc.",
+          "voice": {
+            "file": "voice/jack-the-ripper/dddc3e8965f4.mp3",
+            "duration": 9.543,
+            "words": [
+              {
+                "text": "Thậm",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "chí",
+                "start": 0.2,
+                "end": 0.52
+              },
+              {
+                "text": "có",
+                "start": 0.52,
+                "end": 0.96
+              },
+              {
+                "text": "những",
+                "start": 0.96,
+                "end": 1.18
+              },
+              {
+                "text": "giả",
+                "start": 1.18,
+                "end": 1.42
+              },
+              {
+                "text": "thuyết",
+                "start": 1.42,
+                "end": 1.68
+              },
+              {
+                "text": "chấn",
+                "start": 1.68,
+                "end": 1.92
+              },
+              {
+                "text": "động",
+                "start": 1.92,
+                "end": 2.2
+              },
+              {
+                "text": "nhắm",
+                "start": 2.2,
+                "end": 2.82
+              },
+              {
+                "text": "vào",
+                "start": 2.82,
+                "end": 3.04
+              },
+              {
+                "text": "bác",
+                "start": 3.04,
+                "end": 3.26
+              },
+              {
+                "text": "sĩ",
+                "start": 3.26,
+                "end": 3.48
+              },
+              {
+                "text": "hoàng",
+                "start": 3.48,
+                "end": 3.8
+              },
+              {
+                "text": "gia",
+                "start": 3.8,
+                "end": 4.1
+              },
+              {
+                "text": "William",
+                "start": 4.1,
+                "end": 4.6
+              },
+              {
+                "text": "Gould",
+                "start": 4.6,
+                "end": 5.22
+              },
+              {
+                "text": "cho",
+                "start": 5.22,
+                "end": 5.86
+              },
+              {
+                "text": "rằng",
+                "start": 5.86,
+                "end": 6.12
+              },
+              {
+                "text": "các",
+                "start": 6.12,
+                "end": 6.42
+              },
+              {
+                "text": "vụ",
+                "start": 6.42,
+                "end": 6.7
+              },
+              {
+                "text": "án",
+                "start": 6.7,
+                "end": 7
+              },
+              {
+                "text": "nhằm",
+                "start": 7,
+                "end": 7.62
+              },
+              {
+                "text": "che",
+                "start": 7.62,
+                "end": 7.82
+              },
+              {
+                "text": "giấu",
+                "start": 7.82,
+                "end": 8.14
+              },
+              {
+                "text": "một",
+                "start": 8.14,
+                "end": 8.42
+              },
+              {
+                "text": "bí",
+                "start": 8.42,
+                "end": 8.64
+              },
+              {
+                "text": "mật",
+                "start": 8.64,
+                "end": 8.92
+              },
+              {
+                "text": "quý",
+                "start": 8.92,
+                "end": 9.22
+              },
+              {
+                "text": "tộc.",
+                "start": 9.22,
+                "end": 10.02
+              }
+            ],
+            "cer": 0.016
+          }
+        },
+        {
+          "from": 46.8,
+          "to": 58.04,
+          "text": "Những năm gần đây, một số nghiên cứu ADN trên các di vật cũ đã được công bố, nhưng giới khoa học quốc tế vẫn chưa từng đạt được sự đồng thuận tuyệt đối.",
+          "voice": {
+            "file": "voice/jack-the-ripper/6722c3bcb557.mp3",
+            "duration": 10.993,
+            "words": [
+              {
+                "text": "Những",
+                "start": 0,
+                "end": 0.26
+              },
+              {
+                "text": "năm",
+                "start": 0.26,
+                "end": 0.48
+              },
+              {
+                "text": "gần",
+                "start": 0.48,
+                "end": 0.8
+              },
+              {
+                "text": "đây,",
+                "start": 0.8,
+                "end": 1.32
+              },
+              {
+                "text": "một",
+                "start": 1.32,
+                "end": 1.74
+              },
+              {
+                "text": "số",
+                "start": 1.74,
+                "end": 1.94
+              },
+              {
+                "text": "nghiên",
+                "start": 1.94,
+                "end": 2.2
+              },
+              {
+                "text": "cứu",
+                "start": 2.2,
+                "end": 2.52
+              },
+              {
+                "text": "ADN",
+                "start": 2.52,
+                "end": 3.16
+              },
+              {
+                "text": "trên",
+                "start": 3.16,
+                "end": 3.66
+              },
+              {
+                "text": "các",
+                "start": 3.66,
+                "end": 3.92
+              },
+              {
+                "text": "di",
+                "start": 3.92,
+                "end": 4.12
+              },
+              {
+                "text": "vật",
+                "start": 4.12,
+                "end": 4.34
+              },
+              {
+                "text": "cũ",
+                "start": 4.34,
+                "end": 4.66
+              },
+              {
+                "text": "đã",
+                "start": 4.66,
+                "end": 5.06
+              },
+              {
+                "text": "được",
+                "start": 5.06,
+                "end": 5.26
+              },
+              {
+                "text": "công",
+                "start": 5.26,
+                "end": 5.46
+              },
+              {
+                "text": "bố,",
+                "start": 5.46,
+                "end": 6.22
+              },
+              {
+                "text": "nhưng",
+                "start": 6.22,
+                "end": 6.62
+              },
+              {
+                "text": "giới",
+                "start": 6.62,
+                "end": 6.94
+              },
+              {
+                "text": "khoa",
+                "start": 6.94,
+                "end": 7.2
+              },
+              {
+                "text": "học",
+                "start": 7.2,
+                "end": 7.34
+              },
+              {
+                "text": "quốc",
+                "start": 7.34,
+                "end": 7.58
+              },
+              {
+                "text": "tế",
+                "start": 7.58,
+                "end": 7.86
+              },
+              {
+                "text": "vẫn",
+                "start": 7.86,
+                "end": 8.44
+              },
+              {
+                "text": "chưa",
+                "start": 8.44,
+                "end": 8.72
+              },
+              {
+                "text": "từng",
+                "start": 8.72,
+                "end": 9.02
+              },
+              {
+                "text": "đạt",
+                "start": 9.02,
+                "end": 9.24
+              },
+              {
+                "text": "được",
+                "start": 9.24,
+                "end": 9.46
+              },
+              {
+                "text": "sự",
+                "start": 9.46,
+                "end": 9.68
+              },
+              {
+                "text": "đồng",
+                "start": 9.68,
+                "end": 9.9
+              },
+              {
+                "text": "thuận",
+                "start": 9.9,
+                "end": 10.18
+              },
+              {
+                "text": "tuyệt",
+                "start": 10.18,
+                "end": 10.52
+              },
+              {
+                "text": "đối.",
+                "start": 10.52,
+                "end": 11.38
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 60,
+          "to": 68.08,
+          "text": "Gần một trăm bốn mươi năm trôi qua, Jack the Ripper vẫn là chiếc bóng ẩn danh lớn nhất trong lịch sử điều tra tội phạm nhân loại.",
+          "voice": {
+            "file": "voice/jack-the-ripper/2014e28e5989.mp3",
+            "duration": 7.829,
+            "words": [
+              {
+                "text": "Gần",
+                "start": 0,
+                "end": 0.28
+              },
+              {
+                "text": "140",
+                "start": 0.28,
+                "end": 0.88
+              },
+              {
+                "text": "năm",
+                "start": 0.88,
+                "end": 1.22
+              },
+              {
+                "text": "trôi",
+                "start": 1.22,
+                "end": 1.5
+              },
+              {
+                "text": "qua,",
+                "start": 1.5,
+                "end": 2.32
+              },
+              {
+                "text": "Jack",
+                "start": 2.32,
+                "end": 2.5
+              },
+              {
+                "text": "the",
+                "start": 2.5,
+                "end": 2.72
+              },
+              {
+                "text": "Ripper",
+                "start": 2.72,
+                "end": 3.06
+              },
+              {
+                "text": "vẫn",
+                "start": 3.06,
+                "end": 3.66
+              },
+              {
+                "text": "là",
+                "start": 3.66,
+                "end": 3.86
+              },
+              {
+                "text": "chiếc",
+                "start": 3.86,
+                "end": 4.12
+              },
+              {
+                "text": "bóng",
+                "start": 4.12,
+                "end": 4.34
+              },
+              {
+                "text": "ẩn",
+                "start": 4.34,
+                "end": 4.64
+              },
+              {
+                "text": "danh",
+                "start": 4.64,
+                "end": 4.92
+              },
+              {
+                "text": "lớn",
+                "start": 4.92,
+                "end": 5.18
+              },
+              {
+                "text": "nhất",
+                "start": 5.18,
+                "end": 5.36
+              },
+              {
+                "text": "trong",
+                "start": 5.36,
+                "end": 5.62
+              },
+              {
+                "text": "lịch",
+                "start": 5.62,
+                "end": 5.82
+              },
+              {
+                "text": "sử",
+                "start": 5.82,
+                "end": 6.04
+              },
+              {
+                "text": "điều",
+                "start": 6.04,
+                "end": 6.26
+              },
+              {
+                "text": "tra",
+                "start": 6.26,
+                "end": 6.52
+              },
+              {
+                "text": "tội",
+                "start": 6.52,
+                "end": 6.8
+              },
+              {
+                "text": "phạm",
+                "start": 6.8,
+                "end": 7.14
+              },
+              {
+                "text": "nhân",
+                "start": 7.14,
+                "end": 7.34
+              },
+              {
+                "text": "loại.",
+                "start": 7.34,
+                "end": 7.84
+              }
+            ],
+            "cer": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "loi-ket",
+      "phase": "chao",
+      "title": "Lời kết & Tưởng nhớ nạn nhân",
+      "durationInFrames": 1050,
+      "music": "trinh-tham-chills",
+      "notes": "LoiKet thám tử khép lại cuốn sổ hồ sơ trên bàn gỗ sồi; hoa cúc trắng tưởng niệm; nút Đăng ký và chuông rung",
+      "cues": [
+        {
+          "from": 0.8,
+          "to": 10.11,
+          "text": "Thay vì thần thoại hóa kẻ sát nhân, điều ý nghĩa nhất là chúng ta hãy trân trọng và tưởng nhớ số phận của năm người phụ nữ xấu số năm xưa.",
+          "voice": {
+            "file": "voice/jack-the-ripper/c82de34c2df6.mp3",
+            "duration": 9.064,
+            "words": [
+              {
+                "text": "Thay",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "vì",
+                "start": 0.14,
+                "end": 0.36
+              },
+              {
+                "text": "thần",
+                "start": 0.36,
+                "end": 0.64
+              },
+              {
+                "text": "thoại",
+                "start": 0.64,
+                "end": 0.92
+              },
+              {
+                "text": "hóa",
+                "start": 0.92,
+                "end": 1.22
+              },
+              {
+                "text": "kẻ",
+                "start": 1.22,
+                "end": 1.42
+              },
+              {
+                "text": "sát",
+                "start": 1.42,
+                "end": 1.66
+              },
+              {
+                "text": "nhân,",
+                "start": 1.66,
+                "end": 2.4
+              },
+              {
+                "text": "điều",
+                "start": 2.4,
+                "end": 2.56
+              },
+              {
+                "text": "ý",
+                "start": 2.56,
+                "end": 2.78
+              },
+              {
+                "text": "nghĩa",
+                "start": 2.78,
+                "end": 3.04
+              },
+              {
+                "text": "nhất",
+                "start": 3.04,
+                "end": 3.22
+              },
+              {
+                "text": "là",
+                "start": 3.22,
+                "end": 3.58
+              },
+              {
+                "text": "chúng",
+                "start": 3.58,
+                "end": 3.76
+              },
+              {
+                "text": "ta",
+                "start": 3.76,
+                "end": 4.04
+              },
+              {
+                "text": "hãy",
+                "start": 4.04,
+                "end": 4.3
+              },
+              {
+                "text": "trân",
+                "start": 4.3,
+                "end": 4.56
+              },
+              {
+                "text": "trọng",
+                "start": 4.56,
+                "end": 4.9
+              },
+              {
+                "text": "và",
+                "start": 4.9,
+                "end": 5.3
+              },
+              {
+                "text": "tự",
+                "start": 5.3,
+                "end": 5.54
+              },
+              {
+                "text": "nhớ",
+                "start": 5.54,
+                "end": 5.86
+              },
+              {
+                "text": "số",
+                "start": 5.86,
+                "end": 6.18
+              },
+              {
+                "text": "phận",
+                "start": 6.18,
+                "end": 6.48
+              },
+              {
+                "text": "của",
+                "start": 6.48,
+                "end": 6.72
+              },
+              {
+                "text": "5",
+                "start": 6.72,
+                "end": 6.92
+              },
+              {
+                "text": "người",
+                "start": 6.92,
+                "end": 7.16
+              },
+              {
+                "text": "phụ",
+                "start": 7.16,
+                "end": 7.44
+              },
+              {
+                "text": "nữ",
+                "start": 7.44,
+                "end": 7.68
+              },
+              {
+                "text": "xấu",
+                "start": 7.68,
+                "end": 8.04
+              },
+              {
+                "text": "số",
+                "start": 8.04,
+                "end": 8.3
+              },
+              {
+                "text": "năm",
+                "start": 8.3,
+                "end": 8.56
+              },
+              {
+                "text": "xưa.",
+                "start": 8.56,
+                "end": 9.04
+              }
+            ],
+            "cer": 0.029
+          },
+          "khoanhKhac": {
+            "ten": "Tưởng niệm 5 người phụ nữ",
+            "truoc": "Bảng hồ sơ đen trắng lạnh lùng về chuỗi án mạng thế kỷ 19",
+            "sau": "Tấm bia tưởng niệm trang nghiêm với 5 ngọn nến lung linh và hoa cúc trắng"
+          }
+        },
+        {
+          "from": 12,
+          "to": 19.09,
+          "text": "Họ là những nạn nhân vô tội của sự bất công và nghèo đói trong một xã hội công nghiệp hóa đầy khắc nghiệt.",
+          "voice": {
+            "file": "voice/jack-the-ripper/832cbfdf55a6.mp3",
+            "duration": 6.836,
+            "words": [
+              {
+                "text": "Họ",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "là",
+                "start": 0.18,
+                "end": 0.36
+              },
+              {
+                "text": "những",
+                "start": 0.36,
+                "end": 0.58
+              },
+              {
+                "text": "nạn",
+                "start": 0.58,
+                "end": 0.82
+              },
+              {
+                "text": "nhân",
+                "start": 0.82,
+                "end": 1.04
+              },
+              {
+                "text": "vô",
+                "start": 1.04,
+                "end": 1.34
+              },
+              {
+                "text": "tội",
+                "start": 1.34,
+                "end": 1.62
+              },
+              {
+                "text": "của",
+                "start": 1.62,
+                "end": 1.88
+              },
+              {
+                "text": "sự",
+                "start": 1.88,
+                "end": 2.08
+              },
+              {
+                "text": "bất",
+                "start": 2.08,
+                "end": 2.34
+              },
+              {
+                "text": "công",
+                "start": 2.34,
+                "end": 2.62
+              },
+              {
+                "text": "và",
+                "start": 2.62,
+                "end": 3.2
+              },
+              {
+                "text": "nghèo",
+                "start": 3.2,
+                "end": 3.46
+              },
+              {
+                "text": "đói",
+                "start": 3.46,
+                "end": 3.82
+              },
+              {
+                "text": "trong",
+                "start": 3.82,
+                "end": 4.26
+              },
+              {
+                "text": "một",
+                "start": 4.26,
+                "end": 4.46
+              },
+              {
+                "text": "xã",
+                "start": 4.46,
+                "end": 4.76
+              },
+              {
+                "text": "hội",
+                "start": 4.76,
+                "end": 4.98
+              },
+              {
+                "text": "công",
+                "start": 4.98,
+                "end": 5.26
+              },
+              {
+                "text": "nghiệp",
+                "start": 5.26,
+                "end": 5.56
+              },
+              {
+                "text": "hóa",
+                "start": 5.56,
+                "end": 5.92
+              },
+              {
+                "text": "đầy",
+                "start": 5.92,
+                "end": 6.24
+              },
+              {
+                "text": "khắc",
+                "start": 6.24,
+                "end": 6.52
+              },
+              {
+                "text": "nghiệt.",
+                "start": 6.52,
+                "end": 7.24
+              }
+            ],
+            "cer": 0
+          }
+        },
+        {
+          "from": 23.2,
+          "to": 32.08,
+          "text": "Bạn nghĩ sao về vụ án thế kỷ này? Hãy để lại giả thuyết của bạn bên dưới phần bình luận và bấm đăng ký kênh nhé. Hẹn gặp lại!",
+          "voice": {
+            "file": "voice/jack-the-ripper/ec6618c3abbe.mp3",
+            "duration": 8.628,
+            "words": [
+              {
+                "text": "Bạn",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "nghĩ",
+                "start": 0.22,
+                "end": 0.42
+              },
+              {
+                "text": "sao",
+                "start": 0.42,
+                "end": 0.7
+              },
+              {
+                "text": "về",
+                "start": 0.7,
+                "end": 0.94
+              },
+              {
+                "text": "vụ",
+                "start": 0.94,
+                "end": 1.16
+              },
+              {
+                "text": "án",
+                "start": 1.16,
+                "end": 1.42
+              },
+              {
+                "text": "thế",
+                "start": 1.42,
+                "end": 1.58
+              },
+              {
+                "text": "kỷ",
+                "start": 1.58,
+                "end": 1.8
+              },
+              {
+                "text": "này?",
+                "start": 1.8,
+                "end": 2.28
+              },
+              {
+                "text": "Hãy",
+                "start": 2.62,
+                "end": 2.82
+              },
+              {
+                "text": "để",
+                "start": 2.82,
+                "end": 2.98
+              },
+              {
+                "text": "lại",
+                "start": 2.98,
+                "end": 3.2
+              },
+              {
+                "text": "giả",
+                "start": 3.2,
+                "end": 3.46
+              },
+              {
+                "text": "thuyết",
+                "start": 3.46,
+                "end": 3.7
+              },
+              {
+                "text": "của",
+                "start": 3.7,
+                "end": 3.86
+              },
+              {
+                "text": "bạn",
+                "start": 3.86,
+                "end": 4.1
+              },
+              {
+                "text": "bên",
+                "start": 4.1,
+                "end": 4.32
+              },
+              {
+                "text": "dưới",
+                "start": 4.32,
+                "end": 4.58
+              },
+              {
+                "text": "phần",
+                "start": 4.58,
+                "end": 4.82
+              },
+              {
+                "text": "bình",
+                "start": 4.82,
+                "end": 5.06
+              },
+              {
+                "text": "luận",
+                "start": 5.06,
+                "end": 5.3
+              },
+              {
+                "text": "và",
+                "start": 5.3,
+                "end": 5.7
+              },
+              {
+                "text": "bấm",
+                "start": 5.7,
+                "end": 6.04
+              },
+              {
+                "text": "đăng",
+                "start": 6.04,
+                "end": 6.28
+              },
+              {
+                "text": "ký",
+                "start": 6.28,
+                "end": 6.52
+              },
+              {
+                "text": "kênh",
+                "start": 6.52,
+                "end": 6.88
+              },
+              {
+                "text": "nhé.",
+                "start": 6.88,
+                "end": 7.44
+              },
+              {
+                "text": "Hẹn",
+                "start": 7.7,
+                "end": 7.94
+              },
+              {
+                "text": "gặp",
+                "start": 7.94,
+                "end": 8.22
+              },
+              {
+                "text": "lại!",
+                "start": 8.22,
+                "end": 8.96
+              }
+            ],
+            "cer": 0
+          }
+        }
+      ]
+    }
+  ]
+}

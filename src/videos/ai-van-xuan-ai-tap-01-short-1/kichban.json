@@ -1,0 +1,152 @@
+{
+  "title": "Long Biên đổi chủ trong 3 tháng",
+  "genre": "lich-su",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Thiện Minh",
+    "speed": 1
+  },
+  "music": "a-dong-nu-flute",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transitionFrames": 8,
+  "transition": "fade",
+  "suThat": true,
+  "credits": [
+    "Hình ảnh động: tạo bằng AI (Muse)"
+  ],
+  "scenes": [
+    {
+      "id": "q101",
+      "phase": "short",
+      "title": "Mở cổng",
+      "durationInFrames": 488,
+      "clips": [
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-1/q101a.mp4",
+          "giay": 10
+        },
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-1/q101b.mp4",
+          "giay": 10
+        }
+      ],
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 3.17,
+          "text": "Cánh cổng Long Biên mở ra trước đoàn quân khởi nghĩa.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-1/f354326c016e.mp3",
+            "duration": 2.515
+          }
+        },
+        {
+          "from": 3.81,
+          "to": 10.25,
+          "text": "Mùa xuân năm 542, Lý Bí dựng cờ, nối nhiều lực lượng ở Giao Châu và tiến thẳng vào trung tâm quyền lực của nhà Lương.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-1/8c77ec1ca6ac.mp3",
+            "duration": 6.188
+          }
+        },
+        {
+          "from": 11.38,
+          "to": 14.47,
+          "text": "Chỉ vài tháng trước, chuyện ấy còn tưởng không thể xảy ra.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-1/c0c88f573f52.mp3",
+            "duration": 2.837
+          }
+        }
+      ]
+    },
+    {
+      "id": "q102",
+      "phase": "short",
+      "title": "Tiêu Tư rời thành",
+      "durationInFrames": 508,
+      "clips": [
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-1/q102a.mp4",
+          "giay": 10
+        },
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-1/q102b.mp4",
+          "giay": 10
+        }
+      ],
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 5.73,
+          "text": "Theo Bảo tàng Lịch sử Quốc gia, chưa đầy 3 tháng lực lượng Lý Bí chiếm phần lớn quận huyện và Long Biên.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-1/a0b023f28774.mp3",
+            "duration": 5.078
+          }
+        },
+        {
+          "from": 7.14,
+          "to": 9.17,
+          "text": "Thứ sử Tiêu Tư rời đi về phương Bắc.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-1/03ff4caa4ac4.mp3",
+            "duration": 1.781
+          }
+        },
+        {
+          "from": 9.99,
+          "to": 15.14,
+          "text": "Một cuộc nổi dậy đã giành được thành, nhưng chiến thắng còn phải được giữ trước cuộc phản công sắp tới.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-1/39f0a964a825.mp3",
+            "duration": 4.904
+          }
+        }
+      ]
+    },
+    {
+      "id": "q103",
+      "phase": "ket",
+      "title": "Mời xem bản dài",
+      "durationInFrames": 341,
+      "clips": [
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-1/q103a.mp4",
+          "giay": 10
+        }
+      ],
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 3.76,
+          "text": "Từ cánh cổng này, Lý Bí sẽ đặt tên nước là Vạn Xuân.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-1/2a9e64bd3f62.mp3",
+            "duration": 3.11
+          }
+        },
+        {
+          "from": 4.36,
+          "to": 6.93,
+          "text": "Vì sao lời hứa ấy chỉ đứng vững vài chục năm?",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-1/43c68380ae1e.mp3",
+            "duration": 2.32
+          }
+        },
+        {
+          "from": 7.77,
+          "to": 9.6,
+          "text": "Mời xem bản đầy đủ trên kênh.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-1/beb15954f0be.mp3",
+            "duration": 1.581
+          }
+        }
+      ]
+    }
+  ]
+}

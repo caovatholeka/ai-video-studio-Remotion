@@ -1,0 +1,2372 @@
+{
+  "title": "Trận Bạch Đằng năm 938",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "transitionFrames": 15,
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "Lời chào",
+      "phase": "chao",
+      "durationInFrames": 300,
+      "notes": "Cảnh chào chung (kit/scenes/IntroChao): host vẫy tay + thẻ HÔM NAY.",
+      "cues": [
+        {
+          "from": 0.6,
+          "to": 3.22,
+          "text": "Xin chào các bạn, rất vui được gặp lại các bạn.",
+          "voice": {
+            "file": "voice/bach-dang/fbcc269ffb62.mp3",
+            "duration": 2.37,
+            "words": [
+              {
+                "text": "Xin",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "chào",
+                "start": 0.22,
+                "end": 0.46
+              },
+              {
+                "text": "các",
+                "start": 0.46,
+                "end": 0.62
+              },
+              {
+                "text": "bạn,",
+                "start": 0.62,
+                "end": 1.04
+              },
+              {
+                "text": "rất",
+                "start": 1.04,
+                "end": 1.18
+              },
+              {
+                "text": "vui",
+                "start": 1.18,
+                "end": 1.42
+              },
+              {
+                "text": "được",
+                "start": 1.42,
+                "end": 1.6
+              },
+              {
+                "text": "gặp",
+                "start": 1.6,
+                "end": 1.78
+              },
+              {
+                "text": "lại",
+                "start": 1.78,
+                "end": 1.9
+              },
+              {
+                "text": "các",
+                "start": 1.9,
+                "end": 2.04
+              },
+              {
+                "text": "bạn.",
+                "start": 2.04,
+                "end": 2.36
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 4,
+          "to": 9.14,
+          "text": "Hôm nay, chúng ta sẽ cùng nhau tìm hiểu về một trong những trận thủy chiến lẫy lừng nhất lịch sử dân tộc.",
+          "voice": {
+            "file": "voice/bach-dang/24703b8a5c11.mp3",
+            "duration": 4.888,
+            "words": [
+              {
+                "text": "Hôm",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "nay,",
+                "start": 0.18,
+                "end": 0.56
+              },
+              {
+                "text": "chúng",
+                "start": 0.56,
+                "end": 0.8
+              },
+              {
+                "text": "ta",
+                "start": 0.8,
+                "end": 0.94
+              },
+              {
+                "text": "sẽ",
+                "start": 0.94,
+                "end": 1.12
+              },
+              {
+                "text": "cùng",
+                "start": 1.12,
+                "end": 1.28
+              },
+              {
+                "text": "nhau",
+                "start": 1.28,
+                "end": 1.52
+              },
+              {
+                "text": "tìm",
+                "start": 1.52,
+                "end": 1.78
+              },
+              {
+                "text": "hiểu",
+                "start": 1.78,
+                "end": 1.96
+              },
+              {
+                "text": "về",
+                "start": 1.96,
+                "end": 2.18
+              },
+              {
+                "text": "một",
+                "start": 2.18,
+                "end": 2.38
+              },
+              {
+                "text": "trong",
+                "start": 2.38,
+                "end": 2.56
+              },
+              {
+                "text": "những",
+                "start": 2.56,
+                "end": 2.72
+              },
+              {
+                "text": "trận",
+                "start": 2.72,
+                "end": 2.9
+              },
+              {
+                "text": "thủy",
+                "start": 2.9,
+                "end": 3.1
+              },
+              {
+                "text": "chiến",
+                "start": 3.1,
+                "end": 3.38
+              },
+              {
+                "text": "lễ",
+                "start": 3.38,
+                "end": 3.64
+              },
+              {
+                "text": "lừng",
+                "start": 3.64,
+                "end": 3.86
+              },
+              {
+                "text": "nhất",
+                "start": 3.86,
+                "end": 4.04
+              },
+              {
+                "text": "lịch",
+                "start": 4.04,
+                "end": 4.26
+              },
+              {
+                "text": "sử",
+                "start": 4.26,
+                "end": 4.44
+              },
+              {
+                "text": "dân",
+                "start": 4.44,
+                "end": 4.64
+              },
+              {
+                "text": "tộc.",
+                "start": 4.64,
+                "end": 5.36
+              }
+            ],
+            "cer": 0.019
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "pop",
+          "at": 3.8,
+          "volume": 0.6
+        }
+      ],
+      "music": "a-dong-karst-mountains"
+    },
+    {
+      "id": "title",
+      "durationInFrames": 215,
+      "cues": [
+        {
+          "from": 1.9,
+          "to": 6.45,
+          "text": "Năm 938, trên sông Bạch Đằng đã diễn ra một trận thủy chiến lẫy lừng.",
+          "voice": {
+            "file": "voice/bach-dang/941a4ee4811d.mp3",
+            "duration": 4.299,
+            "words": [
+              {
+                "text": "Năm",
+                "start": 0,
+                "end": 0.24
+              },
+              {
+                "text": "938,",
+                "start": 0.24,
+                "end": 1.38
+              },
+              {
+                "text": "trên",
+                "start": 1.38,
+                "end": 1.62
+              },
+              {
+                "text": "sông",
+                "start": 1.62,
+                "end": 1.82
+              },
+              {
+                "text": "Bạch",
+                "start": 1.82,
+                "end": 2.02
+              },
+              {
+                "text": "Đẳng",
+                "start": 2.02,
+                "end": 2.24
+              },
+              {
+                "text": "đã",
+                "start": 2.24,
+                "end": 2.4
+              },
+              {
+                "text": "diễn",
+                "start": 2.4,
+                "end": 2.62
+              },
+              {
+                "text": "ra",
+                "start": 2.62,
+                "end": 2.76
+              },
+              {
+                "text": "một",
+                "start": 2.76,
+                "end": 2.94
+              },
+              {
+                "text": "trận",
+                "start": 2.94,
+                "end": 3.16
+              },
+              {
+                "text": "thủy",
+                "start": 3.16,
+                "end": 3.38
+              },
+              {
+                "text": "chiến",
+                "start": 3.38,
+                "end": 3.66
+              },
+              {
+                "text": "lẫy",
+                "start": 3.66,
+                "end": 3.94
+              },
+              {
+                "text": "lừng.",
+                "start": 3.94,
+                "end": 4.56
+              }
+            ],
+            "cer": 0.012
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gio",
+          "from": 0,
+          "to": 6,
+          "volume": 0.25
+        },
+        {
+          "id": "vut-chuyen-canh",
+          "at": 0.15,
+          "volume": 0.43
+        },
+        {
+          "id": "trong-tran-1",
+          "at": 0.3,
+          "volume": 0.68
+        },
+        {
+          "id": "trong-tran-3",
+          "at": 0.95,
+          "volume": 0.6
+        },
+        {
+          "id": "dong-dau",
+          "at": 1.45,
+          "volume": 0.77
+        },
+        {
+          "id": "trong-tran-2",
+          "at": 1.5,
+          "volume": 0.85
+        }
+      ],
+      "title": "Mở đầu",
+      "phase": "mo-dau",
+      "music": "a-dong-karst-mountains"
+    },
+    {
+      "id": "boi-canh",
+      "title": "Bối cảnh: Kiều Công Tiễn phản nghịch",
+      "phase": "boi-canh",
+      "durationInFrames": 810,
+      "notes": "PortraitStage: Dương Đình Nghệ (trái) – Ngô Quyền (giữa) – Kiều Công Tiễn (phải). Nguồn: Wikipedia Kiều Công Tiễn, Trận Bạch Đằng (938), dẫn ĐVSKTT.",
+      "cues": [
+        {
+          "from": 0.5,
+          "to": 6.54,
+          "text": "Năm 931, Dương Đình Nghệ đánh đuổi quân Nam Hán, tự xưng Tiết độ sứ, nắm quyền cai quản đất nước.",
+          "voice": {
+            "file": "voice/bach-dang/6d037f4e88eb.mp3",
+            "duration": 5.791,
+            "words": [
+              {
+                "text": "Năm",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "1931,",
+                "start": 0.2,
+                "end": 1.32
+              },
+              {
+                "text": "Dương",
+                "start": 1.32,
+                "end": 1.64
+              },
+              {
+                "text": "Đình",
+                "start": 1.64,
+                "end": 1.84
+              },
+              {
+                "text": "Nghệ",
+                "start": 1.84,
+                "end": 2.06
+              },
+              {
+                "text": "đánh",
+                "start": 2.06,
+                "end": 2.3
+              },
+              {
+                "text": "đuổi",
+                "start": 2.3,
+                "end": 2.42
+              },
+              {
+                "text": "quân",
+                "start": 2.42,
+                "end": 2.68
+              },
+              {
+                "text": "Nam",
+                "start": 2.68,
+                "end": 2.84
+              },
+              {
+                "text": "Hán,",
+                "start": 2.84,
+                "end": 3.38
+              },
+              {
+                "text": "tự",
+                "start": 3.38,
+                "end": 3.5
+              },
+              {
+                "text": "xưng",
+                "start": 3.5,
+                "end": 3.72
+              },
+              {
+                "text": "tiết",
+                "start": 3.72,
+                "end": 3.9
+              },
+              {
+                "text": "độ",
+                "start": 3.9,
+                "end": 4.04
+              },
+              {
+                "text": "xứ,",
+                "start": 4.04,
+                "end": 4.54
+              },
+              {
+                "text": "nắm",
+                "start": 4.54,
+                "end": 4.68
+              },
+              {
+                "text": "quyền",
+                "start": 4.68,
+                "end": 4.94
+              },
+              {
+                "text": "cai",
+                "start": 4.94,
+                "end": 5.12
+              },
+              {
+                "text": "quản",
+                "start": 5.12,
+                "end": 5.32
+              },
+              {
+                "text": "đất",
+                "start": 5.32,
+                "end": 5.5
+              },
+              {
+                "text": "nước",
+                "start": 5.5,
+                "end": 5.68
+              }
+            ],
+            "cer": 0.09
+          }
+        },
+        {
+          "from": 6.59,
+          "to": 10.79,
+          "text": "Năm 937, ông bị gia tướng Kiều Công Tiễn giết hại để cướp quyền.",
+          "voice": {
+            "file": "voice/bach-dang/e439b1500133.mp3",
+            "duration": 3.953,
+            "words": [
+              {
+                "text": "Năm",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "937,",
+                "start": 0.18,
+                "end": 1.26
+              },
+              {
+                "text": "ông",
+                "start": 1.26,
+                "end": 1.46
+              },
+              {
+                "text": "bị",
+                "start": 1.46,
+                "end": 1.64
+              },
+              {
+                "text": "gia",
+                "start": 1.64,
+                "end": 1.8
+              },
+              {
+                "text": "tướng",
+                "start": 1.8,
+                "end": 2.08
+              },
+              {
+                "text": "kiểu",
+                "start": 2.08,
+                "end": 2.32
+              },
+              {
+                "text": "công",
+                "start": 2.32,
+                "end": 2.5
+              },
+              {
+                "text": "kiễn",
+                "start": 2.5,
+                "end": 2.74
+              },
+              {
+                "text": "giết",
+                "start": 2.74,
+                "end": 2.92
+              },
+              {
+                "text": "hại",
+                "start": 2.92,
+                "end": 3.12
+              },
+              {
+                "text": "để",
+                "start": 3.12,
+                "end": 3.3
+              },
+              {
+                "text": "cướp",
+                "start": 3.3,
+                "end": 3.54
+              },
+              {
+                "text": "quyền.",
+                "start": 3.54,
+                "end": 3.96
+              }
+            ],
+            "cer": 0.025
+          }
+        },
+        {
+          "from": 10.84,
+          "to": 16.98,
+          "text": "Con rể của Dương Đình Nghệ là Ngô Quyền, đang trấn giữ Ái Châu, liền tập hợp quân sĩ để trị tội kẻ phản nghịch.",
+          "voice": {
+            "file": "voice/bach-dang/09876d086230.mp3",
+            "duration": 5.891,
+            "words": [
+              {
+                "text": "Con",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "rể",
+                "start": 0.16,
+                "end": 0.36
+              },
+              {
+                "text": "của",
+                "start": 0.36,
+                "end": 0.54
+              },
+              {
+                "text": "Dương",
+                "start": 0.54,
+                "end": 0.76
+              },
+              {
+                "text": "Đình",
+                "start": 0.76,
+                "end": 0.94
+              },
+              {
+                "text": "Nghệ",
+                "start": 0.94,
+                "end": 1.16
+              },
+              {
+                "text": "là",
+                "start": 1.16,
+                "end": 1.38
+              },
+              {
+                "text": "Ngô",
+                "start": 1.38,
+                "end": 1.6
+              },
+              {
+                "text": "Quyền",
+                "start": 1.6,
+                "end": 1.9
+              },
+              {
+                "text": "Đang",
+                "start": 2.22,
+                "end": 2.48
+              },
+              {
+                "text": "chấn",
+                "start": 2.48,
+                "end": 2.68
+              },
+              {
+                "text": "giữ",
+                "start": 2.68,
+                "end": 2.88
+              },
+              {
+                "text": "Ái",
+                "start": 2.88,
+                "end": 3.12
+              },
+              {
+                "text": "Châu",
+                "start": 3.12,
+                "end": 3.32
+              },
+              {
+                "text": "Liền",
+                "start": 3.56,
+                "end": 3.8
+              },
+              {
+                "text": "tập",
+                "start": 3.8,
+                "end": 4.0
+              },
+              {
+                "text": "hợp",
+                "start": 4.0,
+                "end": 4.16
+              },
+              {
+                "text": "quân",
+                "start": 4.16,
+                "end": 4.32
+              },
+              {
+                "text": "sĩ",
+                "start": 4.32,
+                "end": 4.54
+              },
+              {
+                "text": "để",
+                "start": 4.54,
+                "end": 4.78
+              },
+              {
+                "text": "trị",
+                "start": 4.78,
+                "end": 5.0
+              },
+              {
+                "text": "tội",
+                "start": 5.0,
+                "end": 5.22
+              },
+              {
+                "text": "kẻ",
+                "start": 5.22,
+                "end": 5.4
+              },
+              {
+                "text": "phản",
+                "start": 5.4,
+                "end": 5.6
+              },
+              {
+                "text": "nghịch",
+                "start": 5.6,
+                "end": 5.84
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 17.03,
+          "to": 20.55,
+          "text": "Hoảng sợ, Kiều Công Tiễn vội sai người sang cầu cứu nhà Nam Hán.",
+          "voice": {
+            "file": "voice/bach-dang/94cdcc234240.mp3",
+            "duration": 3.271,
+            "words": [
+              {
+                "text": "Hoặc",
+                "start": 0,
+                "end": 0.12
+              },
+              {
+                "text": "sợ,",
+                "start": 0.12,
+                "end": 0.56
+              },
+              {
+                "text": "kiểu",
+                "start": 0.56,
+                "end": 0.72
+              },
+              {
+                "text": "công",
+                "start": 0.72,
+                "end": 0.9
+              },
+              {
+                "text": "kiến",
+                "start": 0.9,
+                "end": 1.16
+              },
+              {
+                "text": "vội",
+                "start": 1.16,
+                "end": 1.38
+              },
+              {
+                "text": "sai",
+                "start": 1.38,
+                "end": 1.62
+              },
+              {
+                "text": "người",
+                "start": 1.62,
+                "end": 1.84
+              },
+              {
+                "text": "sang",
+                "start": 1.84,
+                "end": 2.04
+              },
+              {
+                "text": "cầu",
+                "start": 2.04,
+                "end": 2.26
+              },
+              {
+                "text": "cứu",
+                "start": 2.26,
+                "end": 2.5
+              },
+              {
+                "text": "nhà",
+                "start": 2.5,
+                "end": 2.68
+              },
+              {
+                "text": "Nam",
+                "start": 2.68,
+                "end": 2.86
+              },
+              {
+                "text": "Hán.",
+                "start": 2.86,
+                "end": 3.26
+              }
+            ],
+            "cer": 0.097
+          }
+        },
+        {
+          "from": 20.6,
+          "to": 25.57,
+          "text": "Nhưng quân cứu viện chưa kịp tới, Ngô Quyền đã hạ thành Đại La, giết chết Kiều Công Tiễn.",
+          "voice": {
+            "file": "voice/bach-dang/627b751aaca2.mp3",
+            "duration": 4.72,
+            "words": [
+              {
+                "text": "Nhưng",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "quân",
+                "start": 0.18,
+                "end": 0.36
+              },
+              {
+                "text": "cứu",
+                "start": 0.36,
+                "end": 0.58
+              },
+              {
+                "text": "viện",
+                "start": 0.58,
+                "end": 0.76
+              },
+              {
+                "text": "chưa",
+                "start": 0.76,
+                "end": 0.96
+              },
+              {
+                "text": "kịp",
+                "start": 0.96,
+                "end": 1.18
+              },
+              {
+                "text": "tới,",
+                "start": 1.18,
+                "end": 1.66
+              },
+              {
+                "text": "Ngô",
+                "start": 1.66,
+                "end": 1.86
+              },
+              {
+                "text": "Quyền",
+                "start": 1.86,
+                "end": 2.12
+              },
+              {
+                "text": "đã",
+                "start": 2.12,
+                "end": 2.32
+              },
+              {
+                "text": "hạ",
+                "start": 2.32,
+                "end": 2.48
+              },
+              {
+                "text": "thành",
+                "start": 2.48,
+                "end": 2.68
+              },
+              {
+                "text": "Đại",
+                "start": 2.68,
+                "end": 2.9
+              },
+              {
+                "text": "La,",
+                "start": 2.9,
+                "end": 3.5
+              },
+              {
+                "text": "giết",
+                "start": 3.5,
+                "end": 3.64
+              },
+              {
+                "text": "chết",
+                "start": 3.64,
+                "end": 3.88
+              },
+              {
+                "text": "Kiều",
+                "start": 3.88,
+                "end": 4.14
+              },
+              {
+                "text": "Công",
+                "start": 4.14,
+                "end": 4.32
+              },
+              {
+                "text": "Tiễn.",
+                "start": 4.32,
+                "end": 4.7
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gio",
+          "from": 0,
+          "to": 27,
+          "volume": 0.12
+        }
+      ],
+      "music": "a-dong-solemn-asian-string-melody-l"
+    },
+    {
+      "id": "map",
+      "durationInFrames": 330,
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 6.3,
+          "text": "Nhân cớ đó, vua Nam Hán sai con trai là Lưu Hoằng Tháo đem đại quân, theo đường biển sang xâm lược nước ta.",
+          "voice": {
+            "file": "voice/bach-dang/fc3d0c8f87a8.mp3",
+            "duration": 5.646,
+            "words": [
+              {
+                "text": "Nhân",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "cưới",
+                "start": 0.2,
+                "end": 0.38
+              },
+              {
+                "text": "đó,",
+                "start": 0.38,
+                "end": 0.78
+              },
+              {
+                "text": "vua",
+                "start": 0.78,
+                "end": 0.92
+              },
+              {
+                "text": "Nam",
+                "start": 0.92,
+                "end": 1.06
+              },
+              {
+                "text": "Hán",
+                "start": 1.06,
+                "end": 1.26
+              },
+              {
+                "text": "sai",
+                "start": 1.26,
+                "end": 1.46
+              },
+              {
+                "text": "con",
+                "start": 1.46,
+                "end": 1.64
+              },
+              {
+                "text": "trai",
+                "start": 1.64,
+                "end": 1.92
+              },
+              {
+                "text": "là",
+                "start": 1.92,
+                "end": 2.22
+              },
+              {
+                "text": "Lưu",
+                "start": 2.22,
+                "end": 2.46
+              },
+              {
+                "text": "Hoàng",
+                "start": 2.46,
+                "end": 2.64
+              },
+              {
+                "text": "Tháo",
+                "start": 2.64,
+                "end": 2.88
+              },
+              {
+                "text": "đem",
+                "start": 2.88,
+                "end": 3.12
+              },
+              {
+                "text": "đại",
+                "start": 3.12,
+                "end": 3.3
+              },
+              {
+                "text": "quân",
+                "start": 3.3,
+                "end": 3.56
+              },
+              {
+                "text": "theo",
+                "start": 3.56,
+                "end": 4.04
+              },
+              {
+                "text": "đường",
+                "start": 4.04,
+                "end": 4.26
+              },
+              {
+                "text": "biển",
+                "start": 4.26,
+                "end": 4.46
+              },
+              {
+                "text": "sang",
+                "start": 4.46,
+                "end": 4.7
+              },
+              {
+                "text": "xâm",
+                "start": 4.7,
+                "end": 4.88
+              },
+              {
+                "text": "lược",
+                "start": 4.88,
+                "end": 5.06
+              },
+              {
+                "text": "nước",
+                "start": 5.06,
+                "end": 5.22
+              },
+              {
+                "text": "ta.",
+                "start": 5.22,
+                "end": 5.9
+              }
+            ],
+            "cer": 0.029
+          }
+        },
+        {
+          "from": 6.7,
+          "to": 9.28,
+          "text": "Ngô Quyền đã chờ sẵn ở cửa sông Bạch Đằng.",
+          "voice": {
+            "file": "voice/bach-dang/95916e6e7ce9.mp3",
+            "duration": 2.329,
+            "words": [
+              {
+                "text": "Ngô",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "Quyền",
+                "start": 0.22,
+                "end": 0.48
+              },
+              {
+                "text": "đã",
+                "start": 0.48,
+                "end": 0.66
+              },
+              {
+                "text": "trở",
+                "start": 0.66,
+                "end": 0.84
+              },
+              {
+                "text": "sẵn",
+                "start": 0.84,
+                "end": 1.08
+              },
+              {
+                "text": "ở",
+                "start": 1.08,
+                "end": 1.38
+              },
+              {
+                "text": "cửa",
+                "start": 1.38,
+                "end": 1.6
+              },
+              {
+                "text": "sông",
+                "start": 1.6,
+                "end": 1.76
+              },
+              {
+                "text": "Bạch",
+                "start": 1.76,
+                "end": 1.96
+              },
+              {
+                "text": "Đằng.",
+                "start": 1.96,
+                "end": 2.34
+              }
+            ],
+            "cer": 0.024
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "song-bien",
+          "from": 0,
+          "to": 11,
+          "volume": 0.35
+        },
+        {
+          "id": "tu-va",
+          "at": 0.5,
+          "volume": 0.55
+        },
+        {
+          "id": "trong-tran-nhip",
+          "from": 0.8,
+          "to": 6.8,
+          "volume": 0.35,
+          "fadeOut": 1
+        },
+        {
+          "id": "pop",
+          "at": 6.55,
+          "volume": 0.6
+        },
+        {
+          "id": "trong-tran-1",
+          "at": 6.6,
+          "volume": 0.8
+        }
+      ],
+      "title": "Quân Nam Hán kéo sang",
+      "phase": "xung-dot",
+      "music": "a-dong-samurai-nights"
+    },
+    {
+      "id": "plan",
+      "durationInFrames": 300,
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 4.13,
+          "text": "Biết thuyền giặc to, nặng, khó xoay trở, Ngô Quyền bày ra một kế lạ.",
+          "voice": {
+            "file": "voice/bach-dang/10c9d47bf764.mp3",
+            "duration": 3.484,
+            "words": [
+              {
+                "text": "Biết",
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "text": "thuyền",
+                "start": 0.18,
+                "end": 0.42
+              },
+              {
+                "text": "giặc",
+                "start": 0.42,
+                "end": 0.6
+              },
+              {
+                "text": "to",
+                "start": 0.6,
+                "end": 0.84
+              },
+              {
+                "text": "nặng",
+                "start": 0.84,
+                "end": 1.16
+              },
+              {
+                "text": "khó",
+                "start": 1.16,
+                "end": 1.44
+              },
+              {
+                "text": "xoay",
+                "start": 1.44,
+                "end": 1.66
+              },
+              {
+                "text": "trở",
+                "start": 1.66,
+                "end": 1.96
+              },
+              {
+                "text": "Ngô",
+                "start": 2.12,
+                "end": 2.34
+              },
+              {
+                "text": "Quyền",
+                "start": 2.34,
+                "end": 2.54
+              },
+              {
+                "text": "bày",
+                "start": 2.54,
+                "end": 2.72
+              },
+              {
+                "text": "ra",
+                "start": 2.72,
+                "end": 2.9
+              },
+              {
+                "text": "một",
+                "start": 2.9,
+                "end": 3.04
+              },
+              {
+                "text": "kế",
+                "start": 3.04,
+                "end": 3.2
+              },
+              {
+                "text": "lạ",
+                "start": 3.2,
+                "end": 3.38
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ],
+      "bubbles": [
+        {
+          "from": 5,
+          "to": 9.4,
+          "speaker": "Ngô Quyền",
+          "text": "Cắm cọc nhọn xuống lòng sông. Đợi triều lên, nhử giặc vào bãi cọc!"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "song-nuoc",
+          "from": 0,
+          "to": 10,
+          "volume": 0.3
+        },
+        {
+          "id": "gio",
+          "from": 0,
+          "to": 10,
+          "volume": 0.12
+        },
+        {
+          "id": "trong-tran-3",
+          "at": 4.7,
+          "volume": 0.5
+        },
+        {
+          "id": "pop",
+          "at": 5,
+          "volume": 0.6
+        }
+      ],
+      "title": "Kế cọc ngầm của Ngô Quyền",
+      "phase": "chuan-bi",
+      "music": "a-dong-samurai-nights"
+    },
+    {
+      "id": "stakes",
+      "durationInFrames": 330,
+      "cues": [
+        {
+          "from": 0.3,
+          "to": 4.83,
+          "text": "Quân sĩ đẵn gỗ, đẽo nhọn, bịt sắt, rồi đóng thành bãi cọc lớn dưới lòng sông.",
+          "voice": {
+            "file": "voice/bach-dang/f07b6cbcf276.mp3",
+            "duration": 4.281,
+            "words": [
+              {
+                "text": "Quần",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "sĩ",
+                "start": 0.14,
+                "end": 0.3
+              },
+              {
+                "text": "đắn",
+                "start": 0.3,
+                "end": 0.5
+              },
+              {
+                "text": "gỗ,",
+                "start": 0.5,
+                "end": 1.1
+              },
+              {
+                "text": "đéo",
+                "start": 1.1,
+                "end": 1.22
+              },
+              {
+                "text": "nhọn,",
+                "start": 1.22,
+                "end": 1.62
+              },
+              {
+                "text": "biệt",
+                "start": 1.62,
+                "end": 1.74
+              },
+              {
+                "text": "sắt,",
+                "start": 1.74,
+                "end": 2.2
+              },
+              {
+                "text": "rồi",
+                "start": 2.2,
+                "end": 2.3
+              },
+              {
+                "text": "đóng",
+                "start": 2.3,
+                "end": 2.5
+              },
+              {
+                "text": "thành",
+                "start": 2.5,
+                "end": 2.7
+              },
+              {
+                "text": "bãi",
+                "start": 2.7,
+                "end": 2.94
+              },
+              {
+                "text": "cọc",
+                "start": 2.94,
+                "end": 3.14
+              },
+              {
+                "text": "lớn",
+                "start": 3.14,
+                "end": 3.44
+              },
+              {
+                "text": "dưới",
+                "start": 3.44,
+                "end": 3.68
+              },
+              {
+                "text": "lòng",
+                "start": 3.68,
+                "end": 3.86
+              },
+              {
+                "text": "sông.",
+                "start": 3.86,
+                "end": 4.26
+              }
+            ],
+            "cer": 0.068
+          }
+        },
+        {
+          "from": 5.8,
+          "to": 8.87,
+          "text": "Khi nước triều lên, cả bãi cọc bị che lấp hoàn toàn.",
+          "voice": {
+            "file": "voice/bach-dang/adeda6a78dd0.mp3",
+            "duration": 2.816,
+            "words": [
+              {
+                "text": "Khi",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "nước",
+                "start": 0.16,
+                "end": 0.32
+              },
+              {
+                "text": "chiều",
+                "start": 0.32,
+                "end": 0.58
+              },
+              {
+                "text": "lên,",
+                "start": 0.58,
+                "end": 1.02
+              },
+              {
+                "text": "cả",
+                "start": 1.02,
+                "end": 1.22
+              },
+              {
+                "text": "bãi",
+                "start": 1.22,
+                "end": 1.4
+              },
+              {
+                "text": "cọc",
+                "start": 1.4,
+                "end": 1.58
+              },
+              {
+                "text": "bị",
+                "start": 1.58,
+                "end": 1.76
+              },
+              {
+                "text": "che",
+                "start": 1.76,
+                "end": 1.96
+              },
+              {
+                "text": "lấp",
+                "start": 1.96,
+                "end": 2.2
+              },
+              {
+                "text": "hoàn",
+                "start": 2.2,
+                "end": 2.44
+              },
+              {
+                "text": "toàn.",
+                "start": 2.44,
+                "end": 2.8
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "pop",
+          "at": 3.17,
+          "volume": 0.5
+        },
+        {
+          "id": "pop",
+          "at": 5.73,
+          "volume": 0.5
+        },
+        {
+          "id": "ken-ket-go",
+          "at": 8.3,
+          "volume": 0.4
+        }
+      ],
+      "title": "Bãi cọc dưới lòng sông",
+      "phase": "chuan-bi",
+      "music": "a-dong-samurai-nights"
+    },
+    {
+      "id": "battle",
+      "durationInFrames": 630,
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 5.44,
+          "text": "Quân ta dùng thuyền nhẹ ra khiêu chiến, rồi giả vờ thua chạy, nhử giặc vào sâu trong bãi cọc.",
+          "voice": {
+            "file": "voice/bach-dang/b6ef57e07394.mp3",
+            "duration": 4.787,
+            "words": [
+              {
+                "text": "Quân",
+                "start": 0,
+                "end": 0.14
+              },
+              {
+                "text": "ta",
+                "start": 0.14,
+                "end": 0.32
+              },
+              {
+                "text": "dùng",
+                "start": 0.32,
+                "end": 0.56
+              },
+              {
+                "text": "thuyền",
+                "start": 0.56,
+                "end": 0.8
+              },
+              {
+                "text": "nhẹ",
+                "start": 0.8,
+                "end": 1.02
+              },
+              {
+                "text": "ra",
+                "start": 1.02,
+                "end": 1.2
+              },
+              {
+                "text": "khiêu",
+                "start": 1.2,
+                "end": 1.44
+              },
+              {
+                "text": "chiến,",
+                "start": 1.44,
+                "end": 1.9
+              },
+              {
+                "text": "rồi",
+                "start": 1.9,
+                "end": 2.22
+              },
+              {
+                "text": "giả",
+                "start": 2.22,
+                "end": 2.44
+              },
+              {
+                "text": "vờ",
+                "start": 2.44,
+                "end": 2.64
+              },
+              {
+                "text": "thua",
+                "start": 2.64,
+                "end": 2.82
+              },
+              {
+                "text": "chạy",
+                "start": 2.82,
+                "end": 3.1
+              },
+              {
+                "text": "như",
+                "start": 3.1,
+                "end": 3.44
+              },
+              {
+                "text": "giặc",
+                "start": 3.44,
+                "end": 3.7
+              },
+              {
+                "text": "vào",
+                "start": 3.7,
+                "end": 3.88
+              },
+              {
+                "text": "sâu",
+                "start": 3.88,
+                "end": 4.14
+              },
+              {
+                "text": "trong",
+                "start": 4.14,
+                "end": 4.32
+              },
+              {
+                "text": "bãi",
+                "start": 4.32,
+                "end": 4.54
+              },
+              {
+                "text": "cọc.",
+                "start": 4.54,
+                "end": 4.76
+              }
+            ],
+            "cer": 0.011
+          }
+        },
+        {
+          "from": 8.55,
+          "to": 11.17,
+          "text": "Nước triều rút, Ngô Quyền cho quân đánh quật trở lại.",
+          "voice": {
+            "file": "voice/bach-dang/df8d24b2f6f3.mp3",
+            "duration": 2.374,
+            "words": [
+              {
+                "text": "Được",
+                "start": 0,
+                "end": 0.08
+              },
+              {
+                "text": "chiều",
+                "start": 0.08,
+                "end": 0.32
+              },
+              {
+                "text": "rút,",
+                "start": 0.32,
+                "end": 0.78
+              },
+              {
+                "text": "ngô",
+                "start": 0.78,
+                "end": 0.92
+              },
+              {
+                "text": "quyền",
+                "start": 0.92,
+                "end": 1.16
+              },
+              {
+                "text": "cho",
+                "start": 1.16,
+                "end": 1.32
+              },
+              {
+                "text": "quân",
+                "start": 1.32,
+                "end": 1.5
+              },
+              {
+                "text": "đánh",
+                "start": 1.5,
+                "end": 1.66
+              },
+              {
+                "text": "quật",
+                "start": 1.66,
+                "end": 1.88
+              },
+              {
+                "text": "trở",
+                "start": 1.88,
+                "end": 2.08
+              },
+              {
+                "text": "lại",
+                "start": 2.08,
+                "end": 2.28
+              }
+            ],
+            "cer": 0.039
+          },
+          "take": 1
+        },
+        {
+          "from": 14,
+          "to": 17.63,
+          "text": "Thuyền giặc to nặng, va vào cọc nhọn, vỡ tan và đắm rất nhiều.",
+          "voice": {
+            "file": "voice/bach-dang/e14940fa5c17.mp3",
+            "duration": 3.379,
+            "words": [
+              {
+                "text": "Thuyền",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "giặc",
+                "start": 0.16,
+                "end": 0.34
+              },
+              {
+                "text": "to",
+                "start": 0.34,
+                "end": 0.54
+              },
+              {
+                "text": "nặng",
+                "start": 0.54,
+                "end": 0.8
+              },
+              {
+                "text": "va",
+                "start": 0.8,
+                "end": 1.14
+              },
+              {
+                "text": "vào",
+                "start": 1.14,
+                "end": 1.32
+              },
+              {
+                "text": "cọc",
+                "start": 1.32,
+                "end": 1.52
+              },
+              {
+                "text": "nhọn",
+                "start": 1.52,
+                "end": 1.76
+              },
+              {
+                "text": "Vỡ",
+                "start": 1.98,
+                "end": 2.1
+              },
+              {
+                "text": "tan",
+                "start": 2.1,
+                "end": 2.36
+              },
+              {
+                "text": "và",
+                "start": 2.36,
+                "end": 2.64
+              },
+              {
+                "text": "đắm",
+                "start": 2.64,
+                "end": 2.82
+              },
+              {
+                "text": "rất",
+                "start": 2.82,
+                "end": 2.98
+              },
+              {
+                "text": "nhiều",
+                "start": 2.98,
+                "end": 3.22
+              }
+            ],
+            "cer": 0.0
+          }
+        },
+        {
+          "from": 17.9,
+          "to": 20.28,
+          "text": "Lưu Hoằng Tháo tử trận, quân Nam Hán đại bại.",
+          "voice": {
+            "file": "voice/bach-dang/8dfe0d8bd6a6.mp3",
+            "duration": 2.13,
+            "words": [
+              {
+                "text": "Lưu",
+                "start": 0,
+                "end": 0.24
+              },
+              {
+                "text": "Hoàng",
+                "start": 0.24,
+                "end": 0.42
+              },
+              {
+                "text": "Tháo",
+                "start": 0.42,
+                "end": 0.6
+              },
+              {
+                "text": "tử",
+                "start": 0.6,
+                "end": 0.76
+              },
+              {
+                "text": "trận",
+                "start": 0.76,
+                "end": 0.98
+              },
+              {
+                "text": "quân",
+                "start": 0.98,
+                "end": 1.3
+              },
+              {
+                "text": "Nam",
+                "start": 1.3,
+                "end": 1.44
+              },
+              {
+                "text": "Hán",
+                "start": 1.44,
+                "end": 1.62
+              },
+              {
+                "text": "đại",
+                "start": 1.62,
+                "end": 1.84
+              },
+              {
+                "text": "bại",
+                "start": 1.84,
+                "end": 2.06
+              }
+            ],
+            "cer": 0.023
+          }
+        }
+      ],
+      "bubbles": [
+        {
+          "from": 6.2,
+          "to": 8.4,
+          "speaker": "Lưu Hoằng Tháo",
+          "text": "Đuổi theo! Đừng để chúng chạy thoát!"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "song-nuoc",
+          "from": 0,
+          "to": 21,
+          "volume": 0.3
+        },
+        {
+          "id": "cheo-thuyen",
+          "from": 0,
+          "to": 7.5,
+          "volume": 0.4
+        },
+        {
+          "id": "tu-va",
+          "at": 0.3,
+          "volume": 0.36
+        },
+        {
+          "id": "trong-tran-nhip",
+          "from": 0.5,
+          "to": 9.5,
+          "volume": 0.3,
+          "fadeOut": 1.5
+        },
+        {
+          "id": "pop",
+          "at": 6.2,
+          "volume": 0.5
+        },
+        {
+          "id": "vut-chuyen-canh",
+          "at": 9.2,
+          "volume": 0.4
+        },
+        {
+          "id": "ho-xung-tran",
+          "at": 12.2,
+          "volume": 0.72,
+          "trim": 1.7
+        },
+        {
+          "id": "trong-tran-nhip",
+          "from": 11,
+          "to": 20.8,
+          "volume": 0.35,
+          "fadeOut": 1
+        },
+        {
+          "id": "ho-xung-tran",
+          "at": 20.2,
+          "volume": 0.4,
+          "trim": 1.4
+        },
+        {
+          "id": "rec-war-horn-2-viking",
+          "at": 6.9,
+          "offset": 0.5,
+          "trim": 1.6,
+          "volume": 0.5
+        },
+        {
+          "id": "rec-war-cry-1",
+          "at": 12.25,
+          "offset": 1.05,
+          "trim": 1.6,
+          "volume": 0.7
+        },
+        {
+          "id": "rec-war-cry-2",
+          "at": 12.35,
+          "volume": 0.55
+        },
+        {
+          "id": "rec-men-panic-1",
+          "at": 12.6,
+          "offset": 4.4,
+          "trim": 1.3,
+          "volume": 0.35
+        },
+        {
+          "id": "rec-sword-battle-vikings",
+          "at": 14.4,
+          "offset": 130.75,
+          "trim": 6,
+          "volume": 0.3
+        },
+        {
+          "id": "rec-sword-clash-1",
+          "at": 15.2,
+          "offset": 0.75,
+          "trim": 0.9,
+          "volume": 0.35
+        },
+        {
+          "id": "rec-sword-clash-1",
+          "at": 15.9,
+          "offset": 2.85,
+          "trim": 0.9,
+          "volume": 0.35
+        },
+        {
+          "id": "rec-sword-clash-1",
+          "at": 16.7,
+          "offset": 7.25,
+          "trim": 0.9,
+          "volume": 0.35
+        },
+        {
+          "id": "rec-war-cry-3",
+          "at": 20.3,
+          "volume": 0.45
+        }
+      ],
+      "title": "Trận đánh trên sông Bạch Đằng",
+      "phase": "cao-trao",
+      "music": {
+        "id": "hung-trang-battle-theme-a",
+        "volume": 0.85
+      }
+    },
+    {
+      "id": "ending",
+      "durationInFrames": 399,
+      "cues": [
+        {
+          "from": 2.7,
+          "to": 7.04,
+          "text": "Mùa xuân năm 939, Ngô Quyền xưng vương, đóng đô ở Cổ Loa.",
+          "voice": {
+            "file": "voice/bach-dang/5f7e4b53c598.mp3",
+            "duration": 4.093,
+            "words": [
+              {
+                "text": "Mùa",
+                "start": 0,
+                "end": 0.22
+              },
+              {
+                "text": "xuân",
+                "start": 0.22,
+                "end": 0.4
+              },
+              {
+                "text": "năm",
+                "start": 0.4,
+                "end": 0.62
+              },
+              {
+                "text": "1939,",
+                "start": 0.62,
+                "end": 1.86
+              },
+              {
+                "text": "Ngô",
+                "start": 1.86,
+                "end": 2.0
+              },
+              {
+                "text": "Quyền",
+                "start": 2.0,
+                "end": 2.22
+              },
+              {
+                "text": "Sương",
+                "start": 2.22,
+                "end": 2.44
+              },
+              {
+                "text": "Vương",
+                "start": 2.44,
+                "end": 2.7
+              },
+              {
+                "text": "đóng",
+                "start": 2.7,
+                "end": 3.16
+              },
+              {
+                "text": "đô",
+                "start": 3.16,
+                "end": 3.3
+              },
+              {
+                "text": "ở",
+                "start": 3.3,
+                "end": 3.5
+              },
+              {
+                "text": "Cổ",
+                "start": 3.5,
+                "end": 3.7
+              },
+              {
+                "text": "Loa.",
+                "start": 3.7,
+                "end": 4.08
+              }
+            ],
+            "cer": 0.151
+          },
+          "take": 1
+        },
+        {
+          "from": 7.3,
+          "to": 12.59,
+          "text": "Chiến thắng Bạch Đằng đã chấm dứt hơn một nghìn năm Bắc thuộc, mở ra thời kỳ độc lập lâu dài cho dân tộc.",
+          "voice": {
+            "file": "voice/bach-dang/6552c9aa4ef8.mp3",
+            "duration": 5.035,
+            "words": [
+              {
+                "text": "Chiến",
+                "start": 0,
+                "end": 0.16
+              },
+              {
+                "text": "thắng",
+                "start": 0.16,
+                "end": 0.32
+              },
+              {
+                "text": "Bạch",
+                "start": 0.32,
+                "end": 0.52
+              },
+              {
+                "text": "Đằng",
+                "start": 0.52,
+                "end": 0.72
+              },
+              {
+                "text": "đã",
+                "start": 0.72,
+                "end": 0.94
+              },
+              {
+                "text": "chấm",
+                "start": 0.94,
+                "end": 1.16
+              },
+              {
+                "text": "dứt",
+                "start": 1.16,
+                "end": 1.36
+              },
+              {
+                "text": "hơn",
+                "start": 1.36,
+                "end": 1.54
+              },
+              {
+                "text": "1",
+                "start": 1.54,
+                "end": 1.74
+              },
+              {
+                "text": ".000",
+                "start": 1.74,
+                "end": 1.86
+              },
+              {
+                "text": "năm",
+                "start": 1.86,
+                "end": 2.12
+              },
+              {
+                "text": "Bắc",
+                "start": 2.12,
+                "end": 2.32
+              },
+              {
+                "text": "thuộc,",
+                "start": 2.32,
+                "end": 2.92
+              },
+              {
+                "text": "mở",
+                "start": 2.92,
+                "end": 3.06
+              },
+              {
+                "text": "ra",
+                "start": 3.06,
+                "end": 3.22
+              },
+              {
+                "text": "thời",
+                "start": 3.22,
+                "end": 3.38
+              },
+              {
+                "text": "kỳ",
+                "start": 3.38,
+                "end": 3.58
+              },
+              {
+                "text": "độc",
+                "start": 3.58,
+                "end": 3.82
+              },
+              {
+                "text": "lập",
+                "start": 3.82,
+                "end": 3.96
+              },
+              {
+                "text": "lâu",
+                "start": 3.96,
+                "end": 4.18
+              },
+              {
+                "text": "dài",
+                "start": 4.18,
+                "end": 4.4
+              },
+              {
+                "text": "cho",
+                "start": 4.4,
+                "end": 4.58
+              },
+              {
+                "text": "dân",
+                "start": 4.58,
+                "end": 4.78
+              },
+              {
+                "text": "tộc.",
+                "start": 4.78,
+                "end": 5.08
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gio",
+          "from": 0,
+          "to": 13,
+          "volume": 0.15,
+          "fadeOut": 1.5
+        },
+        {
+          "id": "reo-ho",
+          "at": 0.3,
+          "volume": 0.63,
+          "trim": 2.6
+        },
+        {
+          "id": "tu-va",
+          "at": 0.5,
+          "volume": 0.39
+        },
+        {
+          "id": "trong-tran-1",
+          "at": 0.6,
+          "volume": 0.63
+        },
+        {
+          "id": "trong-tran-3",
+          "at": 1.2,
+          "volume": 0.6
+        },
+        {
+          "id": "dong-dau",
+          "at": 1.45,
+          "volume": 0.56
+        },
+        {
+          "id": "trong-tran-2",
+          "at": 1.8,
+          "volume": 0.63
+        },
+        {
+          "id": "rec-victory-cheer-1",
+          "at": 0.3,
+          "offset": 7.1,
+          "trim": 2.6,
+          "volume": 0.55
+        },
+        {
+          "id": "rec-sword-unsheathe-1-katana",
+          "at": 0.5,
+          "trim": 1.6,
+          "volume": 0.45
+        }
+      ],
+      "title": "Ý nghĩa lịch sử",
+      "phase": "ket",
+      "music": "chien-thang-a-legend-will-rise-orchestra"
+    },
+    {
+      "id": "loi-ket",
+      "title": "Lời kết",
+      "phase": "chao",
+      "durationInFrames": 300,
+      "notes": "Cảnh kết chung (kit/scenes/LoiKet): cảm ơn + nút đăng ký.",
+      "cues": [
+        {
+          "from": 0.5,
+          "to": 7.23,
+          "text": "Cảm ơn các bạn đã theo dõi. Nếu thấy hay, hãy đăng ký kênh để cùng khám phá những trang sử hào hùng tiếp theo nhé. Hẹn gặp lại!",
+          "voice": {
+            "file": "voice/bach-dang/8cbae21f5fab.mp3",
+            "duration": 6.48,
+            "words": [
+              {
+                "text": "Cảm",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "text": "ơn",
+                "start": 0.2,
+                "end": 0.3
+              },
+              {
+                "text": "các",
+                "start": 0.3,
+                "end": 0.44
+              },
+              {
+                "text": "bạn",
+                "start": 0.44,
+                "end": 0.62
+              },
+              {
+                "text": "đã",
+                "start": 0.62,
+                "end": 0.78
+              },
+              {
+                "text": "theo",
+                "start": 0.78,
+                "end": 0.94
+              },
+              {
+                "text": "dõi.",
+                "start": 0.94,
+                "end": 1.4
+              },
+              {
+                "text": "Nếu",
+                "start": 1.4,
+                "end": 1.72
+              },
+              {
+                "text": "thấy",
+                "start": 1.72,
+                "end": 1.9
+              },
+              {
+                "text": "hay,",
+                "start": 1.9,
+                "end": 2.34
+              },
+              {
+                "text": "hãy",
+                "start": 2.34,
+                "end": 2.52
+              },
+              {
+                "text": "đăng",
+                "start": 2.52,
+                "end": 2.7
+              },
+              {
+                "text": "ký",
+                "start": 2.7,
+                "end": 2.84
+              },
+              {
+                "text": "kênh",
+                "start": 2.84,
+                "end": 3.1
+              },
+              {
+                "text": "để",
+                "start": 3.1,
+                "end": 3.24
+              },
+              {
+                "text": "cùng",
+                "start": 3.24,
+                "end": 3.42
+              },
+              {
+                "text": "khám",
+                "start": 3.42,
+                "end": 3.66
+              },
+              {
+                "text": "phá",
+                "start": 3.66,
+                "end": 3.88
+              },
+              {
+                "text": "những",
+                "start": 3.88,
+                "end": 4.02
+              },
+              {
+                "text": "trang",
+                "start": 4.02,
+                "end": 4.24
+              },
+              {
+                "text": "sử",
+                "start": 4.24,
+                "end": 4.46
+              },
+              {
+                "text": "hào",
+                "start": 4.46,
+                "end": 4.7
+              },
+              {
+                "text": "hùng",
+                "start": 4.7,
+                "end": 4.88
+              },
+              {
+                "text": "tiếp",
+                "start": 4.88,
+                "end": 5.1
+              },
+              {
+                "text": "theo",
+                "start": 5.1,
+                "end": 5.3
+              },
+              {
+                "text": "nhé.",
+                "start": 5.3,
+                "end": 5.7
+              },
+              {
+                "text": "Hẹn",
+                "start": 5.7,
+                "end": 5.92
+              },
+              {
+                "text": "gặp",
+                "start": 5.92,
+                "end": 6.12
+              },
+              {
+                "text": "lại!",
+                "start": 6.12,
+                "end": 6.96
+              }
+            ],
+            "cer": 0.0
+          }
+        }
+      ],
+      "sfx": [],
+      "music": {
+        "id": "a-dong-karst-mountains",
+        "offset": 20
+      }
+    }
+  ],
+  "genre": "lich-su",
+  "credits": [
+    "Nhân vật: Open Peeps (Pablo Stanley, CC0) qua react-peeps (MIT)",
+    "Bản đồ: Natural Earth (public domain)",
+    "Giọng đọc: VieNeu-TTS v3 Turbo, giọng Thiện Minh (Apache-2.0) — github.com/pnnbao97/VieNeu-TTS",
+    "Nhạc: Karst mountains — neolein (CC0 1.0)",
+    "Nhạc: Solemn Asian String Melody Loop (Wind, Water, Wood) — CVLTIV8R (CC0 1.0)",
+    "Nhạc: \"Samurai Nights\" by Majadroid (https://opengameart.org/content/samurai-nights), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "Nhạc: Battle Theme A — cynicmusic (CC0 1.0)",
+    "Nhạc: A Legend Will Rise (Orchestral) — CodeManu (CC0 1.0)"
+  ],
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Thiện Minh",
+    "speed": 1
+  },
+  "motif": "su-thi",
+  "sources": [
+    "Đại Việt sử ký toàn thư (Ngoại kỷ, kỷ nhà Ngô)",
+    "Wikipedia: Trận Bạch Đằng (938) — vi.wikipedia.org/wiki/Trận_Bạch_Đằng_(938)",
+    "Wikipedia: Kiều Công Tiễn — vi.wikipedia.org/wiki/Kiều_Công_Tiễn",
+    "Sách giáo khoa Lịch sử 6"
+  ]
+}

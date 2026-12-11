@@ -1,0 +1,143 @@
+{
+  "title": "Pháo đài không tường ở Dạ Trạch",
+  "genre": "lich-su",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Thiện Minh",
+    "speed": 1
+  },
+  "music": "a-dong-nu-flute",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transitionFrames": 8,
+  "transition": "fade",
+  "suThat": true,
+  "credits": [
+    "Hình ảnh động: tạo bằng AI (Muse)"
+  ],
+  "scenes": [
+    {
+      "id": "q301",
+      "phase": "short",
+      "title": "Biến mất trong lau",
+      "durationInFrames": 446,
+      "clips": [
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-3/q301a.mp4",
+          "giay": 10
+        },
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-3/q301b.mp4",
+          "giay": 10
+        }
+      ],
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 4.25,
+          "text": "Giữa đầm Dạ Trạch, thuyền của Triệu Quang Phục luồn vào lau sậy rồi biến mất.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-3/e5fe99755e56.mp3",
+            "duration": 3.597
+          }
+        },
+        {
+          "from": 5.19,
+          "to": 9.4,
+          "text": "Sau thất bại ở Điển Triệt, ông chọn bùn lầy và lối nước hẹp làm nơi trú quân.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-3/893d0f3bf16e.mp3",
+            "duration": 3.964
+          }
+        },
+        {
+          "from": 10.54,
+          "to": 13.09,
+          "text": "Đội quân lớn khó tìm được đường vào căn cứ ấy.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-3/c192ae055905.mp3",
+            "duration": 2.296
+          }
+        }
+      ]
+    },
+    {
+      "id": "q302",
+      "phase": "short",
+      "title": "Ngày ẩn, đêm ra",
+      "durationInFrames": 460,
+      "clips": [
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-3/q302a.mp4",
+          "giay": 10
+        },
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-3/q302b.mp4",
+          "giay": 10
+        }
+      ],
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 4.56,
+          "text": "Ban ngày, quân ông giữ im lặng, làm ruộng và lo lương thực trên bãi đất cao.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-3/fb8ef21468dc.mp3",
+            "duration": 3.908
+          }
+        },
+        {
+          "from": 5.47,
+          "to": 9.39,
+          "text": "Ban đêm, thuyền nhỏ ra quấy rối doanh trại nhà Lương rồi rút lại vào đầm.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-3/0f3d1ccd2507.mp3",
+            "duration": 3.666
+          }
+        },
+        {
+          "from": 10.27,
+          "to": 13.54,
+          "text": "Cách cầm cự lâu dài ấy dần đổi thế trận, không phải phép màu.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-3/9f6b97c98624.mp3",
+            "duration": 3.015
+          }
+        }
+      ]
+    },
+    {
+      "id": "q303",
+      "phase": "ket",
+      "title": "Giành lại Long Biên",
+      "durationInFrames": 334,
+      "clips": [
+        {
+          "src": "ai/van-xuan-ai/tap-01/short-3/q303a.mp4",
+          "giay": 10
+        }
+      ],
+      "cues": [
+        {
+          "from": 0.4,
+          "to": 4.78,
+          "text": "Năm 550, Triệu Quang Phục lấy lại Long Biên và được gọi là Triệu Việt Vương.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-3/502bc06ac89e.mp3",
+            "duration": 4.134
+          }
+        },
+        {
+          "from": 5.19,
+          "to": 9.32,
+          "text": "Toàn bộ hành trình Vạn Xuân còn nhiều bước ngoặt; mời xem bản đầy đủ trên kênh.",
+          "voice": {
+            "file": "voice/ai-van-xuan-ai-tap-01-short-3/d4e95c46817e.mp3",
+            "duration": 3.882
+          }
+        }
+      ]
+    }
+  ]
+}

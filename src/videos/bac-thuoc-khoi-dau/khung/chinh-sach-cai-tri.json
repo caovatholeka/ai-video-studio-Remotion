@@ -1,0 +1,601 @@
+{
+  "chuong": "chinh-sach-cai-tri",
+  "khung": [
+    {
+      "id": "k301",
+      "canh": "c3-thiet-che-do-ho",
+      "cue": 0,
+      "tu": 0,
+      "den": 9,
+      "mau": "MapShot",
+      "co": "toan",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "bbox": [
+          [
+            104.5,
+            18
+          ],
+          [
+            108.5,
+            23
+          ]
+        ],
+        "title": "Bộ Giao Chỉ",
+        "labels": [
+          {
+            "lonlat": [
+              105.8,
+              21
+            ],
+            "text": "Giao Chỉ"
+          }
+        ],
+        "markers": [
+          {
+            "at": 1.5,
+            "lonlat": [
+              106,
+              21.05
+            ],
+            "label": "Luy Lâu",
+            "side": "phai"
+          }
+        ]
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.4"
+      ],
+      "lyDo": "Mở đầu chương bằng bản đồ bộ Giao Chỉ xác định trị sở Luy Lâu theo thiết chế đô hộ năm 106 trước Công nguyên"
+    },
+    {
+      "id": "k302",
+      "canh": "c3-thiet-che-do-ho",
+      "cue": 1,
+      "tu": 9,
+      "den": 17,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "toDinh",
+          "viec": "đại diện quan lại đô hộ đứng đầu quận"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "thị vệ phương Bắc hộ tống"
+        }
+      ],
+      "props": {
+        "who": "toDinh",
+        "name": "Thái thú Tô Định",
+        "role": "Đứng đầu mỗi quận",
+        "nameAt": 1,
+        "side": "left",
+        "face": "Serious",
+        "others": [
+          {
+            "who": "quanLinhHan",
+            "face": "Serious"
+          }
+        ]
+      },
+      "sfx": [
+        "pop@1.0:0.35"
+      ],
+      "lyDo": "Cận cảnh Thái thú đại diện cho bộ máy cai trị người Hán đứng đầu quận thực thi quyền lực áp chế"
+    },
+    {
+      "id": "k303",
+      "canh": "c3-thiet-che-do-ho",
+      "cue": 1,
+      "tu": 17,
+      "den": 25,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "toDinh",
+          "viec": "chỉ huy quan quân đô hộ"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "đội ngũ đồn trú sẵn sàng đàn áp"
+        }
+      ],
+      "props": {
+        "people": [
+          "quanLinhHan",
+          "quanLinhHan",
+          "quanLinhHan"
+        ],
+        "leader": {
+          "who": "toDinh",
+          "name": "Thái thú Tô Định",
+          "face": "Solemn"
+        },
+        "action": "dung",
+        "density": "vua",
+        "title": "Lực lượng quân sự đàn áp"
+      },
+      "sfx": [
+        "trong-tran-1@1.2:0.35"
+      ],
+      "lyDo": "Toàn cảnh đội ngũ quân lính nhà Hán dưới trướng viên Đô úy nắm giữ toàn bộ lực lượng quân sự sẵn sàng đàn áp"
+    },
+    {
+      "id": "k304",
+      "canh": "c3-thiet-che-do-ho",
+      "cue": 2,
+      "tu": 25,
+      "den": 34.7,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "langQueLacViet",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "danChung",
+          "viec": "người dân bản địa chịu sự thống trị"
+        }
+      ],
+      "props": {
+        "who": "danChung",
+        "name": "Dân chúng Lạc Việt",
+        "role": "Hơn chín mươi vạn nhân khẩu",
+        "nameAt": 1.2,
+        "side": "left",
+        "face": "Concerned"
+      },
+      "sfx": [
+        "pop@1.2:0.35"
+      ],
+      "lyDo": "Cận cảnh người dân Lạc Việt làm nổi bật quy mô dân số hơn chín mươi vạn nhân khẩu tại Giao Chỉ và Cửu Chân bị đặt dưới ách cai trị"
+    },
+    {
+      "id": "k305",
+      "canh": "c3-boc-lot-va-cong-nap",
+      "cue": 0,
+      "tu": 0,
+      "den": 9,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "bienGiaoChi",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "danChung",
+          "viec": "người dân lao dịch vùng biển"
+        }
+      ],
+      "props": {
+        "place": "bo-bien",
+        "name": "Giao Chỉ",
+        "sub": "Vùng đất nhiệt đới màu mỡ",
+        "nameAt": 1,
+        "walkers": [
+          {
+            "who": "danChung",
+            "from": "trai",
+            "at": 0.5
+          }
+        ]
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.4"
+      ],
+      "lyDo": "Toàn cảnh vùng biển Giao Chỉ mở đầu cảnh bóc lột kinh tế và tài nguyên của vùng đất nhiệt đới màu mỡ"
+    },
+    {
+      "id": "k306",
+      "canh": "c3-boc-lot-va-cong-nap",
+      "cue": 1,
+      "tu": 9,
+      "den": 17.5,
+      "mau": "Artifact",
+      "co": "dacTa",
+      "diaDiem": "khongGianToi",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "object": "ngoc-trai-cong-nap",
+        "title": "Ngọc trai & Cống phẩm",
+        "sub": "Sản vật quý giá",
+        "bg": "toi",
+        "notes": [
+          {
+            "at": 2,
+            "text": "Ngọc trai đồi mồi sừng tê giác ngà voi"
+          }
+        ]
+      },
+      "sfx": [
+        "pop@2.0:0.35"
+      ],
+      "lyDo": "Đặc tả hộp ngọc trai và cống phẩm làm bật lên sự bóc lột tàn nhẫn khi ép dân bản địa nộp sản vật biển sâu nguy hiểm"
+    },
+    {
+      "id": "k307",
+      "canh": "c3-boc-lot-va-cong-nap",
+      "cue": 2,
+      "tu": 17.5,
+      "den": 26,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "langQueLacViet",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "danChung",
+          "viec": "người dân chịu sưu cao thuế nặng"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "lính cai trị kiểm soát độc quyền muối sắt"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "danChung",
+            "name": "Dân chúng Lạc Việt",
+            "role": "Người dân bản địa",
+            "face": "Concerned",
+            "appearAt": 0.2
+          },
+          {
+            "slot": 1,
+            "who": "quanLinhHan",
+            "name": "Quân lính nhà Hán",
+            "role": "Độc quyền muối và sắt",
+            "face": "Serious",
+            "appearAt": 1.5
+          }
+        ]
+      },
+      "sfx": [
+        "pop@0.2:0.35",
+        "pop@1.5:0.35"
+      ],
+      "lyDo": "Thẻ đối chiếu giữa thân phận người dân bản địa và ách độc quyền khai thác muối sắt của chính quyền đô hộ"
+    },
+    {
+      "id": "k308",
+      "canh": "c3-boc-lot-va-cong-nap",
+      "cue": 2,
+      "tu": 26,
+      "den": 35.53,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "nhaSanLacTuong",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "lacTuong",
+          "viec": "thủ lĩnh Lạc Việt uất ức vì bị tước vũ khí"
+        }
+      ],
+      "props": {
+        "who": "lacTuong",
+        "name": "Lạc tướng",
+        "role": "Bị ngăn chặn rèn vũ khí khởi nghĩa",
+        "nameAt": 1.2,
+        "side": "left",
+        "face": "Serious",
+        "faces": [
+          {
+            "at": 3,
+            "face": "Driven"
+          }
+        ]
+      },
+      "sfx": [
+        "trong-tran-2@3.0:0.35"
+      ],
+      "lyDo": "Cận cảnh Lạc tướng phẫn uất khi bị phong kiến phương Bắc kìm kẹp ngăn chặn đúc nông cụ và rèn vũ khí khởi nghĩa"
+    },
+    {
+      "id": "k309",
+      "canh": "c3-am-muu-dong-hoa",
+      "cue": 0,
+      "tu": 0,
+      "den": 9,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "langQueLacViet",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "danChung",
+          "viec": "sinh sống tại làng quê truyền thống"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "quan quân đô hộ xâm nhập làng bản"
+        }
+      ],
+      "props": {
+        "place": "lang-que",
+        "name": "Làng quê Lạc Việt",
+        "sub": "Âm mưu đồng hóa",
+        "nameAt": 1.2,
+        "walkers": [
+          {
+            "who": "danChung",
+            "from": "trai",
+            "at": 0.5
+          },
+          {
+            "who": "quanLinhHan",
+            "from": "phai",
+            "at": 1.8
+          }
+        ]
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.4"
+      ],
+      "lyDo": "Toàn cảnh làng quê Lạc Việt mở đầu cảnh âm mưu đồng hóa văn hóa nhằm xóa bỏ bản sắc nghìn đời của dân tộc"
+    },
+    {
+      "id": "k310",
+      "canh": "c3-am-muu-dong-hoa",
+      "cue": 1,
+      "tu": 9,
+      "den": 18,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "toDinh",
+          "viec": "cưỡng ép người dân tuân theo lễ giáo phong kiến"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "hộ vệ đe dọa"
+        }
+      ],
+      "props": {
+        "who": "toDinh",
+        "name": "Thái thú Tô Định",
+        "role": "Cưỡng ép tuân theo lễ giáo phong kiến",
+        "nameAt": 1,
+        "side": "left",
+        "face": "Serious",
+        "others": [
+          {
+            "who": "quanLinhHan",
+            "face": "Serious"
+          }
+        ]
+      },
+      "sfx": [
+        "pop@1.0:0.35"
+      ],
+      "lyDo": "Cận cảnh Thái thú đại diện cho các quan lại đô hộ cưỡng ép dân bản địa tuân theo lễ giáo và hôn nhân phương Bắc"
+    },
+    {
+      "id": "k311",
+      "canh": "c3-am-muu-dong-hoa",
+      "cue": 2,
+      "tu": 18,
+      "den": 26.5,
+      "mau": "Artifact",
+      "co": "dacTa",
+      "diaDiem": "khongGianToi",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "object": "trong-dong",
+        "title": "Văn minh Đông Sơn",
+        "sub": "Sức sống mãnh liệt",
+        "bg": "toi",
+        "spin": true
+      },
+      "sfx": [
+        "trong-tran-3@1.0:0.35"
+      ],
+      "lyDo": "Đặc tả trống đồng Đông Sơn khẳng định sức sống mãnh liệt của nền văn minh bản địa trước âm mưu đồng hóa"
+    },
+    {
+      "id": "k312",
+      "canh": "c3-am-muu-dong-hoa",
+      "cue": 2,
+      "tu": 26.5,
+      "den": 35.97,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "langQueLacViet",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "danChung",
+          "viec": "gìn giữ bản sắc cội nguồn trong lòng dân gian"
+        }
+      ],
+      "props": {
+        "people": [
+          "danChung",
+          "danChung",
+          "danChung"
+        ],
+        "leader": {
+          "who": "danChung",
+          "name": "Dân chúng Lạc Việt",
+          "face": "Driven"
+        },
+        "action": "dung",
+        "density": "vua",
+        "title": "Trong lòng dân gian"
+      },
+      "sfx": [
+        "trong-tran-1@1.2:0.35"
+      ],
+      "lyDo": "Toàn cảnh cộng đồng dân chúng Lạc Việt gìn giữ cội nguồn khẳng định mạch nguồn văn hóa vẫn âm thầm cuộn chảy"
+    },
+    {
+      "id": "k313",
+      "canh": "c3-ngon-lua-hai-ba-trung",
+      "cue": 0,
+      "tu": 0,
+      "den": 10,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "toDinh",
+          "viec": "Thái thú tham lam tàn bạo sát hại Thi Sách"
+        },
+        {
+          "id": "lacTuong",
+          "viec": "Lạc tướng Thi Sách chịu cái chết oan khuất"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "toDinh",
+            "name": "Thái thú Tô Định",
+            "role": "Tham lam tàn bạo",
+            "face": "Serious",
+            "appearAt": 0.2
+          },
+          {
+            "slot": 1,
+            "who": "lacTuong",
+            "name": "Lạc tướng",
+            "role": "Cái chết oan khuất",
+            "face": "Concerned",
+            "appearAt": 1.5
+          }
+        ]
+      },
+      "sfx": [
+        "pop@0.2:0.35",
+        "pop@1.5:0.35"
+      ],
+      "lyDo": "Thẻ đối lập khắc họa mâu thuẫn đỉnh điểm giữa sự bạo ngược của Thái thú Tô Định và cái chết oan khuất của Lạc tướng Thi Sách"
+    },
+    {
+      "id": "k314",
+      "canh": "c3-ngon-lua-hai-ba-trung",
+      "cue": 1,
+      "tu": 10,
+      "den": 21,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "bienGiaoChi",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "haiBaTrung",
+          "viec": "phất cờ khởi nghĩa tại cửa sông Hát Môn hiệu triệu toàn dân"
+        }
+      ],
+      "props": {
+        "who": "haiBaTrung",
+        "name": "Trưng Trắc",
+        "role": "Phất cờ khởi nghĩa",
+        "year": "40",
+        "yearSub": "Khởi nghĩa Hát Môn",
+        "nameAt": 1.5,
+        "side": "left",
+        "face": "Driven",
+        "raiseAt": 2.2,
+        "hold": "spear"
+      },
+      "sfx": [
+        "trong-tran-nhip@2.0:0.35"
+      ],
+      "lyDo": "Cận cảnh Trưng Trắc hiên ngang phất cờ khởi nghĩa năm 40 tại Hát Môn là khoảnh khắc đắt giá làm bùng lên ngọn lửa phục thù"
+    },
+    {
+      "id": "k315",
+      "canh": "c3-ngon-lua-hai-ba-trung",
+      "cue": 2,
+      "tu": 21,
+      "den": 28.5,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "chienDiaXungTran",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "haiBaTrung",
+          "viec": "chỉ huy nghĩa quân xung trận"
+        },
+        {
+          "id": "lacTuong",
+          "viec": "các thủ lĩnh hưởng ứng"
+        },
+        {
+          "id": "danChung",
+          "viec": "nhân dân vùng lên quét sạch quan quân"
+        }
+      ],
+      "props": {
+        "people": [
+          "danChung",
+          "lacTuong",
+          "danChung"
+        ],
+        "leader": {
+          "who": "haiBaTrung",
+          "name": "Trưng Trắc",
+          "face": "Driven",
+          "raiseAt": 0.8,
+          "hold": "spear"
+        },
+        "action": "reo",
+        "actionAt": 1.2,
+        "density": "dong",
+        "title": "Quét sạch quan quân đô hộ"
+      },
+      "sfx": [
+        "ho-xung-tran@1.2:0.35"
+      ],
+      "lyDo": "Toàn cảnh ba tầng nghĩa quân reo hò xung trận quét sạch quan quân đô hộ phương Bắc giành lại chủ quyền"
+    },
+    {
+      "id": "k316",
+      "canh": "c3-ngon-lua-hai-ba-trung",
+      "cue": 2,
+      "tu": 28.5,
+      "den": 35.9,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "chienDiaXungTran",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "haiBaTrung",
+          "viec": "khẳng định ý chí độc lập bất diệt"
+        }
+      ],
+      "props": {
+        "who": "haiBaTrung",
+        "name": "Hai Bà Trưng",
+        "role": "Khẳng định ý chí độc lập bất diệt",
+        "nameAt": 1,
+        "side": "right",
+        "face": "Driven"
+      },
+      "sfx": [
+        "reo-ho@1.5:0.35"
+      ],
+      "lyDo": "Cận cảnh Trưng Trắc quật cường khẳng định ý chí độc lập bất diệt của dân tộc chấm dứt thời kỳ Bắc thuộc lần thứ nhất"
+    }
+  ]
+}

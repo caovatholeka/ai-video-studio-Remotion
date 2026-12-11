@@ -1,0 +1,18 @@
+{
+  "_ghi_chu": "Cấu hình máy tạo giọng (TTS). python = môi trường TTS riêng; ttsRoot chứa .cache model. Giọng mặc định có thể ghi đè bằng \"voice\" trong kichban.json.",
+  "engine": "vieneu",
+  "python": "../tts/VieNeu-TTS/.venv/Scripts/python.exe",
+  "pythonByEngine": {
+    "kokoro": "../tts/Kokoro-TTS/.venv/Scripts/python.exe"
+  },
+  "voiceByLanguage": {
+    "vi": "Thiện Minh",
+    "en-US": "am_michael",
+    "en-GB": "bf_emma"
+  },
+  "ttsRoot": "../tts",
+  "voice": "Thiện Minh",
+  "gapSec": 0.3,
+  "holdSec": 0.25,
+  "lufs": -18
+}

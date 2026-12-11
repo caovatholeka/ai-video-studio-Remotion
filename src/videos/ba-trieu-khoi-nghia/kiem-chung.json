@@ -1,0 +1,318 @@
+{
+  "nguoiViet": "worker_m1_scriptwriter",
+  "nguoiKiem": "worker_m1_factchecker",
+  "cau": [
+    {
+      "canh": "c1-loi-chao-va-hook",
+      "cue": 0,
+      "text": "Xin kính chào quý vị và các bạn! Suốt những năm tháng chịu ách đô hộ của phương Bắc, non sông đất Việt chưa từng nguôi ngoai ngọn lửa quật cường giành lại tự do.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-loi-chao-va-hook",
+      "cue": 1,
+      "text": "Năm 248, giữa đêm trường tăm tối, ai là người con gái mới mười chín tuổi đã dấy binh chống lại đại quân Đông Ngô hùng mạnh?",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c1-loi-chao-va-hook",
+      "cue": 2,
+      "text": "Đó chính là Bà Triệu — Triệu Thị Trinh, bậc nữ tướng anh hùng đã khắc ghi vào sử sách bản trường ca bất tử của dân tộc!",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-ach-do-ho-dong-ngo",
+      "cue": 0,
+      "text": "Bước sang thế kỷ thứ ba, thời kỳ Tam Quốc phân tranh ở phương Bắc, nhà Đông Ngô tăng cường vơ vét của cải và siết chặt cai trị tại Giao Châu.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-ach-do-ho-dong-ngo",
+      "cue": 1,
+      "text": "Tại quận Cửu Chân, bọn quan lại phong kiến đô hộ thi hành chính sách áp bức bóc lột vô cùng hà khắc và tàn bạo.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-ach-do-ho-dong-ngo",
+      "cue": 2,
+      "text": "Nhân dân ta bị cưỡng bức phải đi kiếm các thứ như hương thơm, hạt trai, ngọc lưu ly, đồi mồi, ngà voi nộp cho vua Ngô.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c2-ach-do-ho-dong-ngo",
+      "cue": 3,
+      "text": "Bao người đã ngã xuống chốn rừng thiêng nước độc, nỗi căm hờn ngút trời nung nấu ý chí chờ ngày vùng lên phá tan xiềng xích.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-chi-khi-nui-nua",
+      "cue": 0,
+      "text": "Triệu Thị Trinh hay Triệu Quốc Trinh, Triệu Ẩu, hay Bà Triệu sinh ngày 2 tháng 10 năm 226 tại miền núi Quân Yên, quận Cửu Chân.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-chi-khi-nui-nua",
+      "cue": 1,
+      "text": "Mồ côi cha mẹ từ nhỏ, bà sống cùng người anh trai là Triệu Quốc Đạt, một hào trưởng có uy tín lớn trong vùng.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-chi-khi-nui-nua",
+      "cue": 2,
+      "text": "Ngay từ thuở ấu thơ, bà đã nuôi chí lớn và từng dõng dạc nói rằng lớn lên con sẽ đi đánh giặc như bà Trưng Trắc, Trưng Nhị.",
+      "loai": "truyen-thuyet",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c3-chi-khi-nui-nua",
+      "cue": 3,
+      "text": "Từ năm 19 tuổi, bà đã cùng anh tập hợp nghĩa sĩ trên đỉnh núi Nưa, ngày đêm mài gươm, luyện tập võ nghệ để chuẩn bị khởi nghĩa.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c4-loi-the-ca-kinh",
+      "cue": 0,
+      "text": "Thấy em gái dốc lòng luyện rèn binh pháp giữa rừng sâu hiểm trở, có người khuyên can bà nên lo bề gia thất như bao người con gái khác.",
+      "loai": "truyen-thuyet",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c4-loi-the-ca-kinh",
+      "cue": 1,
+      "text": "Trước những lời can ngăn, người con gái mười chín tuổi đã khẳng khái thốt lên lời thề đanh thép lay động lòng người:",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c4-loi-the-ca-kinh",
+      "cue": 2,
+      "text": "Tôi muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ, chém cá kình ở biển Đông, đánh đuổi quân Ngô, giành lại giang sơn, cởi ách nô lệ, chứ không chịu cúi đầu làm tì thiếp cho người.",
+      "loai": "su-kien",
+      "nguon": "https://dinhtan.thanhhoa.gov.vn/van-hoa-xa-hoi/trieu-thi-trinh-bieu-tuong-bat-khuat-cua-dan-toc-viet-nam-670698",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c5-ha-thanh-tu-pho",
+      "cue": 0,
+      "text": "Lời thề chém cá kình như ngọn lửa bùng cháy dữ dội, truyền cảm hứng cho hàng ngàn tráng sĩ khắp nơi quy tụ về núi Nưa dấy binh.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c5-ha-thanh-tu-pho",
+      "cue": 1,
+      "text": "Cuộc khởi nghĩa của bà và Triệu Quốc Đạt bùng nổ vào năm 248 và được nhân dân trong quận Cửu Chân hưởng ứng nhiệt liệt và nhanh chóng lan tỏa ra quận Giao Chỉ.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c5-ha-thanh-tu-pho",
+      "cue": 2,
+      "text": "Không may giữa lúc phong trào dâng cao, Triệu Quốc Đạt ngã bệnh qua đời; nghĩa quân một lòng tôn xưng Bà Triệu làm chủ tướng chỉ huy cuộc chiến.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c5-ha-thanh-tu-pho",
+      "cue": 3,
+      "text": "Dưới sự lãnh đạo của Vua Bà, nghĩa quân họp quân trong núi, đánh phá thành ấp, các bộ đều theo như bóng theo hình, dễ hơn trở bàn tay.",
+      "loai": "su-kien",
+      "nguon": "https://vi.wikipedia.org/wiki/B%C3%A0_Tri%E1%BB%87u",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c6-can-cu-bo-dien",
+      "cue": 0,
+      "text": "Sau những đòn giáng sấm sét vào trị sở quận Cửu Chân, Bà Triệu nhận thấy cần xây dựng căn cứ chiến lược lâu dài để kháng địch.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c6-can-cu-bo-dien",
+      "cue": 1,
+      "text": "Bà Triệu đã cùng anh em họ Lý là Lý Hoằng Công, Lý Mỹ Công và Lý Thành Công chỉ huy nghĩa quân xây dựng một hệ thống đồn lũy vững chắc.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c6-can-cu-bo-dien",
+      "cue": 2,
+      "text": "Ở đây còn có núi Chung Chinh với 7 đồn lũy tương truyền là quân doanh của Bà Triệu, nơi đã từng diễn ra trên ba chục trận đánh với quân Ngô.",
+      "loai": "truyen-thuyet",
+      "nguon": "https://dinhtan.thanhhoa.gov.vn/van-hoa-xa-hoi/trieu-thi-trinh-bieu-tuong-bat-khuat-cua-dan-toc-viet-nam-670698",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c6-can-cu-bo-dien",
+      "cue": 3,
+      "text": "Hệ thống thành lũy Bồ Điền vững chắc bên dòng sông Lèn trở thành pháo đài thép bất khả xâm phạm của nghĩa quân Cửu Chân.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c7-nu-tuong-cuoi-voi",
+      "cue": 0,
+      "text": "Từ căn cứ Bồ Điền, nghĩa quân liên tiếp mở những cuộc tiến công táo bạo, giáng cho quan quân Đông Ngô những thất bại ê chề.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c7-nu-tuong-cuoi-voi",
+      "cue": 1,
+      "text": "Mỗi khi ra trận, bà thường cưỡi voi, đi guốc ngà, mặc áo giáp vàng, chít khăn vàng, dũng mãnh dẫn đầu ba quân xông thẳng vào trận tuyến quân thù.",
+      "loai": "truyen-thuyet",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c7-nu-tuong-cuoi-voi",
+      "cue": 2,
+      "text": "Tiếng voi gầm rung chuyển đất trời, ánh giáp vàng chói lọi cùng thanh gươm vung lên của nữ tướng khiến quân giặc bạt vía kinh hồn.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c7-nu-tuong-cuoi-voi",
+      "cue": 3,
+      "text": "Tướng lĩnh Đông Ngô lâm trận chưa kịp trở tay đã bị đoàn tượng binh húc đổ chiến lũy, giẫm nát đồn trại, tháo chạy tán loạn.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c8-giac-ngo-kinh-hai",
+      "cue": 0,
+      "text": "Thắng lợi dồn dập vang dội khắp miền sông Mã sông Lèn, nhân dân muôn nơi nô nức tôn xưng bà là Nhụy Kiều tướng quân và Lệ Hải Bà Vương.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c8-giac-ngo-kinh-hai",
+      "cue": 1,
+      "text": "Quân Ngô sợ bà, thường có câu: Hoành qua đương hổ dị, đối diện Bà Vương nan. Có nghĩa là: Múa ngang ngọn dáo dễ chống hùm, đối mặt Vua Bà thì thực khó.",
+      "loai": "truyen-thuyet",
+      "nguon": "https://dinhtan.thanhhoa.gov.vn/van-hoa-xa-hoi/trieu-thi-trinh-bieu-tuong-bat-khuat-cua-dan-toc-viet-nam-670698",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c8-giac-ngo-kinh-hai",
+      "cue": 2,
+      "text": "Câu ca kinh hãi của chính quân giặc trở thành minh chứng hùng hồn cho uy danh lẫy lừng của vị nữ tướng anh hùng đất Việt.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c8-giac-ngo-kinh-hai",
+      "cue": 3,
+      "text": "Chính quyền đô hộ Đông Ngô tại Giao Châu hoàn toàn tê liệt, lung lay tận gốc rễ trước khí thế ngút trời của khởi nghĩa.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c9-luc-dan-nam-chinh",
+      "cue": 0,
+      "text": "Trước sự rung chuyển của cả cõi Giao Châu, vua Ngô Tôn Quyền kinh hoàng vội vã triệu tập đại thần tìm kế sách đối phó.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c9-luc-dan-nam-chinh",
+      "cue": 1,
+      "text": "Vua Ngô phải cử viên danh tướng Lục Dận làm thứ sử Giao Châu kiêm chức Hiệu úy, đem thêm 8.000 quân sang nước ta đàn áp phong trào khởi nghĩa.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c9-luc-dan-nam-chinh",
+      "cue": 2,
+      "text": "Lục Dận là tay tướng gian ngoan quỷ quyệt, vừa đưa binh lực áp đảo bao vây, vừa dùng của cải chức tước mua chuộc chia rẽ nội bộ.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c9-luc-dan-nam-chinh",
+      "cue": 3,
+      "text": "Nghĩa quân Cửu Chân dần rơi vào cảnh cô lập, đối mặt với thử thách sinh tử trước vòng vây khép chặt của hàng vạn quân thù.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c10-quyet-chien-nui-tung",
+      "cue": 0,
+      "text": "Trận chiến phòng thủ Bồ Điền diễn ra vô cùng ác liệt; dù lương cạn quân vơi, nghĩa quân vẫn kiên cường ghìm chân giặc suốt nhiều tháng ròng.",
+      "loai": "su-kien",
+      "nguon": "https://dinhtan.thanhhoa.gov.vn/van-hoa-xa-hoi/trieu-thi-trinh-bieu-tuong-bat-khuat-cua-dan-toc-viet-nam-670698",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c10-quyet-chien-nui-tung",
+      "cue": 1,
+      "text": "Sau một cuộc bao vây ráo riết của quân giặc, Bà Triệu phải rút về núi Tùng Sơn để tổ chức tuyến kháng cự đến hơi thở cuối cùng.",
+      "loai": "su-kien",
+      "nguon": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c10-quyet-chien-nui-tung",
+      "cue": 2,
+      "text": "Giữa vòng vây quân giặc đông như kiến cỏ, người nữ anh hùng mới hai mươi ba tuổi đã tuốt gươm tuẫn tiết trên đỉnh núi Tùng để giữ trọn khí tiết trinh bạch.",
+      "loai": "su-kien",
+      "nguon": "https://vhds.baothanhhoa.vn/ve-tham-nui-tung-22946.htm",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c10-quyet-chien-nui-tung",
+      "cue": 3,
+      "text": "Và ba ông tướng họ Lý bề tôi dưới trướng của Bà Triệu đã lựa chọn tuẫn tiết bởi không muốn rơi vào tay kẻ thù, cùng tạ thế trọn đạo trung nghĩa.",
+      "loai": "su-kien",
+      "nguon": "https://vhds.baothanhhoa.vn/ve-tham-nui-tung-22946.htm",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c11-duc-ket-va-subscribe",
+      "cue": 0,
+      "text": "Khởi nghĩa Bà Triệu tuy bị dập tắt nhưng ngọn lửa quật cường và câu thề chém cá kình đã trở thành biểu tượng bất tử cho ý chí độc lập của dân tộc Việt Nam.",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c11-duc-ket-va-subscribe",
+      "cue": 1,
+      "text": "Đền Bà Triệu tại xã Triệu Lộc được xếp hạng Di tích quốc gia đặc biệt, nơi hàng năm nhân dân long trọng tổ chức lễ hội kỷ niệm 1778 năm ngày mất của bà.",
+      "loai": "su-kien",
+      "nguon": "https://dangcongsan.vn/thanhhoa/tin-tuc-hoat-dong/le-hoi-den-ba-trieu-nam-2026-ky-niem-1778-nam-ngay-mat-anh-hung-dan-toc-trieu-thi-trinh.html",
+      "ketQua": "dat"
+    },
+    {
+      "canh": "c11-duc-ket-va-subscribe",
+      "cue": 2,
+      "text": "Cảm ơn quý vị đã theo dõi! Xin hãy bấm Like, Chia sẻ và Đăng ký kênh (Subscribe) để cùng lan tỏa những trang sử hào hùng của non sông Việt Nam!",
+      "loai": "dan-chuyen",
+      "ketQua": "dat"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# ==========================================
+# Remotion 2D Animation Video Studio
+# ==========================================
+
+node_modules/
+out/
+.remotion/
+.env
+.env.*
+!.env.example
+
+# AI video pipeline temp & heavy assets
+du-an-ai/
+kiem-tra/
+public/ai/
+public/music/*
+!public/music/.gitkeep
+
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+
+# Cho phép đưa bộ video demo Bạch Đằng lên GitHub
+!demo/
+!demo/**

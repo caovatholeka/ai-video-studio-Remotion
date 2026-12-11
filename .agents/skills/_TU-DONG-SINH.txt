@@ -1,0 +1,1 @@
+Thư mục này do scripts/sync-agent-skills.mjs sinh ra từ .claude/skills. Sửa ở .claude/skills rồi chạy lại script.

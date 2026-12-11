@@ -1,0 +1,655 @@
+{
+  "nhanVat": {
+    "hungVuong": {
+      "costume": "hungVuong",
+      "ten": "Vua Hùng",
+      "vai": "Đứng đầu nhà nước Văn Lang",
+      "dauHieu": [
+        "mũ lông chim cao nhất",
+        "áo đỏ thẫm, gương đồng trước ngực",
+        "râu quai nón"
+      ]
+    },
+    "lacHau": {
+      "costume": "lacHau",
+      "ten": "Lạc hầu",
+      "vai": "giúp vua việc văn",
+      "dauHieu": [
+        "áo xanh chéo vạt",
+        "băng trán, búi tóc"
+      ]
+    },
+    "lacTuong": {
+      "costume": "lacTuong",
+      "ten": "Lạc tướng",
+      "vai": "giúp vua việc võ",
+      "dauHieu": [
+        "giáp đồng vàng",
+        "mũ lông chim thấp hơn vua"
+      ]
+    },
+    "quanLang": {
+      "costume": "quanLang",
+      "ten": "Quan lang",
+      "vai": "con trai vua",
+      "dauHieu": [
+        "trẻ, không râu",
+        "áo cam đỏ"
+      ]
+    },
+    "myNuong": {
+      "costume": "myNuong",
+      "ten": "Mỵ nương",
+      "vai": "con gái vua",
+      "dauHieu": [
+        "áo hồng, yếm",
+        "chuỗi hạt xanh"
+      ]
+    },
+    "boChinh": {
+      "costume": "boChinh",
+      "ten": "Bồ chính",
+      "vai": "già làng cai quản làng, chạ",
+      "dauHieu": [
+        "già, râu",
+        "áo xám nâu"
+      ]
+    },
+    "danNam": {
+      "costume": "dongSonNam",
+      "dauHieu": [
+        "dân thường",
+        "băng trán"
+      ]
+    },
+    "danNu": {
+      "costume": "dongSonNu",
+      "dauHieu": [
+        "dân thường",
+        "váy"
+      ]
+    }
+  },
+  "diaDiem": {
+    "san-chau": {
+      "place": "cung-dien",
+      "time": "ngay"
+    },
+    "ban-do": {
+      "place": "giay"
+    },
+    "lang-bo": {
+      "place": "nha-san",
+      "time": "chieu"
+    },
+    "lang-cha": {
+      "place": "nha-san",
+      "time": "ngay"
+    },
+    "dong-lua": {
+      "place": "ruong-lua",
+      "time": "ngay"
+    },
+    "hien-vat": {
+      "place": "toi"
+    }
+  },
+  "khung": [
+    {
+      "id": "k01",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 0,
+      "tu": 0,
+      "den": 4.2,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "san-chau",
+      "may": "day-vao",
+      "props": {
+        "name": "Phong Châu",
+        "sub": "Kinh đô Văn Lang, theo sử cũ",
+        "walkers": [
+          {
+            "who": "danNam"
+          },
+          {
+            "who": "danNu",
+            "from": "phai",
+            "at": 0.4
+          }
+        ]
+      },
+      "lyDo": "mở địa điểm mới: sân chầu kinh đô"
+    },
+    {
+      "id": "k02",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 0,
+      "tu": 4.2,
+      "den": 8.8,
+      "mau": "Crowd",
+      "co": "trung",
+      "diaDiem": "san-chau",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "hungVuong"
+        },
+        {
+          "id": "lacHau"
+        },
+        {
+          "id": "lacTuong"
+        }
+      ],
+      "props": {
+        "people": [
+          "lacHau",
+          "lacTuong",
+          "danNam",
+          "danNu"
+        ],
+        "leader": {
+          "who": "hungVuong"
+        },
+        "action": "cui",
+        "actionAt": 1.1,
+        "title": "Bộ máy có thứ bậc"
+      },
+      "lyDo": "\"có thứ bậc\": cả triều cúi về một người ở giữa — thứ bậc thấy bằng hình"
+    },
+    {
+      "id": "k03",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 1,
+      "tu": 8.8,
+      "den": 13.2,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "san-chau",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "hungVuong",
+          "viec": "đổi nét mặt quyết đoán, giơ gậy lúc nói tế lễ"
+        }
+      ],
+      "props": {
+        "who": "hungVuong",
+        "role": "Quyền tối cao: quân sự và tế lễ",
+        "nameAt": 1,
+        "side": "left",
+        "faces": [
+          {
+            "at": 1.7,
+            "face": "Driven"
+          }
+        ],
+        "raiseAt": 3.4,
+        "hold": "staff"
+      }
+    },
+    {
+      "id": "k04",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 1,
+      "tu": 13.2,
+      "den": 20.8,
+      "mau": "Cards",
+      "co": "trung",
+      "nhanVat": [
+        {
+          "id": "hungVuong"
+        },
+        {
+          "id": "lacHau"
+        },
+        {
+          "id": "lacTuong"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 1,
+            "who": "hungVuong",
+            "name": "Vua Hùng",
+            "role": "đứng đầu",
+            "appearAt": 0
+          },
+          {
+            "slot": 0,
+            "who": "lacHau",
+            "name": "Lạc hầu",
+            "role": "lo việc văn",
+            "appearAt": 1.3
+          },
+          {
+            "slot": 2,
+            "who": "lacTuong",
+            "name": "Lạc tướng",
+            "role": "lo việc võ",
+            "appearAt": 2.9
+          }
+        ]
+      },
+      "lyDo": "quan hệ thứ bậc: vua giữa, văn trái, võ phải — kiểu thẻ chân dung Bạch Đằng"
+    },
+    {
+      "id": "k05",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 2,
+      "tu": 20.8,
+      "den": 22.9,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "san-chau",
+      "may": "day-vao",
+      "props": {
+        "who": "quanLang",
+        "nameAt": 0.8,
+        "side": "left",
+        "face": "Driven"
+      }
+    },
+    {
+      "id": "k06",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 2,
+      "tu": 22.9,
+      "den": 26,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "san-chau",
+      "may": "day-vao",
+      "props": {
+        "who": "myNuong",
+        "nameAt": 0.1,
+        "side": "right",
+        "face": "Smile"
+      }
+    },
+    {
+      "id": "k07",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 2,
+      "tu": 26,
+      "den": 33,
+      "mau": "Cards",
+      "co": "trung",
+      "nhanVat": [
+        {
+          "id": "hungVuong"
+        },
+        {
+          "id": "quanLang"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "hungVuong",
+            "name": "Vua cha",
+            "appearAt": 0
+          },
+          {
+            "slot": 2,
+            "who": "quanLang",
+            "name": "Con trai",
+            "appearAt": 0.3
+          }
+        ],
+        "throws": [
+          {
+            "from": 0,
+            "to": 2,
+            "at": 0.9,
+            "icon": "fluent-emoji-flat:crown"
+          }
+        ],
+        "stamps": [
+          {
+            "at": 1.6,
+            "text": "THẾ TẬP",
+            "sub": "CHA TRUYỀN CON NỐI",
+            "x": 760,
+            "y": 330
+          }
+        ]
+      },
+      "lyDo": "\"cha truyền con nối\": vương miện bay từ cha sang con"
+    },
+    {
+      "id": "k08",
+      "canh": "bo-may-nha-nuoc",
+      "tu": 33,
+      "den": 42,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "san-chau",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "hungVuong"
+        }
+      ],
+      "props": {
+        "people": [
+          "danNam",
+          "danNu",
+          "lacHau",
+          "lacTuong"
+        ],
+        "leader": {
+          "who": "hungVuong",
+          "raiseAt": 0.8,
+          "hold": "staff"
+        },
+        "action": "gioTay",
+        "actionAt": 1.4,
+        "density": "dong"
+      },
+      "lyDo": "khoảng lặng 15 giây cuối cảnh (không lời): cảnh tung hô làm nhịp nghỉ, kéo máy ra để khép cảnh"
+    },
+    {
+      "id": "k09",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 0,
+      "tu": 0,
+      "den": 6.2,
+      "mau": "MapShot",
+      "co": "toan",
+      "diaDiem": "ban-do",
+      "may": "day-vao",
+      "props": {
+        "bbox": [
+          [
+            104.5,
+            20.3
+          ],
+          [
+            107.1,
+            21.9
+          ]
+        ],
+        "title": "15 bộ của Văn Lang",
+        "note": "Vị trí phỏng đoán theo sử cũ",
+        "markers": [
+          {
+            "at": 0.3,
+            "lonlat": [
+              105.4,
+              21.32
+            ],
+            "label": "Phong Châu",
+            "flag": true,
+            "side": "tren"
+          },
+          {
+            "at": 4.1,
+            "lonlat": [
+              105.85,
+              21.03
+            ],
+            "label": "Giao Chỉ",
+            "side": "duoi"
+          },
+          {
+            "at": 5.3,
+            "lonlat": [
+              106.07,
+              21.18
+            ],
+            "label": "Vũ Ninh",
+            "side": "phai"
+          }
+        ]
+      },
+      "lyDo": "bản đồ vùng quanh kinh đô, thấy bờ biển; nhãn tách trên/dưới/phải để không đè"
+    },
+    {
+      "id": "k10",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 0,
+      "tu": 6.2,
+      "den": 11.2,
+      "mau": "MapShot",
+      "co": "toan",
+      "diaDiem": "ban-do",
+      "may": "keo-ra",
+      "props": {
+        "bbox": [
+          [
+            104.2,
+            18.2
+          ],
+          [
+            107.4,
+            21.8
+          ]
+        ],
+        "labels": [
+          {
+            "lonlat": [
+              106.9,
+              19.7
+            ],
+            "text": "VỊNH BẮC BỘ",
+            "size": 40
+          }
+        ],
+        "markers": [
+          {
+            "at": 0,
+            "lonlat": [
+              105.4,
+              21.32
+            ],
+            "flag": true
+          },
+          {
+            "at": 0,
+            "lonlat": [
+              105.85,
+              21.03
+            ]
+          },
+          {
+            "at": 0,
+            "lonlat": [
+              106.07,
+              21.18
+            ]
+          },
+          {
+            "at": 0.6,
+            "lonlat": [
+              105.68,
+              18.68
+            ],
+            "label": "Hoài Hoan",
+            "side": "trai"
+          },
+          {
+            "at": 1.2,
+            "lonlat": [
+              105.78,
+              19.8
+            ],
+            "label": "Cửu Chân",
+            "side": "trai"
+          }
+        ]
+      },
+      "lyDo": "lùi ra cho thấy lãnh thổ trải dài xuống phía nam"
+    },
+    {
+      "id": "k11",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 1,
+      "tu": 11.2,
+      "den": 13.2,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "lang-bo",
+      "may": "day-vao",
+      "props": {
+        "who": "lacTuong",
+        "role": "trị vì mỗi bộ",
+        "nameAt": 1.1,
+        "side": "right",
+        "face": "Serious"
+      }
+    },
+    {
+      "id": "k12",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 1,
+      "tu": 13.2,
+      "den": 18.4,
+      "mau": "Portrait",
+      "co": "trung",
+      "diaDiem": "lang-cha",
+      "may": "lia-trai",
+      "nhanVat": [
+        {
+          "id": "boChinh"
+        },
+        {
+          "id": "danNam"
+        },
+        {
+          "id": "danNu"
+        }
+      ],
+      "props": {
+        "who": "boChinh",
+        "nameAt": 3.2,
+        "side": "left",
+        "face": "Calm",
+        "others": [
+          {
+            "who": "danNam"
+          },
+          {
+            "who": "danNu"
+          }
+        ]
+      },
+      "lyDo": "già làng ở tiền cảnh, dân làng phía sau mờ — một người quản nhiều người, không xếp hàng"
+    },
+    {
+      "id": "k13",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 2,
+      "tu": 18.4,
+      "den": 23.9,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "dong-lua",
+      "may": "lia-phai",
+      "props": {
+        "name": "Công xã nông thôn",
+        "sub": "làng, chạ, kẻ",
+        "nameAt": 3.6,
+        "walkers": [
+          {
+            "who": "danNam"
+          },
+          {
+            "who": "danNu",
+            "at": 0.5
+          },
+          {
+            "who": "danNam",
+            "from": "phai",
+            "at": 1.2
+          }
+        ]
+      },
+      "lyDo": "đổi địa điểm sang đồng ruộng chung của làng"
+    },
+    {
+      "id": "k14",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 2,
+      "tu": 23.9,
+      "den": 28.4,
+      "mau": "Crowd",
+      "co": "trung",
+      "diaDiem": "dong-lua",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "boChinh"
+        },
+        {
+          "id": "danNam"
+        },
+        {
+          "id": "danNu"
+        }
+      ],
+      "props": {
+        "people": [
+          "danNam",
+          "danNu"
+        ],
+        "leader": {
+          "who": "boChinh"
+        },
+        "action": "reo",
+        "actionAt": 3.1,
+        "density": "thua",
+        "title": "Đất đai của chung"
+      },
+      "lyDo": "\"cùng nhau canh tác\": cả làng quanh già làng, reo lên đúng lúc đọc"
+    },
+    {
+      "id": "k15",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "tu": 28.4,
+      "den": 36,
+      "mau": "Artifact",
+      "co": "dacTa",
+      "diaDiem": "hien-vat",
+      "may": "day-vao",
+      "props": {
+        "object": "trong-dong",
+        "title": "Trống đồng Đông Sơn",
+        "spin": true
+      },
+      "lyDo": "khoảng lặng cuối cảnh: hiện vật nối sang chương khảo cổ ngay sau"
+    },
+    {
+      "id": "k16",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "tu": 36,
+      "den": 44,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "lang-bo",
+      "may": "keo-ra",
+      "props": {
+        "walkers": [
+          {
+            "who": "danNu"
+          },
+          {
+            "who": "danNam",
+            "from": "phai",
+            "at": 1
+          }
+        ],
+        "particles": "dust"
+      },
+      "lyDo": "khoảng lặng cuối cảnh: làng chiều, kéo máy ra trước khi sang chương mới"
+    }
+  ],
+  "kitThieu": [
+    "Phông bên trong nhà sàn thủ lĩnh (sập, cột, trống đồng) — hiện chỉ có nhìn từ ngoài",
+    "Bản đồ phân vùng 15 bộ (chưa có nguồn toạ độ đáng tin, đang chỉ đánh dấu điểm)",
+    "Khoảng lặng ~15 giây cuối mỗi cảnh: nên sửa ở kịch bản/giọng (rút cảnh), không phải lấp bằng hình"
+  ]
+}

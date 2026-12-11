@@ -1,0 +1,366 @@
+{
+  "chuong": "bat-tu",
+  "khung": [
+    {
+      "id": "k401",
+      "canh": "c9-luc-dan-nam-chinh",
+      "cue": 0,
+      "tu": 0,
+      "den": 9.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "doanhTraiDongNgo",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "linhNgo",
+          "viec": "đại quân Đông Ngô xuất chinh"
+        }
+      ],
+      "props": {
+        "place": "doanh-trai-dong-ngo",
+        "time": "dem",
+        "name": "Đại bản doanh Đông Ngô",
+        "sub": "Lục Dận nam chinh",
+        "nameAt": 1.0,
+        "walkers": [
+          {
+            "who": "linhNgo",
+            "from": "trai",
+            "at": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.5",
+        "trong-tran-1@1.5:0.7"
+      ],
+      "lyDo": "Toàn cảnh vua Ngô phái thứ sử Lục Dận đem 8.000 quân sang đàn áp"
+    },
+    {
+      "id": "k402",
+      "canh": "c9-luc-dan-nam-chinh",
+      "cue": 1,
+      "tu": 9.5,
+      "den": 19.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "doanhTraiDongNgo",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "lucDan",
+          "viec": "tướng phương Bắc mưu mô quỷ quyệt"
+        }
+      ],
+      "props": {
+        "who": "lucDan",
+        "name": "Lục Dận",
+        "role": "Thứ sử Giao Châu",
+        "face": "Angry",
+        "raiseAt": 1.0,
+        "nameAt": 0.5
+      },
+      "sfx": [
+        "kiem-rut@1.0:0.6"
+      ],
+      "lyDo": "Cận cảnh Lục Dận vừa dùng quân lực vây ép vừa dùng của cải chức tước mua chuộc"
+    },
+    {
+      "id": "k403",
+      "canh": "c9-luc-dan-nam-chinh",
+      "cue": 2,
+      "tu": 19.5,
+      "den": 28.0,
+      "mau": "Artifact",
+      "co": "dacTa",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "object": "kiem-co-dong-ngo",
+        "title": "Bảo kiếm Đông Ngô",
+        "sub": "Thủ đoạn nham hiểm"
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.5"
+      ],
+      "lyDo": "Đặc tả bảo kiếm Đông Ngô đại diện cho ách thống trị tàn bạo của kẻ thù"
+    },
+    {
+      "id": "k404",
+      "canh": "c9-luc-dan-nam-chinh",
+      "cue": 3,
+      "tu": 28.0,
+      "den": 36.200,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "saTruongQuyetChien",
+      "may": "lia-phai",
+      "nhanVat": [
+        {
+          "id": "lucDan",
+          "viec": "chỉ huy bao vây"
+        },
+        {
+          "id": "linhNgo",
+          "viec": "quân giặc khép chặt vòng vây"
+        }
+      ],
+      "props": {
+        "people": [
+          "linhNgo",
+          "linhNgo"
+        ],
+        "place": "sa-truong-cuu-chan",
+        "time": "chieu",
+        "leader": {
+          "who": "lucDan",
+          "name": "Lục Dận",
+          "role": "Khép chặt vòng vây",
+          "face": "Angry",
+          "raiseAt": 1.0
+        }
+      },
+      "sfx": [
+        "ho-xung-tran@1.0:0.7"
+      ],
+      "lyDo": "Quân giặc Đông Ngô khép chặt vòng vây đẩy nghĩa quân vào cảnh cô lập"
+    },
+    {
+      "id": "k405",
+      "canh": "c10-quyet-chien-nui-tung",
+      "cue": 0,
+      "tu": 0,
+      "den": 9.5,
+      "mau": "tu-dung",
+      "co": "toan",
+      "diaDiem": "canCuBoDien",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "chỉ huy quyết chiến giữ Bồ Điền"
+        },
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa quân kiên cường chiến đấu"
+        }
+      ],
+      "sfx": [
+        "ho-xung-tran@1.0:0.8",
+        "kiem-rut@2.0:0.6"
+      ],
+      "lyDo": "Đại cảnh huyết chiến Bồ Điền kiên cường ghìm chân 8.000 quân Lục Dận với binh khí giao tranh tóe lửa, mưa tên sa trường"
+    },
+    {
+      "id": "k406",
+      "canh": "c10-quyet-chien-nui-tung",
+      "cue": 1,
+      "tu": 9.5,
+      "den": 18.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "nuiTungTuatTiet",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "nghiaQuan",
+          "viec": "nghĩa quân rút về núi Tùng"
+        }
+      ],
+      "props": {
+        "place": "nui-cao",
+        "time": "chieu",
+        "name": "Núi Tùng",
+        "sub": "Tuyến kháng cự cuối cùng",
+        "nameAt": 1.0,
+        "walkers": [
+          {
+            "who": "nghiaQuan",
+            "from": "trai",
+            "at": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "gio@0.5:0.5"
+      ],
+      "lyDo": "Toàn cảnh núi Tùng Sơn nơi Bà Triệu tổ chức tuyến kháng cự đến hơi thở cuối cùng"
+    },
+    {
+      "id": "k407",
+      "canh": "c10-quyet-chien-nui-tung",
+      "cue": 2,
+      "tu": 18.5,
+      "den": 29.5,
+      "mau": "Portrait",
+      "co": "dacTa",
+      "diaDiem": "nuiTungTuatTiet",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "Bà Triệu tuẫn tiết giữ trọn khí tiết"
+        }
+      ],
+      "props": {
+        "who": "baTrieu",
+        "name": "Bà Triệu",
+        "role": "Khí tiết Núi Tùng",
+        "face": "Driven",
+        "raiseAt": 1.0,
+        "nameAt": 0.5
+      },
+      "sfx": [
+        "kiem-rut@0.5:0.7",
+        "sam-set@2.0:0.8"
+      ],
+      "lyDo": "Khoảnh khắc đắt giá đặc tả Bà Triệu tuốt gươm tuẫn tiết giữ trọn khí tiết trinh bạch"
+    },
+    {
+      "id": "k408",
+      "canh": "c10-quyet-chien-nui-tung",
+      "cue": 3,
+      "tu": 29.5,
+      "den": 40.233,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "nghiaQuan",
+          "viec": "tướng họ Lý tuẫn tiết"
+        },
+        {
+          "id": "baTrieu",
+          "viec": "bất tử cùng non sông"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "nghiaQuan",
+            "name": "Nghĩa quân",
+            "role": "Tuẫn tiết trọn đạo",
+            "appearAt": 0.5
+          },
+          {
+            "slot": 1,
+            "who": "baTrieu",
+            "name": "Bà Triệu",
+            "role": "Bất tử cùng non sông",
+            "appearAt": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "vut-chuyen-canh@1.0:0.6"
+      ],
+      "lyDo": "Thẻ đôi ngợi ca ba vị tướng họ Lý và Bà Triệu trọn đạo trung nghĩa cùng non sông"
+    },
+    {
+      "id": "k409",
+      "canh": "c11-duc-ket-va-subscribe",
+      "cue": 0,
+      "tu": 0,
+      "den": 9.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "baTrieu",
+          "viec": "biểu tượng bất tử của dân tộc"
+        }
+      ],
+      "props": {
+        "who": "baTrieu",
+        "name": "Bà Triệu",
+        "role": "Biểu tượng bất tử",
+        "face": "Serious",
+        "nameAt": 0.5
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.5"
+      ],
+      "lyDo": "Cận cảnh hình tượng Bà Triệu sáng mãi với ý chí độc lập trường tồn của dân tộc"
+    },
+    {
+      "id": "k410",
+      "canh": "c11-duc-ket-va-subscribe",
+      "cue": 1,
+      "tu": 9.5,
+      "den": 18.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "nguoiDan",
+          "viec": "tưởng nhớ tại đền Bà Triệu"
+        }
+      ],
+      "props": {
+        "place": "giay",
+        "time": "ngay",
+        "name": "Đền Bà Triệu",
+        "sub": "Di tích quốc gia đặc biệt",
+        "nameAt": 1.0,
+        "walkers": [
+          {
+            "who": "nguoiDan",
+            "from": "trai",
+            "at": 1.0
+          }
+        ]
+      },
+      "sfx": [
+        "dong-dau@1.0:0.6"
+      ],
+      "lyDo": "Đền Bà Triệu tại Triệu Lộc di tích lịch sử quốc gia đặc biệt ngàn năm hương khói"
+    },
+    {
+      "id": "k411",
+      "canh": "c11-duc-ket-va-subscribe",
+      "cue": 2,
+      "tu": 18.5,
+      "den": 28.467,
+      "mau": "Portrait",
+      "co": "trung",
+      "diaDiem": "khongGianTuLieu",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "nguoiDan",
+          "viec": "cảm ơn và kêu gọi đăng ký kênh"
+        }
+      ],
+      "props": {
+        "who": "nguoiDan",
+        "name": "Người dẫn chuyện",
+        "role": "Cảm ơn và Đăng ký",
+        "face": "Smile",
+        "nameAt": 0.5
+      },
+      "thoai": [
+        {
+          "tu": 0.5,
+          "den": 8.5,
+          "ai": "nguoiDan",
+          "kieu": "speech",
+          "ben": "giua",
+          "text": "Hãy bấm Like, Chia sẻ và Đăng ký kênh (Subscribe) để ủng hộ chúng tôi!"
+        }
+      ],
+      "sfx": [
+        "dong-dau@1.0:0.6"
+      ],
+      "lyDo": "Người dẫn chuyện chào kết cảm ơn khán giả và kêu gọi like chia sẻ đăng ký kênh"
+    }
+  ]
+}

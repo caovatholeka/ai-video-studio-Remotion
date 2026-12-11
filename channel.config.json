@@ -1,0 +1,7 @@
+{
+  "_ghi_chu": "Thông tin kênh dùng chung cho mọi video: tên kênh hiện ở cảnh chào/kết, thumbnail, mô tả YouTube. Để trống name thì lời chào không nhắc tên kênh.",
+  "name": "",
+  "host": { "lich-su": "vnThayDo", "co-tich": "vnThayDo", "kinh-di": "vnThayDo", "giai-thich": "bacSi", "default": "vnThayDo" },
+  "hashtags": ["#lichsuvietnam", "#kechuyen"],
+  "website": ""
+}

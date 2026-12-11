@@ -1,0 +1,408 @@
+{
+  "nhanVat": {
+    "hungVuong": {
+      "costume": "hungVuong",
+      "ten": "Vua Hùng",
+      "vai": "Đứng đầu nhà nước Văn Lang",
+      "dauHieu": ["vương miện lông chim cao", "hộ tâm kính đồng lớn", "khăn bào đỏ đất"]
+    },
+    "lacHau": {
+      "costume": "lacHau",
+      "ten": "Lạc hầu",
+      "vai": "Quan văn giúp việc vua",
+      "dauHieu": ["khăn buộc đầu thổ cẩm", "chòm râu dê hiền từ", "áo vạt chéo xanh lam"]
+    },
+    "lacTuong": {
+      "costume": "lacTuong",
+      "ten": "Lạc tướng",
+      "vai": "Quan võ cai quản các bộ",
+      "dauHieu": ["mũ lông chim chiến binh", "giáp đồng hộ ngực", "ria mép nghiêm nghị"]
+    },
+    "quanLang": {
+      "costume": "quanLang",
+      "ten": "Quan lang",
+      "vai": "Hoàng tử con trai vua Hùng",
+      "dauHieu": ["băng trán cài lông chim ngắn", "áo giáp nâu đất trẻ trung", "gương mặt kiên nghị"]
+    },
+    "myNuong": {
+      "costume": "myNuong",
+      "ten": "Mỵ nương",
+      "vai": "Công chúa con gái vua Hùng",
+      "dauHieu": ["yếm lụa hồng thêu hoa", "chuỗi ngọc xanh cổ áo", "băng trán đính ngọc vàng"]
+    },
+    "boChinh": {
+      "costume": "boChinh",
+      "ten": "Bồ chính",
+      "vai": "Già làng cai quản làng chạ",
+      "dauHieu": ["râu tóc bạc phơ", "áo xám mộc mạc", "nét mặt từng trải"]
+    },
+    "dongSonNam": {
+      "costume": "dongSonNam",
+      "ten": "Dân làng Lạc Việt",
+      "vai": "Cư dân nông nghiệp Đông Sơn",
+      "dauHieu": ["băng trán da thú", "áo cộc tay thắt lưng nâu", "dáng dấp khỏe khoắn"]
+    },
+    "dongSonNu": {
+      "costume": "dongSonNu",
+      "ten": "Nữ nông dân Lạc Việt",
+      "vai": "Cư dân cấy lúa dệt vải",
+      "dauHieu": ["khăn trùm đầu hoa văn", "vòng cổ hạt chuỗi đồng", "váy dài màu đất"]
+    }
+  },
+  "diaDiem": {
+    "cung-dien-phong-chau": {
+      "place": "cung-dien",
+      "time": "ngay"
+    },
+    "kho-bao-vat": {
+      "place": "toi",
+      "time": "ngay"
+    },
+    "sa-ban-van-lang": {
+      "place": "giay",
+      "time": "ngay"
+    },
+    "nha-san-phong-chau": {
+      "place": "nha-san",
+      "time": "ngay"
+    },
+    "ruong-lua-lang-cha": {
+      "place": "ruong-lua",
+      "time": "ngay"
+    }
+  },
+  "khung": [
+    {
+      "id": "k01",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 0,
+      "tu": 0.0,
+      "den": 7.5,
+      "anhAt": 0.9,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "cung-dien-phong-chau",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "lacHau", "viec": "tiến vào sảnh triều" },
+        { "id": "lacTuong", "viec": "bước vào sảnh triều" }
+      ],
+      "props": {
+        "name": "Phong Châu · Phú Thọ",
+        "sub": "Kinh đô thời dựng nước Văn Lang · theo sử cũ",
+        "nameAt": 1.2,
+        "walkers": [
+          { "who": "lacHau", "from": "trai", "at": 0.4 },
+          { "who": "lacTuong", "from": "phai", "at": 1.6 }
+        ],
+        "particles": "dust"
+      },
+      "sfx": ["vut-chuyen-canh@0.5:0.4"],
+      "lyDo": "Toàn cảnh kinh đô Phong Châu uy nghiêm mở màn, các quan tiến vào triều đình định hình bộ máy sơ khai"
+    },
+    {
+      "id": "k02",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 1,
+      "tu": 7.5,
+      "den": 13.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "cung-dien-phong-chau",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "hungVuong", "viec": "nét mặt uy nghiêm, giơ tay biểu thị quyền lực tối cao" },
+        { "id": "lacHau", "viec": "hầu cận phía sau" },
+        { "id": "lacTuong", "viec": "hầu cận phía sau" }
+      ],
+      "props": {
+        "who": "hungVuong",
+        "name": "Vua Hùng",
+        "role": "Nắm quyền lực tối cao về quân sự và tế lễ",
+        "nameAt": 2.2,
+        "side": "left",
+        "face": "Solemn",
+        "faces": [
+          { "at": 2.8, "face": "Driven" }
+        ],
+        "raiseAt": 3.0,
+        "others": [
+          { "who": "lacHau", "face": "Solemn" },
+          { "who": "lacTuong", "face": "Serious" }
+        ]
+      },
+      "sfx": ["trong-tran-1@3.0:0.5"],
+      "lyDo": "Cận cảnh Vua Hùng quyền uy tột đỉnh, máy đẩy vào nhấn mạnh vai trò nắm giữ quyền lực quân sự và tế lễ"
+    },
+    {
+      "id": "k03",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 1,
+      "tu": 13.5,
+      "den": 20.0,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "cung-dien-phong-chau",
+      "may": "dung",
+      "nhanVat": [
+        { "id": "hungVuong", "viec": "ngự giữa triều đình" },
+        { "id": "lacHau", "viec": "lo việc văn" },
+        { "id": "lacTuong", "viec": "lo việc võ" }
+      ],
+      "props": {
+        "people": [
+          { "slot": 1, "who": "hungVuong", "name": "Vua Hùng", "role": "Đứng đầu tối cao", "appearAt": 0.0, "face": "Solemn" },
+          { "slot": 0, "who": "lacHau", "name": "Lạc hầu", "role": "Phụ trách việc văn", "appearAt": 1.0, "face": "Explaining" },
+          { "slot": 2, "who": "lacTuong", "name": "Lạc tướng", "role": "Phụ trách việc võ", "appearAt": 2.6, "face": "Driven", "raiseAt": 3.2, "hold": "spear" }
+        ],
+        "corner": { "text": "BỘ MÁY TRIỀU ĐÌNH", "at": 0.4 }
+      },
+      "sfx": ["pop@1.0:0.35", "pop@2.6:0.35"],
+      "lyDo": "Thẻ chân dung 3 nhân vật làm rõ cấu trúc triều đình: Vua Hùng ở trung tâm cùng Lạc hầu (văn) và Lạc tướng (võ)"
+    },
+    {
+      "id": "k04",
+      "canh": "bo-may-nha-nuoc",
+      "cue": 2,
+      "tu": 20.0,
+      "den": 27.5,
+      "anhAt": 0.9,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "cung-dien-phong-chau",
+      "may": "dung",
+      "nhanVat": [
+        { "id": "quanLang", "viec": "hoàng tử con trai vua" },
+        { "id": "myNuong", "viec": "công chúa con gái vua" }
+      ],
+      "props": {
+        "people": [
+          { "slot": 0, "who": "quanLang", "name": "Quan lang", "role": "Con trai vua Hùng", "appearAt": 1.6, "face": "Driven" },
+          { "slot": 2, "who": "myNuong", "name": "Mỵ nương", "role": "Con gái vua Hùng", "appearAt": 3.0, "face": "Smile" }
+        ],
+        "stamps": [
+          { "at": 6.2, "text": "THẾ TẬP", "sub": "Cha truyền con nối", "x": 960, "y": 480 }
+        ],
+        "corner": { "text": "HOÀNG TỘC VĂN LANG", "at": 0.5 }
+      },
+      "sfx": ["pop@1.6:0.35", "pop@3.0:0.35", "dong-dau@6.2:0.6"],
+      "lyDo": "Thẻ Quan lang và Mỵ nương kèm con dấu THẾ TẬP giải thích trực quan nguyên tắc cha truyền con nối của vương triều"
+    },
+    {
+      "id": "k05",
+      "canh": "bo-may-nha-nuoc",
+      "tu": 27.5,
+      "den": 34.5,
+      "anhAt": 0.9,
+      "mau": "Artifact",
+      "co": "dacTa",
+      "diaDiem": "kho-bao-vat",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "object": "trong-dong",
+        "title": "Trống đồng Đông Sơn",
+        "notes": [
+          { "at": 1.4, "text": "Quyền lực tối cao về quân sự và tế lễ" }
+        ],
+        "bg": "toi",
+        "spin": true
+      },
+      "sfx": ["trong-tran-2@1.4:0.4"],
+      "lyDo": "Đặc tả trống đồng Đông Sơn xoay dưới đèn rọi, nhấn mạnh biểu tượng đỉnh cao của vương quyền và nền văn minh"
+    },
+    {
+      "id": "k06",
+      "canh": "bo-may-nha-nuoc",
+      "tu": 34.5,
+      "den": 42.0,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "cung-dien-phong-chau",
+      "may": "keo-ra",
+      "nhanVat": [
+        { "id": "hungVuong", "viec": "đứng đầu triều đình bái phục" }
+      ],
+      "props": {
+        "people": ["dongSonNam", "dongSonNu", "lacHau", "lacTuong", "quanLang"],
+        "leader": {
+          "who": "hungVuong",
+          "name": "Vua Hùng",
+          "role": "Đứng đầu nhà nước Văn Lang",
+          "face": "Solemn",
+          "raiseAt": 1.2
+        },
+        "action": "cui",
+        "actionAt": 1.8,
+        "density": "vua",
+        "title": "Triều đình nhà nước Văn Lang"
+      },
+      "sfx": ["trong-tran-3@1.2:0.5"],
+      "lyDo": "Toàn cảnh ba tầng triều đình thần phục Vua Hùng, máy kéo ra tạo kết thúc trang trọng cho chương tổ chức nhà nước"
+    },
+    {
+      "id": "k07",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 0,
+      "tu": 0.0,
+      "den": 10.0,
+      "mau": "MapShot",
+      "co": "toan",
+      "diaDiem": "sa-ban-van-lang",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "bbox": [[102.5, 17.5], [109, 23.2]],
+        "title": "15 bộ của nước Văn Lang",
+        "note": "Vị trí các bộ phỏng đoán theo sử cũ",
+        "labels": [
+          { "lonlat": [107.8, 19.2], "text": "BIỂN ĐÔNG" }
+        ],
+        "markers": [
+          { "at": 5.1, "lonlat": [105.85, 21.00], "label": "Giao Chỉ", "side": "duoi" },
+          { "at": 5.7, "lonlat": [105.48, 21.22], "label": "Chu Diên", "side": "tren" },
+          { "at": 6.3, "lonlat": [106.07, 21.18], "label": "Vũ Ninh", "side": "phai" },
+          { "at": 6.8, "lonlat": [105.68, 18.68], "label": "Hoài Hoan", "side": "phai" },
+          { "at": 7.4, "lonlat": [105.77, 19.80], "label": "Cửu Chân", "side": "phai" }
+        ],
+        "focus": [105.8, 20.4]
+      },
+      "sfx": ["pop@5.1:0.3", "pop@5.7:0.3", "pop@6.3:0.3", "pop@6.8:0.3", "pop@7.4:0.3"],
+      "lyDo": "Bản đồ cổ hiển thị 15 bộ của Văn Lang theo bờ biển thật, các địa danh xuất hiện đúng lúc lời thuyết minh nhắc tới"
+    },
+    {
+      "id": "k08",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 1,
+      "tu": 10.0,
+      "den": 15.0,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "nha-san-phong-chau",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "lacTuong", "viec": "cầm giáo uy nghiêm trấn thủ một bộ" }
+      ],
+      "props": {
+        "who": "lacTuong",
+        "name": "Lạc tướng",
+        "role": "Trị vì và cai quản ở mỗi bộ",
+        "nameAt": 2.4,
+        "side": "left",
+        "face": "Driven",
+        "hold": "spear",
+        "raiseAt": 2.6
+      },
+      "sfx": ["trong-tran-1@2.6:0.4"],
+      "lyDo": "Cận cảnh Lạc tướng cầm giáo uy dũng, nhấn mạnh quyền lực quân sự cai quản các bộ địa phương"
+    },
+    {
+      "id": "k09",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 1,
+      "tu": 15.0,
+      "den": 20.5,
+      "mau": "Portrait",
+      "co": "trung",
+      "diaDiem": "ruong-lua-lang-cha",
+      "may": "lia-trai",
+      "nhanVat": [
+        { "id": "boChinh", "viec": "già làng điều hành công việc làng chạ" },
+        { "id": "dongSonNam", "viec": "dân làng nghe chỉ đạo" },
+        { "id": "dongSonNu", "viec": "dân làng nghe chỉ đạo" }
+      ],
+      "props": {
+        "who": "boChinh",
+        "name": "Bồ chính",
+        "role": "Già làng trực tiếp cai quản làng, chạ",
+        "nameAt": 1.5,
+        "side": "right",
+        "face": "OldAged",
+        "others": [
+          { "who": "dongSonNam", "face": "Calm" },
+          { "who": "dongSonNu", "face": "Smile" }
+        ]
+      },
+      "lyDo": "Trung cảnh Bồ chính đứng cùng dân làng trên bờ ruộng, thể hiện vai trò già làng gắn bó mật thiết với cơ sở làng chạ"
+    },
+    {
+      "id": "k10",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "cue": 2,
+      "tu": 20.5,
+      "den": 28.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "ruong-lua-lang-cha",
+      "may": "day-vao",
+      "nhanVat": [
+        { "id": "dongSonNam", "viec": "ra đồng canh tác lúa nước" },
+        { "id": "dongSonNu", "viec": "ra đồng canh tác lúa nước" }
+      ],
+      "props": {
+        "name": "Công xã làng chạ Văn Lang",
+        "sub": "Đất đai sở hữu chung · Cùng nhau canh tác lúa nước",
+        "nameAt": 1.8,
+        "walkers": [
+          { "who": "dongSonNam", "from": "trai", "at": 0.4 },
+          { "who": "dongSonNu", "from": "phai", "at": 2.2 }
+        ],
+        "particles": "dust"
+      },
+      "lyDo": "Toàn cảnh ruộng lúa làng chạ thanh bình với dân làng đi lại canh tác, minh họa nền tảng công xã nông thôn bền chặt"
+    },
+    {
+      "id": "k11",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "tu": 28.5,
+      "den": 36.0,
+      "anhAt": 0.9,
+      "mau": "Artifact",
+      "co": "dacTa",
+      "diaDiem": "kho-bao-vat",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "object": "riu-xoe",
+        "title": "Rìu đồng xoè cân",
+        "bg": "toi"
+      },
+      "sfx": ["trong-tran-2@1.5:0.4"],
+      "lyDo": "Đặc tả chiếc rìu đồng xòe cân Đông Sơn, hiện vật khảo cổ tiêu biểu của thời kỳ Văn Lang"
+    },
+    {
+      "id": "k12",
+      "canh": "muoi-lam-bo-va-lang-cha",
+      "tu": 36.0,
+      "den": 44.0,
+      "mau": "Crowd",
+      "co": "toan",
+      "diaDiem": "ruong-lua-lang-cha",
+      "may": "keo-ra",
+      "nhanVat": [
+        { "id": "boChinh", "viec": "già làng cùng dân làng reo mừng vụ mùa" }
+      ],
+      "props": {
+        "people": ["dongSonNam", "dongSonNu", "dongSonNam", "dongSonNu"],
+        "leader": {
+          "who": "boChinh",
+          "name": "Bồ chính",
+          "role": "Già làng lãnh đạo công xã",
+          "face": "Smile",
+          "raiseAt": 1.5
+        },
+        "action": "reo",
+        "actionAt": 2.0,
+        "density": "vua",
+        "title": "Cộng đồng công xã nông thôn"
+      },
+      "sfx": ["reo-ho@2.0:0.5"],
+      "lyDo": "Toàn cảnh cộng đồng làng chạ quây quần bên già làng reo vui mừng mùa vụ, khép lại chương về xã hội Văn Lang"
+    }
+  ],
+  "kitThieu": [
+    "Mẫu Hierarchy/Diagram: sơ đồ cây phân cấp thứ bậc bộ máy chính quyền (Vua Hùng -> Lạc hầu/Lạc tướng -> Bồ chính)",
+    "Mẫu SplitScreen: chia đôi khung hình so sánh song song hai nhân vật hoặc hai đối tượng (Lạc hầu việc văn vs Lạc tướng việc võ)",
+    "Hiện vật lưỡi cày đồng Đông Sơn (cánh bướm/tam giác) đặc trưng cho nông nghiệp lúa nước Văn Lang"
+  ]
+}

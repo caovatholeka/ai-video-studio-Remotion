@@ -1,0 +1,777 @@
+{
+  "chuong": "nha-han-thon-tinh",
+  "khung": [
+    {
+      "id": "k201",
+      "canh": "c2-de-che-han-vu-de",
+      "cue": 0,
+      "tu": 0,
+      "den": 7.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "kinhDoTruongAn",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "quanLinhHan",
+          "viec": "lính canh tuần tra kinh đô Trường An"
+        }
+      ],
+      "props": {
+        "name": "Trường An",
+        "sub": "Kinh đô đế chế Tây Hán",
+        "nameAt": 1.2,
+        "walkers": [
+          {
+            "who": "quanLinhHan",
+            "from": "trai",
+            "at": 0.5
+          },
+          {
+            "who": "quanLinhHan",
+            "from": "phai",
+            "at": 2
+          }
+        ],
+        "particles": "dust"
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.4"
+      ],
+      "lyDo": "Mở đầu chương bằng toàn cảnh kinh đô Trường An tráng lệ thời cực thịnh của đế chế Tây Hán, máy đẩy vào tạo cảm giác uy quyền và quy mô rộng lớn"
+    },
+    {
+      "id": "k202",
+      "canh": "c2-de-che-han-vu-de",
+      "cue": 0,
+      "tu": 7.5,
+      "den": 14.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "kinhDoTruongAn",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "hanVuDe",
+          "viec": "Hán Vũ Đế Lưu Triệt uy nghiêm"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "quân lính chầu hầu"
+        }
+      ],
+      "props": {
+        "who": "hanVuDe",
+        "name": "Hán Vũ Đế",
+        "role": "Hoàng đế Tây Hán Lưu Triệt",
+        "nameAt": 1,
+        "side": "left",
+        "face": "Solemn",
+        "faces": [
+          {
+            "at": 2.5,
+            "face": "Driven"
+          }
+        ],
+        "raiseAt": 3,
+        "others": [
+          {
+            "who": "quanLinhHan",
+            "face": "Solemn"
+          }
+        ]
+      },
+      "sfx": [
+        "pop@1.0:0.35"
+      ],
+      "lyDo": "Cận cảnh Hán Vũ Đế Lưu Triệt uy nghiêm với nét mặt quyết đoán, máy đẩy vào thể hiện tham vọng quyền lực và ý đồ bành trướng"
+    },
+    {
+      "id": "k203",
+      "canh": "c2-de-che-han-vu-de",
+      "cue": 1,
+      "tu": 14.5,
+      "den": 22.8,
+      "mau": "MapShot",
+      "co": "toan",
+      "diaDiem": "khongGianTuLieu",
+      "may": "keo-ra",
+      "nhanVat": [],
+      "props": {
+        "bbox": [
+          [
+            100,
+            15
+          ],
+          [
+            120,
+            36
+          ]
+        ],
+        "title": "Đế chế Tây Hán và Nam Việt",
+        "note": "Phương Nam theo sử cũ",
+        "labels": [
+          {
+            "lonlat": [
+              113,
+              23
+            ],
+            "text": "Nam Việt"
+          }
+        ],
+        "markers": [
+          {
+            "at": 1,
+            "lonlat": [
+              108.9,
+              34.3
+            ],
+            "label": "Trường An",
+            "side": "tren"
+          },
+          {
+            "at": 3.5,
+            "lonlat": [
+              113.2,
+              23.1
+            ],
+            "label": "Phiên Ngung",
+            "side": "duoi"
+          }
+        ],
+        "routes": [
+          {
+            "pts": [
+              [
+                108.9,
+                34.3
+              ],
+              [
+                113.2,
+                23.1
+              ]
+            ],
+            "from": 2,
+            "to": 5,
+            "color": "#d97706"
+          }
+        ],
+        "focus": [
+          111,
+          28
+        ]
+      },
+      "sfx": [
+        "pop@1.0:0.3",
+        "pop@3.5:0.3"
+      ],
+      "lyDo": "Bản đồ toàn cảnh thể hiện dã tâm bành trướng từ kinh đô Trường An xuống phương Nam hướng tới Nam Việt, máy kéo ra mở rộng tầm nhìn địa lý"
+    },
+    {
+      "id": "k204",
+      "canh": "c2-de-che-han-vu-de",
+      "cue": 2,
+      "tu": 22.8,
+      "den": 32.8,
+      "mau": "Crowd",
+      "co": "trung",
+      "diaDiem": "kinhDoTruongAn",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "hanVuDe",
+          "viec": "Hán Vũ Đế ngự triều gây áp lực ngoại giao"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "quân hầu thị vệ"
+        }
+      ],
+      "props": {
+        "people": [
+          "quanLinhHan",
+          "quanLinhHan",
+          "quanLinhHan"
+        ],
+        "leader": {
+          "who": "hanVuDe",
+          "name": "Hán Vũ Đế",
+          "role": "Hoàng đế Tây Hán Lưu Triệt",
+          "face": "Solemn",
+          "raiseAt": 1.5
+        },
+        "action": "dung",
+        "actionAt": 2,
+        "density": "vua",
+        "title": "Triều đình nhà Hán"
+      },
+      "sfx": [
+        "trong-tran-1@1.5:0.35"
+      ],
+      "lyDo": "Trung cảnh triều đình nhà Hán uy nghiêm, quân lính chầu hầu quanh Hán Vũ Đế gây sức ép ngoại giao buộc các vua Triệu xưng thần"
+    },
+    {
+      "id": "k205",
+      "canh": "c2-loan-cung-dinh-nam-viet",
+      "cue": 0,
+      "tu": 0,
+      "den": 8.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "danChung",
+          "viec": "dân chúng bàng hoàng trước tin vua mất"
+        }
+      ],
+      "props": {
+        "name": "Phiên Ngung",
+        "sub": "Cung đình Nam Việt khủng hoảng",
+        "nameAt": 1.2,
+        "walkers": [
+          {
+            "who": "danChung",
+            "from": "trai",
+            "at": 0.6
+          }
+        ],
+        "particles": "dust"
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.4"
+      ],
+      "lyDo": "Toàn cảnh cung điện Phiên Ngung trĩu nặng âu lo, mở đầu cuộc khủng hoảng cung đình Nam Việt khi Triệu Minh Vương qua đời"
+    },
+    {
+      "id": "k206",
+      "canh": "c2-loan-cung-dinh-nam-viet",
+      "cue": 1,
+      "tu": 8.5,
+      "den": 16.5,
+      "mau": "Cards",
+      "co": "trung",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "lia-trai",
+      "nhanVat": [
+        {
+          "id": "quanLinhHan",
+          "viec": "sứ giả nhà Hán câu kết"
+        },
+        {
+          "id": "trieuDa",
+          "viec": "vương triều nhà Triệu suy yếu"
+        },
+        {
+          "id": "lacTuong",
+          "viec": "Thừa tướng Lữ Gia kiên quyết phản đối"
+        }
+      ],
+      "props": {
+        "people": [
+          {
+            "slot": 0,
+            "who": "quanLinhHan",
+            "name": "Sứ giả nhà Hán",
+            "role": "An Quốc Thiếu Quý",
+            "appearAt": 0.5,
+            "face": "Contempt"
+          },
+          {
+            "slot": 1,
+            "who": "trieuDa",
+            "name": "Vương triều nhà Triệu",
+            "role": "Nam Việt khủng hoảng",
+            "appearAt": 1.5,
+            "face": "Concerned"
+          },
+          {
+            "slot": 2,
+            "who": "lacTuong",
+            "name": "Thừa tướng Lữ Gia",
+            "role": "Bảo vệ nền tự chủ",
+            "appearAt": 2.8,
+            "face": "Angry"
+          }
+        ],
+        "corner": {
+          "text": "CUNG ĐÌNH NAM VIỆT",
+          "at": 0.4
+        }
+      },
+      "sfx": [
+        "pop@0.5:0.35",
+        "pop@1.5:0.35",
+        "pop@2.8:0.35"
+      ],
+      "lyDo": "Ba thẻ nhân vật phản ánh cuộc đối đầu cung đình giữa phe thân Hán và Thừa tướng Lữ Gia quyết tâm giữ nền tự chủ"
+    },
+    {
+      "id": "k207",
+      "canh": "c2-loan-cung-dinh-nam-viet",
+      "cue": 2,
+      "tu": 16.5,
+      "den": 24.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "lacTuong",
+          "viec": "Thừa tướng Lữ Gia kiên quyết chống cự"
+        }
+      ],
+      "props": {
+        "who": "lacTuong",
+        "name": "Thừa tướng Lữ Gia",
+        "role": "Kiên quyết bảo vệ nền tự chủ",
+        "nameAt": 1,
+        "side": "left",
+        "face": "Driven",
+        "faces": [
+          {
+            "at": 3,
+            "face": "Angry"
+          }
+        ],
+        "raiseAt": 2.5,
+        "hold": "sword"
+      },
+      "sfx": [
+        "kiem-rut@2.5:0.35"
+      ],
+      "lyDo": "Cận cảnh Thừa tướng Lữ Gia với nét mặt căm phẫn và kiên quyết tuốt gươm, máy đẩy vào thể hiện ý chí quật cường bảo vệ nền tự chủ phương Nam"
+    },
+    {
+      "id": "k208",
+      "canh": "c2-loan-cung-dinh-nam-viet",
+      "cue": 2,
+      "tu": 24.5,
+      "den": 33.43,
+      "mau": "Crowd",
+      "co": "trung",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "lacTuong",
+          "viec": "Lữ Gia hiệu triệu triều đình"
+        },
+        {
+          "id": "danChung",
+          "viec": "dân chúng ủng hộ"
+        }
+      ],
+      "props": {
+        "people": [
+          "danChung",
+          "danChung",
+          "lacTuong"
+        ],
+        "leader": {
+          "who": "lacTuong",
+          "name": "Thừa tướng Lữ Gia",
+          "role": "Kiên quyết bảo vệ nền tự chủ",
+          "face": "Angry",
+          "raiseAt": 1.2,
+          "hold": "staff"
+        },
+        "action": "dung",
+        "actionAt": 1.8,
+        "density": "vua",
+        "title": "Nội bộ Nam Việt chia rẽ"
+      },
+      "sfx": [
+        "trong-tran-2@1.2:0.35"
+      ],
+      "lyDo": "Trung cảnh Lữ Gia cùng các tướng sĩ quyết tâm chống lại mưu toan dâng nước, máy kéo ra cho thấy mâu thuẫn đỉnh điểm trước khi chiến tranh nổ ra"
+    },
+    {
+      "id": "k209",
+      "canh": "c2-chien-hoa-nam-111-tcn",
+      "cue": 0,
+      "tu": 0,
+      "den": 8.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "chienDiaXungTran",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "quanLinhHan",
+          "viec": "đại quân Hán xuất kích xâm lược"
+        }
+      ],
+      "props": {
+        "name": "Năm 111 trước Công nguyên",
+        "sub": "Hán Vũ Đế phát động chiến tranh xâm lược",
+        "nameAt": 1.2,
+        "walkers": [
+          {
+            "who": "quanLinhHan",
+            "from": "phai",
+            "at": 0.5,
+            "run": true
+          },
+          {
+            "who": "quanLinhHan",
+            "from": "phai",
+            "at": 1.8,
+            "run": true
+          }
+        ],
+        "particles": "ember",
+        "weather": "suong"
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.4",
+        "trong-tran-1@1.5:0.35"
+      ],
+      "lyDo": "Toàn cảnh chiến địa đêm mùa đông năm 111 trước Công nguyên, tàn lửa bay rợp trời báo hiệu đại quân Hán xuất kích xâm lược"
+    },
+    {
+      "id": "k210",
+      "canh": "c2-chien-hoa-nam-111-tcn",
+      "cue": 1,
+      "tu": 8.5,
+      "den": 15.5,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "chienDiaXungTran",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "loBacDuc",
+          "viec": "Phục Ba tướng quân Lộ Bác Đức chỉ huy tiến công"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "quân Hán theo sau"
+        }
+      ],
+      "props": {
+        "who": "loBacDuc",
+        "name": "Lộ Bác Đức",
+        "role": "Chỉ huy mười vạn đại quân",
+        "nameAt": 1,
+        "side": "left",
+        "face": "Angry",
+        "raiseAt": 2,
+        "hold": "sword",
+        "others": [
+          {
+            "who": "quanLinhHan",
+            "face": "Angry"
+          }
+        ]
+      },
+      "sfx": [
+        "kiem-rut@2.0:0.35"
+      ],
+      "lyDo": "Cận cảnh tướng Hán Lộ Bác Đức tuốt gươm chỉ huy đại quân tiến công, máy đẩy vào đặc tả ánh mắt hiếu chiến và tàn khốc"
+    },
+    {
+      "id": "k211",
+      "canh": "c2-chien-hoa-nam-111-tcn",
+      "cue": 1,
+      "tu": 15.5,
+      "den": 21.8,
+      "mau": "MapShot",
+      "co": "toan",
+      "diaDiem": "khongGianToi",
+      "may": "lia-trai",
+      "nhanVat": [],
+      "props": {
+        "bbox": [
+          [
+            105,
+            18
+          ],
+          [
+            116,
+            26
+          ]
+        ],
+        "title": "Tiến công thẳng vào Nam Việt",
+        "note": "Mùa đông năm 111 trước Công nguyên",
+        "labels": [
+          {
+            "lonlat": [
+              113.2,
+              23.1
+            ],
+            "text": "Phiên Ngung"
+          }
+        ],
+        "markers": [
+          {
+            "at": 1,
+            "lonlat": [
+              113.2,
+              23.1
+            ],
+            "label": "Phiên Ngung",
+            "side": "duoi"
+          }
+        ],
+        "routes": [
+          {
+            "pts": [
+              [
+                112.5,
+                25.5
+              ],
+              [
+                113.2,
+                23.1
+              ]
+            ],
+            "from": 1,
+            "to": 4,
+            "color": "#ef4444"
+          }
+        ],
+        "focus": [
+          113.2,
+          23.1
+        ]
+      },
+      "sfx": [
+        "trong-tran-2@1.0:0.35"
+      ],
+      "lyDo": "Bản đồ đường hành quân mười vạn quân Hán dồn dập áp sát kinh thành Phiên Ngung, mũi tên đỏ tiến công thể hiện nguy cơ thất thủ"
+    },
+    {
+      "id": "k212",
+      "canh": "c2-chien-hoa-nam-111-tcn",
+      "cue": 2,
+      "tu": 21.8,
+      "den": 32.77,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "chienDiaXungTran",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "quanLinhHan",
+          "viec": "quân Hán phóng hỏa thiêu rụi kinh thành Phiên Ngung"
+        },
+        {
+          "id": "trieuDa",
+          "viec": "triều đại nhà Triệu sụp đổ"
+        }
+      ],
+      "props": {
+        "who": "quanLinhHan",
+        "name": "Quân lính nhà Hán",
+        "role": "Phóng hỏa thiêu rụi kinh thành Phiên Ngung",
+        "nameAt": 1,
+        "side": "right",
+        "face": "Angry",
+        "raiseAt": 2,
+        "hold": "sword",
+        "others": [
+          {
+            "who": "trieuDa",
+            "face": "ConcernedFear"
+          }
+        ]
+      },
+      "sfx": [
+        "lua-chay@1.0:0.3",
+        "no@2.5:0.35"
+      ],
+      "lyDo": "Khoảnh khắc đắt giá cận cảnh quân Hán phóng hỏa thiêu rụi Phiên Ngung, phía sau là vua Triệu bàng hoàng bất lực chứng kiến triều đại sụp đổ"
+    },
+    {
+      "id": "k213",
+      "canh": "c2-chia-dat-chin-quan",
+      "cue": 0,
+      "tu": 0,
+      "den": 8.5,
+      "mau": "Establishing",
+      "co": "toan",
+      "diaDiem": "cungDienPhienNgung",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "quanLinhHan",
+          "viec": "quân Hán chiếm đóng kinh thành"
+        }
+      ],
+      "props": {
+        "name": "Năm 111 trước Công nguyên",
+        "sub": "Nhà Hán đánh chiếm Nam Việt",
+        "nameAt": 1.2,
+        "walkers": [
+          {
+            "who": "quanLinhHan",
+            "from": "trai",
+            "at": 0.8
+          }
+        ],
+        "particles": "ember"
+      },
+      "sfx": [
+        "vut-chuyen-canh@0.5:0.4"
+      ],
+      "lyDo": "Toàn cảnh tàn tích kinh thành sau khi nhà Hán đánh chiếm Nam Việt năm 111 trước Công nguyên, máy kéo ra cho thấy sự hoang tàn đổ nát"
+    },
+    {
+      "id": "k214",
+      "canh": "c2-chia-dat-chin-quan",
+      "cue": 1,
+      "tu": 8.5,
+      "den": 16.5,
+      "mau": "MapShot",
+      "co": "toan",
+      "diaDiem": "khongGianTuLieu",
+      "may": "day-vao",
+      "nhanVat": [],
+      "props": {
+        "bbox": [
+          [
+            102,
+            15
+          ],
+          [
+            110,
+            24
+          ]
+        ],
+        "title": "Ba quận trực thuộc",
+        "note": "Giao Chỉ Cửu Chân và Nhật Nam",
+        "markers": [
+          {
+            "at": 1,
+            "lonlat": [
+              105.85,
+              21
+            ],
+            "label": "Giao Chỉ",
+            "side": "duoi"
+          },
+          {
+            "at": 2.5,
+            "lonlat": [
+              105.77,
+              19.8
+            ],
+            "label": "Cửu Chân",
+            "side": "phai"
+          },
+          {
+            "at": 4,
+            "lonlat": [
+              106.6,
+              17.5
+            ],
+            "label": "Nhật Nam",
+            "side": "phai"
+          }
+        ],
+        "focus": [
+          106,
+          19.5
+        ]
+      },
+      "sfx": [
+        "pop@1.0:0.3",
+        "pop@2.5:0.3",
+        "pop@4.0:0.3"
+      ],
+      "lyDo": "Bản đồ hiển thị ba quận trực thuộc Giao Chỉ, Cửu Chân và Nhật Nam bị sáp nhập vào lãnh thổ cai trị của nhà Hán, máy đẩy vào cận vùng đất Lạc Việt"
+    },
+    {
+      "id": "k215",
+      "canh": "c2-chia-dat-chin-quan",
+      "cue": 2,
+      "tu": 16.5,
+      "den": 25,
+      "mau": "Portrait",
+      "co": "can",
+      "diaDiem": "langQueLacViet",
+      "may": "day-vao",
+      "nhanVat": [
+        {
+          "id": "danChung",
+          "viec": "người dân Lạc Việt bước vào thời kỳ Bắc thuộc gian truân"
+        },
+        {
+          "id": "quanLinhHan",
+          "viec": "quân Hán đô hộ"
+        }
+      ],
+      "props": {
+        "who": "danChung",
+        "name": "Dân chúng Lạc Việt",
+        "role": "Thời kỳ Bắc thuộc gian truân",
+        "nameAt": 1,
+        "side": "left",
+        "face": "Concerned",
+        "faces": [
+          {
+            "at": 2.5,
+            "face": "Tired"
+          }
+        ],
+        "others": [
+          {
+            "who": "quanLinhHan",
+            "face": "Angry"
+          }
+        ]
+      },
+      "sfx": [
+        "pop@1.0:0.35"
+      ],
+      "lyDo": "Cận cảnh người dân Lạc Việt với nét mặt đau thương trĩu nặng trước quân đô hộ, máy đẩy vào khắc hoạ nỗi gian truân nghìn năm Bắc thuộc"
+    },
+    {
+      "id": "k216",
+      "canh": "c2-chia-dat-chin-quan",
+      "cue": 2,
+      "tu": 25,
+      "den": 33.23,
+      "mau": "Crowd",
+      "co": "trung",
+      "diaDiem": "langQueLacViet",
+      "may": "keo-ra",
+      "nhanVat": [
+        {
+          "id": "quanLinhHan",
+          "viec": "quân lính nhà Hán cai trị"
+        },
+        {
+          "id": "danChung",
+          "viec": "dân chúng Lạc Việt"
+        }
+      ],
+      "props": {
+        "people": [
+          "danChung",
+          "danChung",
+          "danChung"
+        ],
+        "leader": {
+          "who": "quanLinhHan",
+          "name": "Quân lính nhà Hán",
+          "role": "Đô hộ phương Bắc",
+          "face": "Angry",
+          "raiseAt": 1.5,
+          "hold": "staff"
+        },
+        "action": "cui",
+        "actionAt": 2,
+        "density": "dong",
+        "title": "Hơn một thế kỷ đầy gian truân"
+      },
+      "sfx": [
+        "trong-tran-3@1.5:0.35"
+      ],
+      "lyDo": "Trung cảnh quân đô hộ áp bức dân chúng Lạc Việt lầm than, máy kéo ra tạo nốt trầm suy tư kết thúc chương 2 mở đầu thời kỳ Bắc thuộc"
+    }
+  ]
+}
